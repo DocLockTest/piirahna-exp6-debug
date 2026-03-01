@@ -1,0 +1,182 @@
+{
+  "baseline": {
+    "ghosts_fixed": 6,
+    "ghosts_remaining": [
+      "5 Sublessor/Sublessee still as GIVENNAME"
+    ],
+    "mislabels_fixed": 1,
+    "mislabels_remaining": [
+      "OR-20088432 labeled as I-DRIVERLICENSENUM"
+    ],
+    "misses_fixed": 8,
+    "misses_remaining": [
+      "MISS: State Farm policy (sf-pdx-44219881)",
+      "MISS: GL policy (gl-88427-or-2026)",
+      "MISS: workers comp policy (wc-or-3382-2026)",
+      "MISS: SAIF certificate (saif-8832-44a)",
+      "MISS: Schwab brokerage (schw-88214-cwc)",
+      "MISS: Wells Fargo loan (wf-2291-4482-88)",
+      "MISS: US Bank loan (usb-44821-or-2026)",
+      "MISS: escrow account (2291-pkg-88421)",
+      "MISS: tenant broker license (or-20074418)",
+      "MISS: business registry (brn-2026-44821)",
+      "MISS: arbitration case (aaa-or-2026-8821)",
+      "MISS: recorder document (mc-2026-0088421)",
+      "MISS: notary commission (or-not-2026-44821)"
+    ],
+    "inconsistencies_fixed": 4,
+    "inconsistencies_remaining": [],
+    "total_fixed": 19,
+    "total_possible": 41,
+    "fix_rate_pct": 46.3,
+    "entity_count": 106
+  },
+  "EXP1_PatternValidator": {
+    "ghosts_fixed": 11,
+    "ghosts_remaining": [],
+    "mislabels_fixed": 2,
+    "mislabels_remaining": [],
+    "misses_fixed": 8,
+    "misses_remaining": [
+      "MISS: State Farm policy (sf-pdx-44219881)",
+      "MISS: GL policy (gl-88427-or-2026)",
+      "MISS: workers comp policy (wc-or-3382-2026)",
+      "MISS: SAIF certificate (saif-8832-44a)",
+      "MISS: Schwab brokerage (schw-88214-cwc)",
+      "MISS: Wells Fargo loan (wf-2291-4482-88)",
+      "MISS: US Bank loan (usb-44821-or-2026)",
+      "MISS: escrow account (2291-pkg-88421)",
+      "MISS: tenant broker license (or-20074418)",
+      "MISS: business registry (brn-2026-44821)",
+      "MISS: arbitration case (aaa-or-2026-8821)",
+      "MISS: recorder document (mc-2026-0088421)",
+      "MISS: notary commission (or-not-2026-44821)"
+    ],
+    "inconsistencies_fixed": 4,
+    "inconsistencies_remaining": [],
+    "total_fixed": 25,
+    "total_possible": 41,
+    "fix_rate_pct": 61.0,
+    "entity_count": 100
+  },
+  "EXP2_ConfidencePattern": {
+    "ghosts_fixed": 11,
+    "ghosts_remaining": [],
+    "mislabels_fixed": 2,
+    "mislabels_remaining": [],
+    "misses_fixed": 8,
+    "misses_remaining": [
+      "MISS: State Farm policy (sf-pdx-44219881)",
+      "MISS: GL policy (gl-88427-or-2026)",
+      "MISS: workers comp policy (wc-or-3382-2026)",
+      "MISS: SAIF certificate (saif-8832-44a)",
+      "MISS: Schwab brokerage (schw-88214-cwc)",
+      "MISS: Wells Fargo loan (wf-2291-4482-88)",
+      "MISS: US Bank loan (usb-44821-or-2026)",
+      "MISS: escrow account (2291-pkg-88421)",
+      "MISS: tenant broker license (or-20074418)",
+      "MISS: business registry (brn-2026-44821)",
+      "MISS: arbitration case (aaa-or-2026-8821)",
+      "MISS: recorder document (mc-2026-0088421)",
+      "MISS: notary commission (or-not-2026-44821)"
+    ],
+    "inconsistencies_fixed": 4,
+    "inconsistencies_remaining": [],
+    "total_fixed": 25,
+    "total_possible": 41,
+    "fix_rate_pct": 61.0,
+    "entity_count": 100
+  },
+  "EXP3_ContextWindow": {
+    "ghosts_fixed": 11,
+    "ghosts_remaining": [],
+    "mislabels_fixed": 2,
+    "mislabels_remaining": [],
+    "misses_fixed": 8,
+    "misses_remaining": [
+      "MISS: State Farm policy (sf-pdx-44219881)",
+      "MISS: GL policy (gl-88427-or-2026)",
+      "MISS: workers comp policy (wc-or-3382-2026)",
+      "MISS: SAIF certificate (saif-8832-44a)",
+      "MISS: Schwab brokerage (schw-88214-cwc)",
+      "MISS: Wells Fargo loan (wf-2291-4482-88)",
+      "MISS: US Bank loan (usb-44821-or-2026)",
+      "MISS: escrow account (2291-pkg-88421)",
+      "MISS: tenant broker license (or-20074418)",
+      "MISS: business registry (brn-2026-44821)",
+      "MISS: arbitration case (aaa-or-2026-8821)",
+      "MISS: recorder document (mc-2026-0088421)",
+      "MISS: notary commission (or-not-2026-44821)"
+    ],
+    "inconsistencies_fixed": 4,
+    "inconsistencies_remaining": [],
+    "total_fixed": 25,
+    "total_possible": 41,
+    "fix_rate_pct": 61.0,
+    "entity_count": 100
+  },
+  "EXP4_MissCatcher": {
+    "ghosts_fixed": 11,
+    "ghosts_remaining": [],
+    "mislabels_fixed": 1,
+    "mislabels_remaining": [
+      "OR-20088432 labeled as I-DRIVERLICENSENUM"
+    ],
+    "misses_fixed": 20,
+    "misses_remaining": [
+      "MISS: tenant broker license (or-20074418)"
+    ],
+    "inconsistencies_fixed": 5,
+    "inconsistencies_remaining": [],
+    "total_fixed": 37,
+    "total_possible": 41,
+    "fix_rate_pct": 90.2,
+    "entity_count": 117
+  },
+  "EXP5_ConsistencyEnforcer": {
+    "ghosts_fixed": 11,
+    "ghosts_remaining": [],
+    "mislabels_fixed": 1,
+    "mislabels_remaining": [
+      "OR-20088432 labeled as I-DRIVERLICENSENUM"
+    ],
+    "misses_fixed": 8,
+    "misses_remaining": [
+      "MISS: State Farm policy (sf-pdx-44219881)",
+      "MISS: GL policy (gl-88427-or-2026)",
+      "MISS: workers comp policy (wc-or-3382-2026)",
+      "MISS: SAIF certificate (saif-8832-44a)",
+      "MISS: Schwab brokerage (schw-88214-cwc)",
+      "MISS: Wells Fargo loan (wf-2291-4482-88)",
+      "MISS: US Bank loan (usb-44821-or-2026)",
+      "MISS: escrow account (2291-pkg-88421)",
+      "MISS: tenant broker license (or-20074418)",
+      "MISS: business registry (brn-2026-44821)",
+      "MISS: arbitration case (aaa-or-2026-8821)",
+      "MISS: recorder document (mc-2026-0088421)",
+      "MISS: notary commission (or-not-2026-44821)"
+    ],
+    "inconsistencies_fixed": 4,
+    "inconsistencies_remaining": [],
+    "total_fixed": 24,
+    "total_possible": 41,
+    "fix_rate_pct": 58.5,
+    "entity_count": 150
+  },
+  "EXP6_CombinedPipeline": {
+    "ghosts_fixed": 11,
+    "ghosts_remaining": [],
+    "mislabels_fixed": 2,
+    "mislabels_remaining": [],
+    "misses_fixed": 20,
+    "misses_remaining": [
+      "MISS: tenant broker license (or-20074418)"
+    ],
+    "inconsistencies_fixed": 5,
+    "inconsistencies_remaining": [],
+    "total_fixed": 38,
+    "total_possible": 41,
+    "fix_rate_pct": 92.7,
+    "entity_count": 164
+  }
+}

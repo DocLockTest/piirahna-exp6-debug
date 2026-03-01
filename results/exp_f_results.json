@@ -1,0 +1,3840 @@
+{
+  "model": "models/piiranha-exp-f",
+  "results": [
+    {
+      "name": "employment_agreement_tech",
+      "contract_text": "EMPLOYMENT AGREEMENT\n\nThis Employment Agreement (\"Agreement\") is entered into as of January 15, 2024, by and between TechVentures Inc., a Delaware corporation with principal offices at 2847 Innovation Boulevard, Suite 400, San Jose, CA 95134, and Robert James Nakamura (\"Employee\"), residing at 1523 Cedar Lane, Apartment 7B, Sunnyvale, CA 94086.\n\nWHEREAS, the Company desires to employ Employee, and Employee desires to be employed by the Company;\n\n1. EMPLOYMENT DETAILS\nEmployee Name: Robert James Nakamura\nDate of Birth: August 14, 1988\nSocial Security Number: 541-82-3317\nDriver's License: Y8834421 (California)\nEmail: robert.nakamura@gmail.com\nPhone: (408) 555-2241\n\n2. COMPENSATION\nBase salary of $185,000 per year, payable bi-weekly via direct deposit.\nBank: Wells Fargo\nRouting Number: 121000248\nAccount Number: 8834-2219-4401\n\n3. BENEFITS\nHealth insurance effective after 90 days. 401(k) matching up to 6%.\n\nWITNESS: Margaret Chen-Williams\nAddress: 892 Willow Creek Drive, Mountain View, CA 94041\nPhone: (650) 555-8834\nEmail: m.chenwilliams@techventures.com\n\nSigned this 15th day of January, 2024.\n\n_________________________\nRobert James Nakamura, Employee\n\n_________________________\nPatricia Sullivan, VP Human Resources\nPhone: (408) 555-2242\nEmail: p.sullivan@techventures.com",
+      "entities_found": [
+        {
+          "text": "Innovation Boulevard",
+          "label": "STREET",
+          "confidence": 0.9858830571174622
+        },
+        {
+          "text": "San Jose",
+          "label": "CITY",
+          "confidence": 0.998992919921875
+        },
+        {
+          "text": "95134",
+          "label": "ZIPCODE",
+          "confidence": 0.9918619394302368
+        },
+        {
+          "text": "Robert James",
+          "label": "GIVENNAME",
+          "confidence": 0.999945878982544
+        },
+        {
+          "text": "Nakamura",
+          "label": "SURNAME",
+          "confidence": 0.9999513030052185
+        },
+        {
+          "text": "Cedar Lane",
+          "label": "STREET",
+          "confidence": 0.8104331493377686
+        },
+        {
+          "text": "Sunnyvale",
+          "label": "CITY",
+          "confidence": 0.9992724061012268
+        },
+        {
+          "text": "94086.",
+          "label": "ZIPCODE",
+          "confidence": 0.9987531900405884
+        },
+        {
+          "text": "Robert James",
+          "label": "GIVENNAME",
+          "confidence": 0.9999459385871887
+        },
+        {
+          "text": "Nakamura",
+          "label": "SURNAME",
+          "confidence": 0.9999502301216125
+        },
+        {
+          "text": "August 14, 1988",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9977118372917175
+        },
+        {
+          "text": "541-82-3317",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999923706054688
+        },
+        {
+          "text": "Y8834421 (California",
+          "label": "DRIVERLICENSENUM",
+          "confidence": 0.999962568283081
+        },
+        {
+          "text": "robert.nakamura@gmail.com",
+          "label": "EMAIL",
+          "confidence": 0.9999987483024597
+        },
+        {
+          "text": "(408) 555-2241",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999887347221375
+        },
+        {
+          "text": "121000248",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9985292553901672
+        },
+        {
+          "text": "8834-2219-4401",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9986847043037415
+        },
+        {
+          "text": "Margaret",
+          "label": "GIVENNAME",
+          "confidence": 0.9999531507492065
+        },
+        {
+          "text": "Chen-Williams",
+          "label": "SURNAME",
+          "confidence": 0.9999602437019348
+        },
+        {
+          "text": "892",
+          "label": "BUILDINGNUM",
+          "confidence": 0.999737024307251
+        },
+        {
+          "text": "Willow Creek Drive",
+          "label": "STREET",
+          "confidence": 0.9998508095741272
+        },
+        {
+          "text": "Mountain View",
+          "label": "CITY",
+          "confidence": 0.9996533989906311
+        },
+        {
+          "text": "94041",
+          "label": "ZIPCODE",
+          "confidence": 0.9992375373840332
+        },
+        {
+          "text": "(650) 555-8834",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999882578849792
+        },
+        {
+          "text": "m.chenwilliams@techventures.com",
+          "label": "EMAIL",
+          "confidence": 0.9999988079071045
+        },
+        {
+          "text": "Robert James",
+          "label": "GIVENNAME",
+          "confidence": 0.9999640583992004
+        },
+        {
+          "text": "Nakamura",
+          "label": "SURNAME",
+          "confidence": 0.999950110912323
+        },
+        {
+          "text": "Patricia",
+          "label": "GIVENNAME",
+          "confidence": 0.9999726414680481
+        },
+        {
+          "text": "Sullivan",
+          "label": "SURNAME",
+          "confidence": 0.9999604821205139
+        },
+        {
+          "text": "(408) 555-2242",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999887347221375
+        },
+        {
+          "text": "p.sullivan@techventures.com",
+          "label": "EMAIL",
+          "confidence": 0.9999988675117493
+        }
+      ],
+      "entity_count": 31
+    },
+    {
+      "name": "lease_agreement_residential",
+      "contract_text": "RESIDENTIAL LEASE AGREEMENT\n\nThis Lease Agreement is made on March 1, 2024, between:\n\nLANDLORD: Michael Anthony Henderson\nAddress: 4521 Hawthorne Avenue, Portland, OR 97214\nPhone: (503) 442-7821\nEmail: mhenderson.rentals@gmail.com\nSSN: 541-66-8832\nOregon DL: R7724489\n\nTENANT: James Patrick O'Malley\nAddress (current): 789 NE Broadway, Apt 3C, Portland, OR 97232\nDate of Birth: November 23, 1995\nPhone: (503) 887-6612\nEmail: james.omalley89@outlook.com\nSSN: 541-29-4471\n\nPROPERTY: 2156 SE Division Street, Unit 4A, Portland, OR 97202\n\nTERMS:\nMonthly Rent: $1,850.00\nSecurity Deposit: $1,850.00\nLease Term: March 1, 2024 through February 28, 2025\n\nPAYMENT INFORMATION:\nTenant shall pay via direct deposit:\nBank: US Bank\nRouting: 123103729\nAccount: 4471-8823-0012\n\nEMERGENCY CONTACT:\nKatherine O'Malley (sister)\nPhone: (503) 291-4417\nAddress: 3345 NW Lovejoy Street, Portland, OR 97210",
+      "entities_found": [
+        {
+          "text": "Michael Anthony",
+          "label": "GIVENNAME",
+          "confidence": 0.9999776482582092
+        },
+        {
+          "text": "Henderson",
+          "label": "SURNAME",
+          "confidence": 0.9999638795852661
+        },
+        {
+          "text": "4521",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9994082450866699
+        },
+        {
+          "text": "Hawthorne Avenue",
+          "label": "STREET",
+          "confidence": 0.9998024106025696
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8505933880805969
+        },
+        {
+          "text": "97214",
+          "label": "ZIPCODE",
+          "confidence": 0.9986073970794678
+        },
+        {
+          "text": "(503) 442-7821",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999889135360718
+        },
+        {
+          "text": "mhenderson.rentals@gmail.com",
+          "label": "EMAIL",
+          "confidence": 0.9999985098838806
+        },
+        {
+          "text": "541-66-8832 Oregon",
+          "label": "SOCIALNUM",
+          "confidence": 0.9996438026428223
+        },
+        {
+          "text": "R7724489",
+          "label": "DRIVERLICENSENUM",
+          "confidence": 0.999973475933075
+        },
+        {
+          "text": "James Patrick",
+          "label": "GIVENNAME",
+          "confidence": 0.9999721050262451
+        },
+        {
+          "text": "O'Malley",
+          "label": "SURNAME",
+          "confidence": 0.9999574422836304
+        },
+        {
+          "text": "789",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9995614886283875
+        },
+        {
+          "text": "NE Broadway",
+          "label": "STREET",
+          "confidence": 0.9981725811958313
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.7903397679328918
+        },
+        {
+          "text": "97232",
+          "label": "ZIPCODE",
+          "confidence": 0.9982147812843323
+        },
+        {
+          "text": "November 23, 1995",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9958004355430603
+        },
+        {
+          "text": "(503) 887-6612",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999893307685852
+        },
+        {
+          "text": "james.omalley89@outlook.com",
+          "label": "EMAIL",
+          "confidence": 0.9999982714653015
+        },
+        {
+          "text": "541-29-4471",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999905824661255
+        },
+        {
+          "text": "2156",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9988961219787598
+        },
+        {
+          "text": "SE Division Street",
+          "label": "STREET",
+          "confidence": 0.9980924725532532
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8122089505195618
+        },
+        {
+          "text": "97202",
+          "label": "ZIPCODE",
+          "confidence": 0.997990071773529
+        },
+        {
+          "text": "123103729",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9974232316017151
+        },
+        {
+          "text": "4471-8823-0012",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9985952377319336
+        },
+        {
+          "text": "Katherine",
+          "label": "GIVENNAME",
+          "confidence": 0.999976396560669
+        },
+        {
+          "text": "O'Malley",
+          "label": "SURNAME",
+          "confidence": 0.9999516010284424
+        },
+        {
+          "text": "(503) 291-4417",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999893307685852
+        },
+        {
+          "text": "3345",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9949162006378174
+        },
+        {
+          "text": "NW Lovejoy Street",
+          "label": "STREET",
+          "confidence": 0.9994365572929382
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8850541710853577
+        },
+        {
+          "text": "97210",
+          "label": "ZIPCODE",
+          "confidence": 0.9983607530593872
+        }
+      ],
+      "entity_count": 33
+    },
+    {
+      "name": "trust_deed_family",
+      "contract_text": "DEED OF TRUST\n\nTHIS DEED OF TRUST is made as of the 10th day of April, 2024.\n\nGRANTOR/TRUSTOR: Christine Marie Hartmann\nDate of Birth: February 28, 1952\nSocial Security Number: 444-82-3391\nCurrent Address: 8921 SW Capitol Highway, Portland, OR 97219\nPhone: (503) 636-4421\nEmail: christine.hartmann@icloud.com\nDriver's License: R4421887 (Oregon)\n\nTRUSTEE: Pacific Northwest Trust Company\nAddress: 1000 SW Broadway, Suite 2200, Portland, OR 97205\n\nBENEFICIARIES:\n1. Erik Thomas Hartmann (son)\n   DOB: June 15, 1978\n   SSN: 444-17-8832\n   Address: 2234 NE Flanders Street, Portland, OR 97232\n   Phone: (503) 224-8812\n\n2. Anna Marie Hartmann-Reeves (daughter)\n   DOB: September 3, 1981\n   SSN: 541-44-2918\n   Address: 445 Lakeview Drive, Lake Oswego, OR 97034\n   Phone: (503) 636-9921\n\nTRUST ASSETS:\nReal property at 8921 SW Capitol Highway, Portland, OR 97219\nBank accounts at KeyBank:\n  Checking: 4472-8819-3301 (Routing: 123103729)\n  Savings: 8827-JK-44291\nInvestment account at Schwab: 21-8827-0011",
+      "entities_found": [
+        {
+          "text": "Christine Marie",
+          "label": "GIVENNAME",
+          "confidence": 0.9999551177024841
+        },
+        {
+          "text": "Hartmann",
+          "label": "SURNAME",
+          "confidence": 0.9999616146087646
+        },
+        {
+          "text": "February 28, 1952",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9978599548339844
+        },
+        {
+          "text": "444-82-3391",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999920129776001
+        },
+        {
+          "text": "8921",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9780697822570801
+        },
+        {
+          "text": "SW Capitol Highway",
+          "label": "STREET",
+          "confidence": 0.9957358241081238
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8358778953552246
+        },
+        {
+          "text": "97219",
+          "label": "ZIPCODE",
+          "confidence": 0.9981534481048584
+        },
+        {
+          "text": "(503) 636-4421",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999886751174927
+        },
+        {
+          "text": "christine.hartmann@icloud.com",
+          "label": "EMAIL",
+          "confidence": 0.9999988675117493
+        },
+        {
+          "text": "R4421887 (Oregon",
+          "label": "DRIVERLICENSENUM",
+          "confidence": 0.9999255537986755
+        },
+        {
+          "text": "1000",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9995900988578796
+        },
+        {
+          "text": "SW Broadway",
+          "label": "STREET",
+          "confidence": 0.9976651072502136
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8524518013000488
+        },
+        {
+          "text": "97205",
+          "label": "ZIPCODE",
+          "confidence": 0.9966275691986084
+        },
+        {
+          "text": "Erik Thomas",
+          "label": "GIVENNAME",
+          "confidence": 0.9999101758003235
+        },
+        {
+          "text": "Hartmann",
+          "label": "SURNAME",
+          "confidence": 0.9999573826789856
+        },
+        {
+          "text": "June 15, 1978",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9935675263404846
+        },
+        {
+          "text": "444-17-8832",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999876022338867
+        },
+        {
+          "text": "2234",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9994530081748962
+        },
+        {
+          "text": "NE Flanders Street",
+          "label": "STREET",
+          "confidence": 0.9997666478157043
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8515481948852539
+        },
+        {
+          "text": "97232",
+          "label": "ZIPCODE",
+          "confidence": 0.9973859786987305
+        },
+        {
+          "text": "(503) 224-8812",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999836683273315
+        },
+        {
+          "text": "Anna Marie",
+          "label": "GIVENNAME",
+          "confidence": 0.9999653100967407
+        },
+        {
+          "text": "Hartmann-Reeves",
+          "label": "SURNAME",
+          "confidence": 0.9999608993530273
+        },
+        {
+          "text": "September 3, 1981",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9974991679191589
+        },
+        {
+          "text": "541-44-2918",
+          "label": "SOCIALNUM",
+          "confidence": 0.999988317489624
+        },
+        {
+          "text": "445",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9992656111717224
+        },
+        {
+          "text": "Lakeview Drive",
+          "label": "STREET",
+          "confidence": 0.9993075728416443
+        },
+        {
+          "text": "Lake Oswego",
+          "label": "CITY",
+          "confidence": 0.9998418688774109
+        },
+        {
+          "text": "97034",
+          "label": "ZIPCODE",
+          "confidence": 0.9965285062789917
+        },
+        {
+          "text": "(503) 636-9921",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999882578849792
+        },
+        {
+          "text": "8921",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9157763719558716
+        },
+        {
+          "text": "SW Capitol Highway",
+          "label": "STREET",
+          "confidence": 0.9975188374519348
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8459783792495728
+        },
+        {
+          "text": "97219",
+          "label": "ZIPCODE",
+          "confidence": 0.9937379360198975
+        },
+        {
+          "text": "4472-8819-3301",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9618946313858032
+        },
+        {
+          "text": "123103729)",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9875970482826233
+        },
+        {
+          "text": "8827-JK",
+          "label": "DRIVERLICENSENUM",
+          "confidence": 0.4643898010253906
+        },
+        {
+          "text": "21-8827-0011",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.7465771436691284
+        }
+      ],
+      "entity_count": 41
+    },
+    {
+      "name": "settlement_agreement_medical",
+      "contract_text": "SETTLEMENT AGREEMENT AND RELEASE\n\nCase No. 24-CV-03392\nFiled: May 22, 2024\nMultnomah County Circuit Court\n\nPLAINTIFF: Marcus Dwayne Williams\nDOB: 03/17/1989\nSSN: 541-38-2291\nAddress: 1167 NE Martin Luther King Jr Blvd, Apt 8, Portland, OR 97232\nPhone: (503) 448-2217\nEmail: m.d.williams@protonmail.com\n\nDEFENDANT: Northwest Regional Medical Center\nAddress: 5050 NE Hoyt Street, Portland, OR 97213\nPhone: (503) 228-4411\n\nDEFENDANT'S COUNSEL: Katherine A. Brooks, Esq.\nOregon Bar #: 084421\nAddress: 900 SW Fifth Avenue, Suite 2600, Portland, OR 97204\nPhone: (503) 228-4411\nEmail: k.brooks@nwrmc.org\n\nSETTLEMENT TERMS:\nThe Defendant shall pay Plaintiff the sum of $275,000.00 via wire transfer:\n\nPlaintiff's Banking Information:\nBank: Chase\nRouting Number: 322271627\nAccount Number: 4482-9921-0017\n\nPlaintiff's treating physician:\nDr. Samuel Okafor\nNPI: 1234567890\nPhone: (503) 494-8311\nAddress: 3181 SW Sam Jackson Park Road, Portland, OR 97239",
+      "entities_found": [
+        {
+          "text": "Multnomah County",
+          "label": "CITY",
+          "confidence": 0.9555308222770691
+        },
+        {
+          "text": "Marcus Dwayne",
+          "label": "GIVENNAME",
+          "confidence": 0.9999755620956421
+        },
+        {
+          "text": "Williams",
+          "label": "SURNAME",
+          "confidence": 0.999947190284729
+        },
+        {
+          "text": "03/17/1989",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9986236095428467
+        },
+        {
+          "text": "541-38-2291",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999887347221375
+        },
+        {
+          "text": "1167",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9982256889343262
+        },
+        {
+          "text": "NE Martin Luther King Jr Blvd",
+          "label": "STREET",
+          "confidence": 0.9985011219978333
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8417181968688965
+        },
+        {
+          "text": "97232",
+          "label": "ZIPCODE",
+          "confidence": 0.9976621866226196
+        },
+        {
+          "text": "(503) 448-2217",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999886751174927
+        },
+        {
+          "text": "m.d.williams@protonmail.com",
+          "label": "EMAIL",
+          "confidence": 0.9999989867210388
+        },
+        {
+          "text": "Northwest",
+          "label": "SURNAME",
+          "confidence": 0.3683251440525055
+        },
+        {
+          "text": "5050",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9986567497253418
+        },
+        {
+          "text": "NE Hoyt Street",
+          "label": "STREET",
+          "confidence": 0.9997422099113464
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.5979447960853577
+        },
+        {
+          "text": "97213",
+          "label": "ZIPCODE",
+          "confidence": 0.9986391067504883
+        },
+        {
+          "text": "(503) 228-4411",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999882578849792
+        },
+        {
+          "text": "Katherine A.",
+          "label": "GIVENNAME",
+          "confidence": 0.99766606092453
+        },
+        {
+          "text": "Brooks",
+          "label": "SURNAME",
+          "confidence": 0.9999522566795349
+        },
+        {
+          "text": "900",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9987340569496155
+        },
+        {
+          "text": "SW Fifth Avenue",
+          "label": "STREET",
+          "confidence": 0.9990922808647156
+        },
+        {
+          "text": "Portland",
+          "label": "ZIPCODE",
+          "confidence": 0.4999106228351593
+        },
+        {
+          "text": "97204",
+          "label": "ZIPCODE",
+          "confidence": 0.9984083771705627
+        },
+        {
+          "text": "(503) 228-4411",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999879002571106
+        },
+        {
+          "text": "k.brooks@nwrmc.org",
+          "label": "EMAIL",
+          "confidence": 0.9999990463256836
+        },
+        {
+          "text": "322271627",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9974697232246399
+        },
+        {
+          "text": "4482-9921-0017",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.998566746711731
+        },
+        {
+          "text": "Samuel",
+          "label": "GIVENNAME",
+          "confidence": 0.999945878982544
+        },
+        {
+          "text": "Okafor",
+          "label": "SURNAME",
+          "confidence": 0.9999154210090637
+        },
+        {
+          "text": "(503) 494-8311",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999889135360718
+        },
+        {
+          "text": "3181",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9978934526443481
+        },
+        {
+          "text": "SW Sam Jackson Park Road",
+          "label": "STREET",
+          "confidence": 0.9994616508483887
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8308249115943909
+        },
+        {
+          "text": "97239",
+          "label": "ZIPCODE",
+          "confidence": 0.9988416433334351
+        }
+      ],
+      "entity_count": 34
+    },
+    {
+      "name": "mortgage_deed_purchase",
+      "contract_text": "MORTGAGE DEED\n\nTHIS MORTGAGE is made on June 1, 2024.\n\nBORROWER(S):\nAntonio Miguel Rivera\nDate of Birth: 12/05/1986\nSSN: 541-71-4427\nDriver's License: R7724489 (Oregon)\nPhone: (503) 238-8814\nEmail: antonio.rivera79@gmail.com\n\nElena Sofia Rivera\nDate of Birth: 04/22/1988\nSSN: 541-28-4419\nPhone: (503) 238-8814\n\nCurrent Address: 3421 SE Hawthorne Blvd, Apt 2B, Portland, OR 97214\n\nPROPERTY ADDRESS: 7845 NE Prescott Street, Portland, OR 97218\n\nLENDER: HomeStar Mortgage LLC\nAddress: 200 SW Market Street, Suite 1800, Portland, OR 97201\nPhone: (503) 228-9811\nContact: Diana Chen, Loan Officer\nEmail: d.chen@homestar.com\n\nLOAN DETAILS:\nPrincipal Amount: $425,000.00\nInterest Rate: 6.75% fixed\nTerm: 30 years\nMonthly Payment: $2,755.23\n\nPAYMENT INFORMATION:\nAuto-pay from:\nBank: Bank of America\nRouting: 123300549\nAccount: 4482-OR-8827-0011",
+      "entities_found": [
+        {
+          "text": "Antonio Miguel",
+          "label": "GIVENNAME",
+          "confidence": 0.9999758005142212
+        },
+        {
+          "text": "Rivera",
+          "label": "SURNAME",
+          "confidence": 0.9999638199806213
+        },
+        {
+          "text": "12/05/1986",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9987225532531738
+        },
+        {
+          "text": "541-71-4427",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999896287918091
+        },
+        {
+          "text": "R7724489 (Oregon",
+          "label": "DRIVERLICENSENUM",
+          "confidence": 0.9999263882637024
+        },
+        {
+          "text": "(503) 238-8814",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999887347221375
+        },
+        {
+          "text": "antonio.rivera79@gmail.com",
+          "label": "EMAIL",
+          "confidence": 0.9999986886978149
+        },
+        {
+          "text": "Elena Sofia",
+          "label": "GIVENNAME",
+          "confidence": 0.9999600648880005
+        },
+        {
+          "text": "Rivera",
+          "label": "SURNAME",
+          "confidence": 0.99996417760849
+        },
+        {
+          "text": "04/22/1988",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9966495037078857
+        },
+        {
+          "text": "541-28-4419",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999874234199524
+        },
+        {
+          "text": "(503) 238-8814",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999885559082031
+        },
+        {
+          "text": "3421",
+          "label": "BUILDINGNUM",
+          "confidence": 0.99898362159729
+        },
+        {
+          "text": "SE Hawthorne Blvd",
+          "label": "STREET",
+          "confidence": 0.999720573425293
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.9143065214157104
+        },
+        {
+          "text": "97214",
+          "label": "ZIPCODE",
+          "confidence": 0.9982073307037354
+        },
+        {
+          "text": "7845",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9589365720748901
+        },
+        {
+          "text": "NE Prescott Street",
+          "label": "STREET",
+          "confidence": 0.9996628761291504
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8162347674369812
+        },
+        {
+          "text": ",",
+          "label": "ZIPCODE",
+          "confidence": 0.6310272812843323
+        },
+        {
+          "text": "97218",
+          "label": "ZIPCODE",
+          "confidence": 0.9964802265167236
+        },
+        {
+          "text": "200",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9971939325332642
+        },
+        {
+          "text": "SW Market Street",
+          "label": "STREET",
+          "confidence": 0.9996705651283264
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.702978253364563
+        },
+        {
+          "text": ", OR 97201",
+          "label": "ZIPCODE",
+          "confidence": 0.8502399921417236
+        },
+        {
+          "text": "(503) 228-9811",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999877214431763
+        },
+        {
+          "text": "Diana",
+          "label": "GIVENNAME",
+          "confidence": 0.9999778866767883
+        },
+        {
+          "text": "Chen",
+          "label": "SURNAME",
+          "confidence": 0.9999384880065918
+        },
+        {
+          "text": "d.chen@homestar.com",
+          "label": "EMAIL",
+          "confidence": 0.9999988079071045
+        },
+        {
+          "text": "123300549",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9973325133323669
+        },
+        {
+          "text": "4482-OR-8827-0011",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9979926347732544
+        }
+      ],
+      "entity_count": 31
+    },
+    {
+      "name": "power_of_attorney_elderly",
+      "contract_text": "DURABLE POWER OF ATTORNEY\n\nI, Dorothy Mae Fitzgerald, born on March 3, 1941, residing at\nSunrise Senior Living, Room 214, 4550 SW Scholls Ferry Road,\nPortland, OR 97225, do hereby appoint:\n\nAGENT: Thomas Richard Fitzgerald (son)\nDate of Birth: July 19, 1968\nAddress: 2890 NW Westover Road, Portland, OR 97210\nPhone: (503) 222-4418\nEmail: tom.fitzgerald@comcast.net\nSSN: 541-22-8834\n\nALTERNATE AGENT: Mary Elizabeth Fitzgerald-Park (daughter)\nDate of Birth: December 1, 1971\nAddress: 1456 Lakewood Drive, West Linn, OR 97068\nPhone: (503) 656-2219\nEmail: mary.fitz.park@gmail.com\n\nPRINCIPAL'S INFORMATION:\nDorothy Mae Fitzgerald\nSSN: 541-08-2241\nMedicare ID: 1EG4-TE5-MK72\nOregon Health Plan ID: ZBH882241\nPhone: (503) 297-4411\n\nBANKING AUTHORITY:\nAgent is authorized to manage:\nUS Bank Checking: 445-882-2190 (Routing: 123000220)\nUS Bank Savings: 445-882-2191\nEdward Jones Account: EJ-447821-DF",
+      "entities_found": [
+        {
+          "text": "Dorothy Mae",
+          "label": "GIVENNAME",
+          "confidence": 0.9999659657478333
+        },
+        {
+          "text": "Fitzgerald",
+          "label": "SURNAME",
+          "confidence": 0.9999507665634155
+        },
+        {
+          "text": "March 3, 1941",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9990487098693848
+        },
+        {
+          "text": "Sunrise",
+          "label": "STREET",
+          "confidence": 0.9963145852088928
+        },
+        {
+          "text": "4550",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9834872484207153
+        },
+        {
+          "text": "SW Scholls Ferry Road",
+          "label": "STREET",
+          "confidence": 0.9995678067207336
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.9134325981140137
+        },
+        {
+          "text": "97225",
+          "label": "ZIPCODE",
+          "confidence": 0.9962174892425537
+        },
+        {
+          "text": "Thomas Richard",
+          "label": "GIVENNAME",
+          "confidence": 0.9997268319129944
+        },
+        {
+          "text": "Fitzgerald",
+          "label": "SURNAME",
+          "confidence": 0.9999479055404663
+        },
+        {
+          "text": "July 19, 1968",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9660094976425171
+        },
+        {
+          "text": "2890",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9992988109588623
+        },
+        {
+          "text": "NW Westover Road",
+          "label": "STREET",
+          "confidence": 0.9994707703590393
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8143258094787598
+        },
+        {
+          "text": "97210",
+          "label": "ZIPCODE",
+          "confidence": 0.9985638856887817
+        },
+        {
+          "text": "(503) 222-4418",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999890327453613
+        },
+        {
+          "text": "tom.fitzgerald@comcast.net",
+          "label": "EMAIL",
+          "confidence": 0.9999982714653015
+        },
+        {
+          "text": "541-22-8834",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999874830245972
+        },
+        {
+          "text": "Mary Elizabeth",
+          "label": "GIVENNAME",
+          "confidence": 0.999959409236908
+        },
+        {
+          "text": "Fitzgerald-Park",
+          "label": "SURNAME",
+          "confidence": 0.9999591112136841
+        },
+        {
+          "text": "December 1, 1971",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9862341284751892
+        },
+        {
+          "text": "1456",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9996786713600159
+        },
+        {
+          "text": "Lakewood Drive",
+          "label": "STREET",
+          "confidence": 0.9998587965965271
+        },
+        {
+          "text": "West Linn",
+          "label": "CITY",
+          "confidence": 0.999648928642273
+        },
+        {
+          "text": "97068",
+          "label": "ZIPCODE",
+          "confidence": 0.9989408254623413
+        },
+        {
+          "text": "(503) 656-2219",
+          "label": "TELEPHONENUM",
+          "confidence": 0.999988853931427
+        },
+        {
+          "text": "mary.fitz.park@gmail.com",
+          "label": "EMAIL",
+          "confidence": 0.9999986886978149
+        },
+        {
+          "text": "Dorothy Mae",
+          "label": "GIVENNAME",
+          "confidence": 0.9999648928642273
+        },
+        {
+          "text": "Fitzgerald",
+          "label": "SURNAME",
+          "confidence": 0.9999507069587708
+        },
+        {
+          "text": "541-08-2241",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999845027923584
+        },
+        {
+          "text": "1EG4-TE5-MK72 Oregon",
+          "label": "DRIVERLICENSENUM",
+          "confidence": 0.995168924331665
+        },
+        {
+          "text": "ZBH882241",
+          "label": "IDCARDNUM",
+          "confidence": 0.999057412147522
+        },
+        {
+          "text": "(503) 297-4411",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999887347221375
+        },
+        {
+          "text": "445-882-2190",
+          "label": "TAXNUM",
+          "confidence": 0.6450468301773071
+        },
+        {
+          "text": "123000220)",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9972497820854187
+        },
+        {
+          "text": "445-882-2191",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.560364305973053
+        },
+        {
+          "text": "EJ-447821-DF",
+          "label": "IDCARDNUM",
+          "confidence": 0.7815648317337036
+        }
+      ],
+      "entity_count": 37
+    },
+    {
+      "name": "divorce_decree_custody",
+      "contract_text": "JUDGMENT OF DISSOLUTION OF MARRIAGE\n\nCase No. 23-DR-08821\nMarion County Circuit Court, Oregon\n\nPETITIONER: Amanda Jean Crawford\nDOB: 05/28/1985\nSSN: 540-44-7721\nAddress: 1234 State Street NE, Salem, OR 97301\nPhone: (503) 881-2234\nEmail: amanda.crawford85@yahoo.com\nEmployer: Salem Health, 890 Oak Street SE, Salem, OR 97301\n\nRESPONDENT: Derek Alan Crawford\nDOB: 09/12/1983\nSSN: 540-66-3318\nAddress: 4567 Liberty Road S, Salem, OR 97302\nPhone: (503) 881-4456\nEmail: derek.crawford@gmail.com\n\nCHILDREN:\n1. Sophie Marie Crawford, DOB: 03/15/2014\n2. Ethan James Crawford, DOB: 11/22/2016\n\nFINANCIAL ORDERS:\nChild support: $1,200/month via income withholding\nPetitioner's bank for deposits:\nBank: OnPoint Community Credit Union\nRouting: 323075880\nAccount: 7745-2218-001\n\nRespondent shall maintain life insurance policy:\nPolicy #: LI-2234-8821-OR\nCarrier: Pacific Life, Newport Beach, CA 92660",
+      "entities_found": [
+        {
+          "text": "Marion County",
+          "label": "CITY",
+          "confidence": 0.9664743542671204
+        },
+        {
+          "text": "Oregon",
+          "label": "CITY",
+          "confidence": 0.5025118589401245
+        },
+        {
+          "text": "Amanda Jean",
+          "label": "GIVENNAME",
+          "confidence": 0.9999499917030334
+        },
+        {
+          "text": "Crawford",
+          "label": "SURNAME",
+          "confidence": 0.9999394416809082
+        },
+        {
+          "text": "05/28/1985",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9981763362884521
+        },
+        {
+          "text": "540-44-7721",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999880790710449
+        },
+        {
+          "text": "1234",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9995725154876709
+        },
+        {
+          "text": "State Street NE",
+          "label": "STREET",
+          "confidence": 0.9986214637756348
+        },
+        {
+          "text": "Salem",
+          "label": "CITY",
+          "confidence": 0.8874592185020447
+        },
+        {
+          "text": "97301",
+          "label": "ZIPCODE",
+          "confidence": 0.9985845685005188
+        },
+        {
+          "text": "(503) 881-2234",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999889731407166
+        },
+        {
+          "text": "amanda.crawford85@yahoo.com",
+          "label": "EMAIL",
+          "confidence": 0.9999985694885254
+        },
+        {
+          "text": "Salem",
+          "label": "CITY",
+          "confidence": 0.9974664449691772
+        },
+        {
+          "text": "890",
+          "label": "BUILDINGNUM",
+          "confidence": 0.927743673324585
+        },
+        {
+          "text": "Oak Street SE",
+          "label": "STREET",
+          "confidence": 0.9990201592445374
+        },
+        {
+          "text": "Salem",
+          "label": "CITY",
+          "confidence": 0.6351124048233032
+        },
+        {
+          "text": "97301",
+          "label": "ZIPCODE",
+          "confidence": 0.9974626302719116
+        },
+        {
+          "text": "Derek Alan",
+          "label": "GIVENNAME",
+          "confidence": 0.9764363765716553
+        },
+        {
+          "text": "Crawford",
+          "label": "SURNAME",
+          "confidence": 0.9999542236328125
+        },
+        {
+          "text": "09/12/1983",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9979589581489563
+        },
+        {
+          "text": "540-66-3318",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999868273735046
+        },
+        {
+          "text": "4567",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9994239807128906
+        },
+        {
+          "text": "Liberty Road S",
+          "label": "STREET",
+          "confidence": 0.9991326928138733
+        },
+        {
+          "text": "Salem",
+          "label": "CITY",
+          "confidence": 0.8121564388275146
+        },
+        {
+          "text": "97302",
+          "label": "ZIPCODE",
+          "confidence": 0.9988687038421631
+        },
+        {
+          "text": "(503) 881-4456",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999885559082031
+        },
+        {
+          "text": "derek.crawford@gmail.com",
+          "label": "EMAIL",
+          "confidence": 0.9999984502792358
+        },
+        {
+          "text": "Sophie Marie",
+          "label": "GIVENNAME",
+          "confidence": 0.9999606013298035
+        },
+        {
+          "text": "Crawford",
+          "label": "SURNAME",
+          "confidence": 0.9999497532844543
+        },
+        {
+          "text": "03/15/2014",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9962061643600464
+        },
+        {
+          "text": "Ethan James",
+          "label": "GIVENNAME",
+          "confidence": 0.9343691468238831
+        },
+        {
+          "text": "Crawford",
+          "label": "SURNAME",
+          "confidence": 0.9999432563781738
+        },
+        {
+          "text": "11/22/2016",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.984499990940094
+        },
+        {
+          "text": "323075880",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9975739121437073
+        },
+        {
+          "text": "7745-2218-001",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9986871480941772
+        },
+        {
+          "text": "LI-2234-8821-OR",
+          "label": "DRIVERLICENSENUM",
+          "confidence": 0.6445586085319519
+        },
+        {
+          "text": "Newport Beach",
+          "label": "CITY",
+          "confidence": 0.9997487664222717
+        },
+        {
+          "text": "92660",
+          "label": "ZIPCODE",
+          "confidence": 0.9820523262023926
+        }
+      ],
+      "entity_count": 38
+    },
+    {
+      "name": "business_purchase_agreement",
+      "contract_text": "ASSET PURCHASE AGREEMENT\n\nThis Asset Purchase Agreement is entered into as of August 15, 2024.\n\nSELLER: Pacific Coast Brewing Company, LLC\nOregon LLC #: 112-447-821\nPrincipal: William \"Bill\" Harrison McAllister III\nSSN: 541-99-2217\nDOB: January 7, 1975\nAddress: 922 NW 14th Avenue, Portland, OR 97209\nPhone: (503) 227-4421\nEmail: bill@pacificcoastbrewing.com\n\nBUYER: Cascade Beverage Holdings, Inc.\nEIN: 93-4482217\nPrincipal: Yuki Tanaka-Morrison\nSSN: 541-33-8824\nDOB: 08/30/1982\nAddress: 3500 SE Belmont Street, Portland, OR 97214\nPhone: (971) 255-8812\nEmail: yuki@cascadebev.com\n\nPURCHASE PRICE: $2,400,000.00\n\nESCROW AGENT: Fidelity National Title\nAddress: 900 SW 5th Avenue, Suite 1600, Portland, OR 97204\nPhone: (503) 228-0021\n\nWIRE INSTRUCTIONS:\nSeller's Bank: Columbia Bank\nRouting: 123213861\nAccount: 9921-4482-LLC\n\nBuyer's Bank: Umpqua Bank\nRouting: 123205054\nAccount: 8834-7721-CHK",
+      "entities_found": [
+        {
+          "text": "112-447-821",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9988833665847778
+        },
+        {
+          "text": "William \"Bill\" Harrison",
+          "label": "GIVENNAME",
+          "confidence": 0.9998683929443359
+        },
+        {
+          "text": "McAllister III",
+          "label": "SURNAME",
+          "confidence": 0.9993177652359009
+        },
+        {
+          "text": "541-99-2217",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999877214431763
+        },
+        {
+          "text": "January 7, 1975",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9985206127166748
+        },
+        {
+          "text": "922",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9996180534362793
+        },
+        {
+          "text": "NW 14th Avenue",
+          "label": "STREET",
+          "confidence": 0.998548686504364
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8865059018135071
+        },
+        {
+          "text": "97209",
+          "label": "ZIPCODE",
+          "confidence": 0.9986436367034912
+        },
+        {
+          "text": "(503) 227-4421",
+          "label": "TELEPHONENUM",
+          "confidence": 0.999988853931427
+        },
+        {
+          "text": "bill@pacificcoastbrewing.com",
+          "label": "EMAIL",
+          "confidence": 0.9999971985816956
+        },
+        {
+          "text": "Cascade",
+          "label": "CITY",
+          "confidence": 0.3649003505706787
+        },
+        {
+          "text": "93-4482217",
+          "label": "TAXNUM",
+          "confidence": 0.8530001640319824
+        },
+        {
+          "text": "Yuki",
+          "label": "GIVENNAME",
+          "confidence": 0.9999399185180664
+        },
+        {
+          "text": "Tanaka-Morrison",
+          "label": "SURNAME",
+          "confidence": 0.9999648928642273
+        },
+        {
+          "text": "541-33-8824",
+          "label": "SOCIALNUM",
+          "confidence": 0.99998939037323
+        },
+        {
+          "text": "08/30/1982",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9985966682434082
+        },
+        {
+          "text": "3500",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9994970560073853
+        },
+        {
+          "text": "SE Belmont Street",
+          "label": "STREET",
+          "confidence": 0.9996243715286255
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.5898743867874146
+        },
+        {
+          "text": "97214",
+          "label": "ZIPCODE",
+          "confidence": 0.9987850189208984
+        },
+        {
+          "text": "(971) 255-8812",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999879002571106
+        },
+        {
+          "text": "yuki@cascadebev.com",
+          "label": "EMAIL",
+          "confidence": 0.9999975562095642
+        },
+        {
+          "text": "Fidelity",
+          "label": "GIVENNAME",
+          "confidence": 0.9896471500396729
+        },
+        {
+          "text": "900",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9994195699691772
+        },
+        {
+          "text": "SW 5th Avenue",
+          "label": "STREET",
+          "confidence": 0.9994575381278992
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.6182907819747925
+        },
+        {
+          "text": "97204",
+          "label": "ZIPCODE",
+          "confidence": 0.9983676671981812
+        },
+        {
+          "text": "(503) 228-0021",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999873042106628
+        },
+        {
+          "text": "123213861",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9959558844566345
+        },
+        {
+          "text": "9921-4482-LLC",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9977197647094727
+        },
+        {
+          "text": "Umpqua",
+          "label": "CITY",
+          "confidence": 0.8309001922607422
+        },
+        {
+          "text": "123205054",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9949073195457458
+        },
+        {
+          "text": "8834-7721-CHK",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.994054913520813
+        }
+      ],
+      "entity_count": 34
+    },
+    {
+      "name": "will_testament_complex",
+      "contract_text": "LAST WILL AND TESTAMENT\n\nI, Harold Kenneth Westbrook, of 15782 SW Beef Bend Road,\nSherwood, Oregon 97140, born on April 11, 1948, being of\nsound mind, do hereby declare this to be my Last Will.\n\nSocial Security Number: 541-04-8827\nPhone: (503) 625-4412\nEmail: hwestbrook48@frontier.net\n\nARTICLE I - FAMILY\nSpouse: Virginia \"Ginny\" Elaine Westbrook (n\u00e9e Patterson)\nDOB: October 30, 1950\nSSN: 541-04-9918\n\nChildren:\n1. Kenneth Harold Westbrook Jr.\n   DOB: 02/14/1974\n   Address: 8834 SW Garden Home Road, Portland, OR 97223\n   Phone: (503) 246-8821\n\n2. Patricia Ann Westbrook-Nguyen\n   DOB: 11/08/1977\n   Address: 2241 Cascade View Drive, Bend, OR 97701\n   Phone: (541) 388-4421\n\n3. Robert David Westbrook\n   DOB: 06/22/1980\n   Address: 445 Beach Drive, Cannon Beach, OR 97110\n   Phone: (503) 436-2218\n\nARTICLE III - SPECIFIC BEQUESTS\nTo Kenneth: Property at 15782 SW Beef Bend Road, Sherwood, OR 97140\nTo Patricia: Investment accounts at Vanguard (Acct: VG-882144-HW)\nTo Robert: Savings at First Federal (Routing: 323075880, Account: 5521-8834-SAV)\n\nEXECUTOR: Kenneth Harold Westbrook Jr.\nAttorney: Margaret Liu, Oregon Bar #072241\nAddress: 1211 SW 5th Avenue, Suite 1900, Portland, OR 97204\nPhone: (503) 222-1122",
+      "entities_found": [
+        {
+          "text": "Harold Kenneth",
+          "label": "GIVENNAME",
+          "confidence": 0.9999374151229858
+        },
+        {
+          "text": "Westbrook",
+          "label": "SURNAME",
+          "confidence": 0.9999562501907349
+        },
+        {
+          "text": "15782",
+          "label": "BUILDINGNUM",
+          "confidence": 0.8065906763076782
+        },
+        {
+          "text": "SW Beef Bend Road",
+          "label": "STREET",
+          "confidence": 0.9817581176757812
+        },
+        {
+          "text": "Sherwood",
+          "label": "CITY",
+          "confidence": 0.9971153736114502
+        },
+        {
+          "text": "97140",
+          "label": "ZIPCODE",
+          "confidence": 0.9929839372634888
+        },
+        {
+          "text": "April 11, 1948",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9525865912437439
+        },
+        {
+          "text": "541-04-8827",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999930262565613
+        },
+        {
+          "text": "(503) 625-4412",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999884366989136
+        },
+        {
+          "text": "hwestbrook48@frontier.net",
+          "label": "EMAIL",
+          "confidence": 0.9999985694885254
+        },
+        {
+          "text": "Virginia \"Ginny\" Elaine",
+          "label": "GIVENNAME",
+          "confidence": 0.9570389986038208
+        },
+        {
+          "text": "Westbrook",
+          "label": "SURNAME",
+          "confidence": 0.9999555349349976
+        },
+        {
+          "text": "Patterson",
+          "label": "SURNAME",
+          "confidence": 0.999589204788208
+        },
+        {
+          "text": "October 30, 1950",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9990568161010742
+        },
+        {
+          "text": "541-04-9918",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999870657920837
+        },
+        {
+          "text": "Kenneth Harold",
+          "label": "GIVENNAME",
+          "confidence": 0.9999573230743408
+        },
+        {
+          "text": "Westbrook Jr.",
+          "label": "SURNAME",
+          "confidence": 0.9923373460769653
+        },
+        {
+          "text": "02/14/1974",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9832599759101868
+        },
+        {
+          "text": "8834",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9968782067298889
+        },
+        {
+          "text": "SW Garden Home Road",
+          "label": "STREET",
+          "confidence": 0.9992914795875549
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.975597620010376
+        },
+        {
+          "text": "97223",
+          "label": "ZIPCODE",
+          "confidence": 0.9964889287948608
+        },
+        {
+          "text": "(503) 246-8821",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999865293502808
+        },
+        {
+          "text": "Patricia Ann",
+          "label": "GIVENNAME",
+          "confidence": 0.9999629855155945
+        },
+        {
+          "text": "Westbrook-Nguyen",
+          "label": "SURNAME",
+          "confidence": 0.9999499917030334
+        },
+        {
+          "text": "11/08/1977",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9869029521942139
+        },
+        {
+          "text": "2241",
+          "label": "BUILDINGNUM",
+          "confidence": 0.999428391456604
+        },
+        {
+          "text": "Cascade View Drive",
+          "label": "STREET",
+          "confidence": 0.9997348189353943
+        },
+        {
+          "text": "Bend",
+          "label": "CITY",
+          "confidence": 0.9975347518920898
+        },
+        {
+          "text": "97701",
+          "label": "ZIPCODE",
+          "confidence": 0.9970582723617554
+        },
+        {
+          "text": "(541) 388-4421",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999861717224121
+        },
+        {
+          "text": "Robert David",
+          "label": "GIVENNAME",
+          "confidence": 0.9906154274940491
+        },
+        {
+          "text": "Westbrook",
+          "label": "SURNAME",
+          "confidence": 0.9999449253082275
+        },
+        {
+          "text": "06/22/1980",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9866190552711487
+        },
+        {
+          "text": "445",
+          "label": "BUILDINGNUM",
+          "confidence": 0.7344687581062317
+        },
+        {
+          "text": "Beach Drive",
+          "label": "STREET",
+          "confidence": 0.9998327493667603
+        },
+        {
+          "text": "Cannon Beach",
+          "label": "CITY",
+          "confidence": 0.9997687935829163
+        },
+        {
+          "text": "97110",
+          "label": "ZIPCODE",
+          "confidence": 0.9979685544967651
+        },
+        {
+          "text": "(503) 436-2218",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999876022338867
+        },
+        {
+          "text": "Kenneth",
+          "label": "GIVENNAME",
+          "confidence": 0.9999517798423767
+        },
+        {
+          "text": "15782",
+          "label": "BUILDINGNUM",
+          "confidence": 0.8630679845809937
+        },
+        {
+          "text": "SW Beef Bend Road",
+          "label": "STREET",
+          "confidence": 0.9982964396476746
+        },
+        {
+          "text": "Sherwood",
+          "label": "CITY",
+          "confidence": 0.9986477494239807
+        },
+        {
+          "text": "97140",
+          "label": "ZIPCODE",
+          "confidence": 0.9977093935012817
+        },
+        {
+          "text": "Patricia",
+          "label": "GIVENNAME",
+          "confidence": 0.9999487400054932
+        },
+        {
+          "text": "VG-882144-HW",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.8163652420043945
+        },
+        {
+          "text": "Robert",
+          "label": "GIVENNAME",
+          "confidence": 0.9996463060379028
+        },
+        {
+          "text": "323075880",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9945535659790039
+        },
+        {
+          "text": "5521-8834-SAV",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9973705410957336
+        },
+        {
+          "text": "Kenneth Harold",
+          "label": "GIVENNAME",
+          "confidence": 0.9999375343322754
+        },
+        {
+          "text": "Westbrook Jr",
+          "label": "SURNAME",
+          "confidence": 0.9997983574867249
+        },
+        {
+          "text": "Margaret",
+          "label": "GIVENNAME",
+          "confidence": 0.9980573058128357
+        },
+        {
+          "text": "Liu",
+          "label": "SURNAME",
+          "confidence": 0.9999308586120605
+        },
+        {
+          "text": "1211",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9993442296981812
+        },
+        {
+          "text": "SW 5th Avenue",
+          "label": "STREET",
+          "confidence": 0.9992837905883789
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.9289456605911255
+        },
+        {
+          "text": "97204",
+          "label": "ZIPCODE",
+          "confidence": 0.9973852038383484
+        },
+        {
+          "text": "(503) 222-1122",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999879002571106
+        }
+      ],
+      "entity_count": 58
+    },
+    {
+      "name": "prenuptial_agreement",
+      "contract_text": "PRENUPTIAL AGREEMENT\n\nThis Prenuptial Agreement is entered into on September 1, 2024, between:\n\nPARTY A: Alexander Dmitri Volkov\nDate of Birth: March 22, 1990\nCitizenship: United States (naturalized)\nSSN: 541-77-3312\nAddress: 4401 SW Corbett Avenue, Unit 801, Portland, OR 97239\nPhone: (503) 224-7718\nEmail: alex.volkov@protonmail.com\nEmployer: Intel Corporation, Hillsboro, OR 97124\n\nPARTY B: Sophia Grace Bennett\nDate of Birth: August 15, 1992\nSSN: 541-55-8821\nAddress: 2288 NW Glisan Street, Apt 4C, Portland, OR 97210\nPhone: (971) 340-2214\nEmail: sophia.bennett92@gmail.com\nEmployer: OHSU, 3181 SW Sam Jackson Park Rd, Portland, OR 97239\n\nFINANCIAL DISCLOSURE - PARTY A:\nChecking: First Republic Bank (Routing: 321081669, Account: 3312-7718-CHK)\nSavings: $127,000\n401(k) at Fidelity: $340,000\nStock portfolio: $89,000\n\nFINANCIAL DISCLOSURE - PARTY B:\nChecking: US Bank (Routing: 123000220, Account: 5521-2214-CHK)\nStudent loans: $142,000\nSavings: $45,000\n\nWITNESSES:\n1. David Park, (503) 555-8812, 1122 SE Ankeny St, Portland, OR 97214\n2. Rachel Goldstein, (503) 555-4418, 3345 NE Broadway, Portland, OR 97232\n\nAttorney for Party A: James Whitfield, Bar #088221\nAttorney for Party B: Nina Patel, Bar #092218",
+      "entities_found": [
+        {
+          "text": "Alexander Dmitri",
+          "label": "GIVENNAME",
+          "confidence": 0.9999712705612183
+        },
+        {
+          "text": "Volkov",
+          "label": "SURNAME",
+          "confidence": 0.9999651908874512
+        },
+        {
+          "text": "March 22, 1990",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9978386759757996
+        },
+        {
+          "text": "541-77-3312",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999881982803345
+        },
+        {
+          "text": "4401",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9993845224380493
+        },
+        {
+          "text": "SW Corbett Avenue",
+          "label": "STREET",
+          "confidence": 0.9992550611495972
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.7287160158157349
+        },
+        {
+          "text": "97239",
+          "label": "ZIPCODE",
+          "confidence": 0.9980134963989258
+        },
+        {
+          "text": "(503) 224-7718",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999893307685852
+        },
+        {
+          "text": "alex.volkov@protonmail.com",
+          "label": "EMAIL",
+          "confidence": 0.9999980926513672
+        },
+        {
+          "text": "Hillsboro",
+          "label": "CITY",
+          "confidence": 0.9995617866516113
+        },
+        {
+          "text": "97124",
+          "label": "ZIPCODE",
+          "confidence": 0.9896796941757202
+        },
+        {
+          "text": "Sophia Grace",
+          "label": "GIVENNAME",
+          "confidence": 0.9999639987945557
+        },
+        {
+          "text": "Bennett",
+          "label": "SURNAME",
+          "confidence": 0.9999619126319885
+        },
+        {
+          "text": "August 15, 1992",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9941353797912598
+        },
+        {
+          "text": "541-55-8821",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999910593032837
+        },
+        {
+          "text": "2288",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9990053772926331
+        },
+        {
+          "text": "NW Glisan Street",
+          "label": "STREET",
+          "confidence": 0.9993898272514343
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8013800382614136
+        },
+        {
+          "text": "97210",
+          "label": "ZIPCODE",
+          "confidence": 0.9968645572662354
+        },
+        {
+          "text": "(971) 340-2214",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999881386756897
+        },
+        {
+          "text": "sophia.bennett92@gmail.com",
+          "label": "EMAIL",
+          "confidence": 0.9999983906745911
+        },
+        {
+          "text": "3181 SW Sam Jackson Park Rd",
+          "label": "STREET",
+          "confidence": 0.9071393609046936
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.943574845790863
+        },
+        {
+          "text": "97239",
+          "label": "ZIPCODE",
+          "confidence": 0.9960994720458984
+        },
+        {
+          "text": "321081669",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9961592555046082
+        },
+        {
+          "text": "3312-7718-",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9269973635673523
+        },
+        {
+          "text": "CHK",
+          "label": "EMAIL",
+          "confidence": 0.5351653099060059
+        },
+        {
+          "text": "123000220",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9962944984436035
+        },
+        {
+          "text": "5521-2214-",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.8854249715805054
+        },
+        {
+          "text": "CHK",
+          "label": "EMAIL",
+          "confidence": 0.7102441191673279
+        },
+        {
+          "text": "David",
+          "label": "GIVENNAME",
+          "confidence": 0.9999315738677979
+        },
+        {
+          "text": "Park",
+          "label": "SURNAME",
+          "confidence": 0.9998970031738281
+        },
+        {
+          "text": "(503) 555-8812",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999825954437256
+        },
+        {
+          "text": "1122 SE Ankeny St",
+          "label": "STREET",
+          "confidence": 0.876761257648468
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.6721159219741821
+        },
+        {
+          "text": "97214",
+          "label": "ZIPCODE",
+          "confidence": 0.9970238208770752
+        },
+        {
+          "text": "Rachel",
+          "label": "GIVENNAME",
+          "confidence": 0.9999744892120361
+        },
+        {
+          "text": "Goldstein",
+          "label": "SURNAME",
+          "confidence": 0.9999552369117737
+        },
+        {
+          "text": "(503) 555-4418",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999821782112122
+        },
+        {
+          "text": "3345",
+          "label": "BUILDINGNUM",
+          "confidence": 0.4164179861545563
+        },
+        {
+          "text": "NE Broadway",
+          "label": "STREET",
+          "confidence": 0.9991009831428528
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.6678470969200134
+        },
+        {
+          "text": "97232",
+          "label": "ZIPCODE",
+          "confidence": 0.9963409900665283
+        },
+        {
+          "text": "James",
+          "label": "GIVENNAME",
+          "confidence": 0.9252189993858337
+        },
+        {
+          "text": "Whitfield",
+          "label": "SURNAME",
+          "confidence": 0.9998854398727417
+        },
+        {
+          "text": "Nina",
+          "label": "GIVENNAME",
+          "confidence": 0.9998703002929688
+        },
+        {
+          "text": "Patel",
+          "label": "SURNAME",
+          "confidence": 0.9999499320983887
+        }
+      ],
+      "entity_count": 48
+    },
+    {
+      "name": "contractor_agreement_construction",
+      "contract_text": "INDEPENDENT CONTRACTOR AGREEMENT\n\nDate: July 10, 2024\n\nPROPERTY OWNER: Linda and George Yamamoto\nAddress: 5678 SE Reed College Place, Portland, OR 97202\nPhone: (503) 771-2234\nEmail: g.yamamoto@comcast.net\n\nCONTRACTOR: Rodriguez & Sons Construction, LLC\nOregon CCB #: 224418\nPrincipal: Carlos Eduardo Rodriguez\nSSN: 541-88-2214\nDOB: 04/18/1976\nAddress: 11234 SE Foster Road, Portland, OR 97266\nPhone: (503) 774-8821\nEmail: carlos@rodriguezcons.com\n\nSCOPE OF WORK: Kitchen and bathroom remodel\nAddress: 5678 SE Reed College Place, Portland, OR 97202\n\nCONTRACT PRICE: $87,500.00\n\nPAYMENT SCHEDULE:\n30% upon signing: $26,250.00\n40% at rough-in: $35,000.00\n30% upon completion: $26,250.00\n\nPAYMENT METHOD:\nContractor's bank details:\nBank: Riverview Community Bank\nRouting: 125108997\nAccount: 2214-8821-BIZ\n\nInsurance: Hartford (Policy: HC-884421-OR)\nBond: Western Surety (Bond #: WS-2024-44821)",
+      "entities_found": [
+        {
+          "text": "Linda",
+          "label": "GIVENNAME",
+          "confidence": 0.9999600648880005
+        },
+        {
+          "text": "George",
+          "label": "GIVENNAME",
+          "confidence": 0.9999732971191406
+        },
+        {
+          "text": "Yamamoto",
+          "label": "SURNAME",
+          "confidence": 0.9999648928642273
+        },
+        {
+          "text": "5678 SE",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9269843101501465
+        },
+        {
+          "text": "Reed College Place",
+          "label": "STREET",
+          "confidence": 0.9960888028144836
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.948270857334137
+        },
+        {
+          "text": "97202",
+          "label": "ZIPCODE",
+          "confidence": 0.9984074831008911
+        },
+        {
+          "text": "(503) 771-2234",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999890327453613
+        },
+        {
+          "text": "g.yamamoto@comcast.net",
+          "label": "EMAIL",
+          "confidence": 0.9999988675117493
+        },
+        {
+          "text": "Oregon",
+          "label": "CITY",
+          "confidence": 0.5404555201530457
+        },
+        {
+          "text": "224418",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.7907785773277283
+        },
+        {
+          "text": "Carlos Eduardo",
+          "label": "GIVENNAME",
+          "confidence": 0.9999729990959167
+        },
+        {
+          "text": "Rodriguez",
+          "label": "SURNAME",
+          "confidence": 0.9999237060546875
+        },
+        {
+          "text": "541-88-2214",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999910593032837
+        },
+        {
+          "text": "04/18/1976",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9992485046386719
+        },
+        {
+          "text": "11234",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9988987445831299
+        },
+        {
+          "text": "SE Foster Road",
+          "label": "STREET",
+          "confidence": 0.9957586526870728
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8364549279212952
+        },
+        {
+          "text": "97266",
+          "label": "ZIPCODE",
+          "confidence": 0.9984966516494751
+        },
+        {
+          "text": "(503) 774-8821",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999890923500061
+        },
+        {
+          "text": "carlos@rodriguezcons.com",
+          "label": "EMAIL",
+          "confidence": 0.9999990463256836
+        },
+        {
+          "text": "5678 SE",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9322364926338196
+        },
+        {
+          "text": "Reed College Place",
+          "label": "STREET",
+          "confidence": 0.9968691468238831
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8465339541435242
+        },
+        {
+          "text": "97202",
+          "label": "ZIPCODE",
+          "confidence": 0.9984776973724365
+        },
+        {
+          "text": "125108997",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9978313446044922
+        },
+        {
+          "text": "2214-8821-BIZ",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9807201623916626
+        },
+        {
+          "text": "Hartford",
+          "label": "CITY",
+          "confidence": 0.9650380611419678
+        },
+        {
+          "text": "WS-2024-448",
+          "label": "TAXNUM",
+          "confidence": 0.43533286452293396
+        }
+      ],
+      "entity_count": 29
+    },
+    {
+      "name": "adoption_petition",
+      "contract_text": "PETITION FOR ADOPTION\n\nIN THE CIRCUIT COURT OF THE STATE OF OREGON\nFOR THE COUNTY OF WASHINGTON\n\nCase No. 24-AD-00147\n\nPETITIONERS:\nJason Michael Torres\nDOB: 01/25/1986\nSSN: 541-44-7789\nAddress: 3421 NW 185th Avenue, Beaverton, OR 97006\nPhone: (503) 645-2218\nEmail: jason.torres86@gmail.com\nEmployer: Nike Inc., One Bowerman Drive, Beaverton, OR 97005\n\nMichelle Lee Torres (n\u00e9e Kim)\nDOB: 09/03/1988\nSSN: 541-22-5534\nAddress: 3421 NW 185th Avenue, Beaverton, OR 97006\nPhone: (503) 645-2219\nEmail: michelle.torres@nike.com\n\nCHILD:\nCurrent Legal Name: Lily Mae Johnson\nDate of Birth: February 14, 2022\nPlace of Birth: Providence Portland Medical Center\nCurrent Address: Foster home, details sealed\n\nBIRTH MOTHER: Jennifer Ann Johnson\nDOB: 11/17/1999\nLast Known Address: 892 SE 82nd Avenue, Portland, OR 97216\n\nATTORNEY: Sandra Okonkwo, Bar #078834\nAddress: 5200 SW Macadam Avenue, Suite 160, Portland, OR 97239\nPhone: (503) 452-8821",
+      "entities_found": [
+        {
+          "text": "Jason Michael",
+          "label": "GIVENNAME",
+          "confidence": 0.999949038028717
+        },
+        {
+          "text": "Torres",
+          "label": "SURNAME",
+          "confidence": 0.999946117401123
+        },
+        {
+          "text": "01/25/1986",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9987305998802185
+        },
+        {
+          "text": "541-44-7789",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999861717224121
+        },
+        {
+          "text": "3421",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9976137280464172
+        },
+        {
+          "text": "NW 185th Avenue",
+          "label": "STREET",
+          "confidence": 0.9978073835372925
+        },
+        {
+          "text": "Beaverton",
+          "label": "CITY",
+          "confidence": 0.9992446303367615
+        },
+        {
+          "text": "97006",
+          "label": "ZIPCODE",
+          "confidence": 0.9985848665237427
+        },
+        {
+          "text": "(503) 645-2218",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999883770942688
+        },
+        {
+          "text": "jason.torres86@gmail.com",
+          "label": "EMAIL",
+          "confidence": 0.9999982714653015
+        },
+        {
+          "text": "One Bowerman Drive",
+          "label": "STREET",
+          "confidence": 0.9998453855514526
+        },
+        {
+          "text": "Beaverton",
+          "label": "CITY",
+          "confidence": 0.999093234539032
+        },
+        {
+          "text": "97005",
+          "label": "ZIPCODE",
+          "confidence": 0.9969520568847656
+        },
+        {
+          "text": "Michelle Lee",
+          "label": "GIVENNAME",
+          "confidence": 0.9999628067016602
+        },
+        {
+          "text": "Torres",
+          "label": "SURNAME",
+          "confidence": 0.999933123588562
+        },
+        {
+          "text": "Kim",
+          "label": "SURNAME",
+          "confidence": 0.9997671246528625
+        },
+        {
+          "text": "09/03/1988",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9987452030181885
+        },
+        {
+          "text": "541-22-5534",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999815821647644
+        },
+        {
+          "text": "3421",
+          "label": "BUILDINGNUM",
+          "confidence": 0.99212646484375
+        },
+        {
+          "text": "NW 185th Avenue",
+          "label": "STREET",
+          "confidence": 0.9976890087127686
+        },
+        {
+          "text": "Beaverton",
+          "label": "CITY",
+          "confidence": 0.9984481930732727
+        },
+        {
+          "text": "97006",
+          "label": "ZIPCODE",
+          "confidence": 0.9986244440078735
+        },
+        {
+          "text": "(503) 645-2219",
+          "label": "TELEPHONENUM",
+          "confidence": 0.999987781047821
+        },
+        {
+          "text": "michelle.torres@nike.com",
+          "label": "EMAIL",
+          "confidence": 0.9999983310699463
+        },
+        {
+          "text": "Lily Mae",
+          "label": "GIVENNAME",
+          "confidence": 0.9999629855155945
+        },
+        {
+          "text": "Johnson",
+          "label": "SURNAME",
+          "confidence": 0.9999305009841919
+        },
+        {
+          "text": "February 14, 2022",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.7264566421508789
+        },
+        {
+          "text": "Providence Portland Medical Center",
+          "label": "CITY",
+          "confidence": 0.9998137950897217
+        },
+        {
+          "text": "Jennifer Ann",
+          "label": "GIVENNAME",
+          "confidence": 0.9999693036079407
+        },
+        {
+          "text": "Johnson",
+          "label": "SURNAME",
+          "confidence": 0.9999262094497681
+        },
+        {
+          "text": "11/17/1999",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9980385303497314
+        },
+        {
+          "text": "892",
+          "label": "BUILDINGNUM",
+          "confidence": 0.998024582862854
+        },
+        {
+          "text": "SE 82nd Avenue",
+          "label": "STREET",
+          "confidence": 0.9994827508926392
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.9730708003044128
+        },
+        {
+          "text": "97216",
+          "label": "ZIPCODE",
+          "confidence": 0.9979196786880493
+        },
+        {
+          "text": "Sandra",
+          "label": "GIVENNAME",
+          "confidence": 0.9999659657478333
+        },
+        {
+          "text": "Okonkwo",
+          "label": "SURNAME",
+          "confidence": 0.9999616742134094
+        },
+        {
+          "text": "5200",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9991340637207031
+        },
+        {
+          "text": "SW Macadam Avenue",
+          "label": "STREET",
+          "confidence": 0.9996234178543091
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8576613664627075
+        },
+        {
+          "text": "97239",
+          "label": "ZIPCODE",
+          "confidence": 0.9978883266448975
+        },
+        {
+          "text": "(503) 452-8821",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999884366989136
+        }
+      ],
+      "entity_count": 42
+    },
+    {
+      "name": "personal_injury_claim",
+      "contract_text": "PERSONAL INJURY CLAIM\n\nCLAIMANT INFORMATION:\nName: Francisco Javier Gutierrez-Lopez\nDate of Birth: 07/14/1978\nSSN: 541-33-4418\nAddress: 2567 NE Sandy Boulevard, Portland, OR 97232\nPhone: (503) 288-7721\nEmail: fjgutierrez@outlook.com\nEmployer: Portland Public Schools\nEmployee ID: PPS-44821\n\nINCIDENT DETAILS:\nDate: March 15, 2024\nLocation: Intersection of NE 33rd Avenue and NE Broadway, Portland, OR 97232\nPolice Report #: PPB-2024-08821\n\nDEFENDANT/AT-FAULT DRIVER:\nName: Brittany Nicole Simmons\nDOB: 12/02/1996\nAddress: 1890 SE Woodstock Blvd, Portland, OR 97202\nInsurance: State Farm, Policy #: SF-2241-8834-OR\nPhone: (503) 771-4412\n\nMEDICAL PROVIDERS:\nDr. Ahmed Hassan, Providence Portland\nNPI: 1447882190\nPhone: (503) 215-2241\n\nPT: Apex Physical Therapy\nAddress: 1234 NE 42nd Avenue, Portland, OR 97213\nPhone: (503) 281-4421\n\nATTORNEY:\nRoberto Mendez, Esq.\nBar #: 084412\nFirm: Mendez & Associates\nAddress: 1500 SW 1st Avenue, Suite 900, Portland, OR 97201\nPhone: (503) 228-4421\nEmail: rmendez@mendezlaw.com",
+      "entities_found": [
+        {
+          "text": "Francisco Javier",
+          "label": "GIVENNAME",
+          "confidence": 0.9999608993530273
+        },
+        {
+          "text": "Gutierrez-Lopez",
+          "label": "SURNAME",
+          "confidence": 0.9999553561210632
+        },
+        {
+          "text": "07/14/1978",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9985197186470032
+        },
+        {
+          "text": "541-33-4418",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999901056289673
+        },
+        {
+          "text": "2567",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9989186525344849
+        },
+        {
+          "text": "NE Sandy Boulevard",
+          "label": "STREET",
+          "confidence": 0.9941891431808472
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.9645565152168274
+        },
+        {
+          "text": "97232",
+          "label": "ZIPCODE",
+          "confidence": 0.9963816404342651
+        },
+        {
+          "text": "(503) 288-7721",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999889135360718
+        },
+        {
+          "text": "fjgutierrez@outlook.com",
+          "label": "EMAIL",
+          "confidence": 0.9999983906745911
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.9983161687850952
+        },
+        {
+          "text": "PPS-44821",
+          "label": "IDCARDNUM",
+          "confidence": 0.6251304149627686
+        },
+        {
+          "text": "Intersection of NE 33rd Avenue and NE Broadway",
+          "label": "STREET",
+          "confidence": 0.9990652203559875
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.9645273089408875
+        },
+        {
+          "text": "97232",
+          "label": "ZIPCODE",
+          "confidence": 0.9946607947349548
+        },
+        {
+          "text": "Brittany Nicole",
+          "label": "GIVENNAME",
+          "confidence": 0.9999697208404541
+        },
+        {
+          "text": "Simmons",
+          "label": "SURNAME",
+          "confidence": 0.999965250492096
+        },
+        {
+          "text": "12/02/1996",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9987845420837402
+        },
+        {
+          "text": "1890",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9953632354736328
+        },
+        {
+          "text": "SE Woodstock Blvd",
+          "label": "STREET",
+          "confidence": 0.9996699094772339
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.9371731877326965
+        },
+        {
+          "text": "97202",
+          "label": "ZIPCODE",
+          "confidence": 0.9969127178192139
+        },
+        {
+          "text": "SF-2241-8834-OR",
+          "label": "TAXNUM",
+          "confidence": 0.9777538776397705
+        },
+        {
+          "text": "(503) 771-4412",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999887943267822
+        },
+        {
+          "text": "Ahmed",
+          "label": "GIVENNAME",
+          "confidence": 0.7619407773017883
+        },
+        {
+          "text": "Hassan",
+          "label": "SURNAME",
+          "confidence": 0.8354184031486511
+        },
+        {
+          "text": "Providence Portland",
+          "label": "CITY",
+          "confidence": 0.9996923804283142
+        },
+        {
+          "text": "1447882190",
+          "label": "SOCIALNUM",
+          "confidence": 0.9963877201080322
+        },
+        {
+          "text": "(503) 215-2241",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999876022338867
+        },
+        {
+          "text": "1234",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9988381862640381
+        },
+        {
+          "text": "NE 42nd Avenue",
+          "label": "STREET",
+          "confidence": 0.9960222244262695
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.9569767117500305
+        },
+        {
+          "text": "97213",
+          "label": "ZIPCODE",
+          "confidence": 0.9981546401977539
+        },
+        {
+          "text": "(503) 281-4421",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999882578849792
+        },
+        {
+          "text": "Roberto",
+          "label": "GIVENNAME",
+          "confidence": 0.9999698400497437
+        },
+        {
+          "text": "Mendez",
+          "label": "SURNAME",
+          "confidence": 0.9998959898948669
+        },
+        {
+          "text": "1500",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9991387128829956
+        },
+        {
+          "text": "SW 1st Avenue",
+          "label": "STREET",
+          "confidence": 0.9996957778930664
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.9184094667434692
+        },
+        {
+          "text": "97201",
+          "label": "ZIPCODE",
+          "confidence": 0.9975735545158386
+        },
+        {
+          "text": "(503) 228-4421",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999887347221375
+        },
+        {
+          "text": "rmendez@mendezlaw.com",
+          "label": "EMAIL",
+          "confidence": 0.9999985098838806
+        }
+      ],
+      "entity_count": 42
+    },
+    {
+      "name": "commercial_lease_restaurant",
+      "contract_text": "COMMERCIAL LEASE AGREEMENT\n\nLANDLORD: Burnside Properties LLC\nManager: Steven Douglas Wright\nAddress: 820 SW Morrison Street, Suite 710, Portland, OR 97205\nPhone: (503) 227-8834\nEmail: swright@burnsideprop.com\nEIN: 93-2241887\n\nTENANT: Sakura Ramen House LLC\nManager: Kenji Watanabe\nSSN: 541-77-2218\nDOB: 10/14/1984\nAddress: 4401 N Williams Avenue, Portland, OR 97217\nPhone: (971) 271-4421\nEmail: kenji@sakuraramen.com\n\nPREMISES: 1234 NE Alberta Street, Portland, OR 97211\nSquare Footage: 2,400 sq ft\n\nLEASE TERMS:\nMonthly Rent: $4,200.00\nLease Period: October 1, 2024 - September 30, 2029\nSecurity Deposit: $8,400.00\n\nTENANT'S BANKING:\nBank: Bank of America\nRouting: 125000024\nAccount: KW-2218-4421-BIZ\n\nGUARANTOR: Hiroshi Watanabe (father)\nAddress: 8821 SW Barbur Blvd, Portland, OR 97219\nPhone: (503) 245-2218\nSSN: 541-08-4421",
+      "entities_found": [
+        {
+          "text": "Steven Douglas",
+          "label": "GIVENNAME",
+          "confidence": 0.9999643564224243
+        },
+        {
+          "text": "Wright",
+          "label": "SURNAME",
+          "confidence": 0.9999423027038574
+        },
+        {
+          "text": "820",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9996119141578674
+        },
+        {
+          "text": "SW Morrison Street",
+          "label": "STREET",
+          "confidence": 0.9996605515480042
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.7558087110519409
+        },
+        {
+          "text": "97205",
+          "label": "ZIPCODE",
+          "confidence": 0.9983022212982178
+        },
+        {
+          "text": "(503) 227-8834",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999887347221375
+        },
+        {
+          "text": "swright@burnsideprop.com",
+          "label": "EMAIL",
+          "confidence": 0.9999968409538269
+        },
+        {
+          "text": "93-2241887",
+          "label": "DRIVERLICENSENUM",
+          "confidence": 0.9136145710945129
+        },
+        {
+          "text": "Sakura",
+          "label": "GIVENNAME",
+          "confidence": 0.9999352693557739
+        },
+        {
+          "text": "Kenji",
+          "label": "GIVENNAME",
+          "confidence": 0.9999768733978271
+        },
+        {
+          "text": "Watanabe",
+          "label": "SURNAME",
+          "confidence": 0.999965250492096
+        },
+        {
+          "text": "541-77-2218",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999895095825195
+        },
+        {
+          "text": "10/14/1984",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9979651570320129
+        },
+        {
+          "text": "4401",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9990633726119995
+        },
+        {
+          "text": "N Williams Avenue",
+          "label": "STREET",
+          "confidence": 0.9997698664665222
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.7763042449951172
+        },
+        {
+          "text": "97217",
+          "label": "ZIPCODE",
+          "confidence": 0.9985276460647583
+        },
+        {
+          "text": "(971) 271-4421",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999874234199524
+        },
+        {
+          "text": "kenji@sakuraramen.com",
+          "label": "EMAIL",
+          "confidence": 0.9999890327453613
+        },
+        {
+          "text": "1234",
+          "label": "BUILDINGNUM",
+          "confidence": 0.784968912601471
+        },
+        {
+          "text": "NE Alberta Street",
+          "label": "STREET",
+          "confidence": 0.9994460344314575
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8308468461036682
+        },
+        {
+          "text": "97211",
+          "label": "ZIPCODE",
+          "confidence": 0.9965159296989441
+        },
+        {
+          "text": "125000024",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9971744418144226
+        },
+        {
+          "text": "KW-2218-4421-",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9895002841949463
+        },
+        {
+          "text": "Hiroshi",
+          "label": "GIVENNAME",
+          "confidence": 0.999981164932251
+        },
+        {
+          "text": "Watanabe",
+          "label": "SURNAME",
+          "confidence": 0.9999645948410034
+        },
+        {
+          "text": "8821",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9979197978973389
+        },
+        {
+          "text": "SW Barbur Blvd",
+          "label": "STREET",
+          "confidence": 0.9997657537460327
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.5392003059387207
+        },
+        {
+          "text": "97219",
+          "label": "ZIPCODE",
+          "confidence": 0.9987582564353943
+        },
+        {
+          "text": "(503) 245-2218",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999887347221375
+        },
+        {
+          "text": "541-08-4421",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999913573265076
+        }
+      ],
+      "entity_count": 34
+    },
+    {
+      "name": "bankruptcy_petition",
+      "contract_text": "VOLUNTARY PETITION FOR BANKRUPTCY\nChapter 7\n\nDEBTOR: Craig Allen Morrison\nSSN: 541-55-7734\nDOB: 08/21/1979\nAddress: 3456 SE Division Street, Apt 2C, Portland, OR 97202\nPhone: (503) 231-4418\nEmail: c.morrison79@gmail.com\n\nSPOUSE: Rachel Anne Morrison (not filing)\nSSN: 541-55-8821\n\nATTORNEY: Legal Aid Services of Oregon\nAttorney: Priya Sharma, Bar #091124\nAddress: 520 SW 6th Avenue, Suite 700, Portland, OR 97204\nPhone: (503) 224-4086\n\nDEBTOR'S EMPLOYMENT:\nEmployer: Fred Meyer\nPosition: Assistant Manager\nAddress: 3805 SE Hawthorne Blvd, Portland, OR 97214\nMonthly Income: $3,800.00\n\nCREDITORS:\n1. Chase Bank - Credit Card\n   Account: 4482-XXXX-XXXX-8821\n   Balance: $14,500\n   \n2. Capital One Auto Finance\n   Account: CO-7734-2219\n   Vehicle: 2019 Honda Civic\n   Balance: $8,200\n   \n3. Providence Health\n   Account: PH-44821-CM\n   Medical debt: $23,400\n   \n4. Oregon Student Aid\n   Account: OSAC-541557734\n   Balance: $47,000\n\nBANK ACCOUNTS:\nOnPoint Credit Union\nRouting: 323075880\nChecking: 7734-4418-001\nSavings: 7734-4418-002\nBalance: $342.17",
+      "entities_found": [
+        {
+          "text": "Craig Allen",
+          "label": "GIVENNAME",
+          "confidence": 0.9999595284461975
+        },
+        {
+          "text": "Morrison",
+          "label": "SURNAME",
+          "confidence": 0.9999606609344482
+        },
+        {
+          "text": "541-55-7734",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999905824661255
+        },
+        {
+          "text": "08/21/1979",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9989491105079651
+        },
+        {
+          "text": "3456",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9989883899688721
+        },
+        {
+          "text": "SE Division Street",
+          "label": "STREET",
+          "confidence": 0.9995548725128174
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8279513120651245
+        },
+        {
+          "text": "97202",
+          "label": "ZIPCODE",
+          "confidence": 0.9985659718513489
+        },
+        {
+          "text": "(503) 231-4418",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999891519546509
+        },
+        {
+          "text": "c.morrison79@gmail.com",
+          "label": "EMAIL",
+          "confidence": 0.999998927116394
+        },
+        {
+          "text": "Rachel Anne",
+          "label": "GIVENNAME",
+          "confidence": 0.9999726414680481
+        },
+        {
+          "text": "Morrison",
+          "label": "SURNAME",
+          "confidence": 0.9999637603759766
+        },
+        {
+          "text": "541-55-8821",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999918937683105
+        },
+        {
+          "text": "Priya",
+          "label": "GIVENNAME",
+          "confidence": 0.9999698996543884
+        },
+        {
+          "text": "Sharma",
+          "label": "SURNAME",
+          "confidence": 0.999869704246521
+        },
+        {
+          "text": "520",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9993531107902527
+        },
+        {
+          "text": "SW 6th Avenue",
+          "label": "STREET",
+          "confidence": 0.9997256398200989
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.725322961807251
+        },
+        {
+          "text": "97204",
+          "label": "ZIPCODE",
+          "confidence": 0.9982544183731079
+        },
+        {
+          "text": "(503) 224-4086",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999887347221375
+        },
+        {
+          "text": "Fred",
+          "label": "GIVENNAME",
+          "confidence": 0.9999144077301025
+        },
+        {
+          "text": "Meyer",
+          "label": "SURNAME",
+          "confidence": 0.9999275207519531
+        },
+        {
+          "text": "3805",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9975776672363281
+        },
+        {
+          "text": "SE Hawthorne Blvd",
+          "label": "STREET",
+          "confidence": 0.9996195435523987
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.6023939847946167
+        },
+        {
+          "text": "97214",
+          "label": "ZIPCODE",
+          "confidence": 0.9986927509307861
+        },
+        {
+          "text": "4482-XXXX-XXXX-8821",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.956810712814331
+        },
+        {
+          "text": "Providence",
+          "label": "CITY",
+          "confidence": 0.9955563545227051
+        },
+        {
+          "text": "PH-44821-CM",
+          "label": "IDCARDNUM",
+          "confidence": 0.9978312253952026
+        },
+        {
+          "text": "Oregon",
+          "label": "CITY",
+          "confidence": 0.5431107878684998
+        },
+        {
+          "text": "OS",
+          "label": "DRIVERLICENSENUM",
+          "confidence": 0.4345896244049072
+        },
+        {
+          "text": "-541557734",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.7725817561149597
+        },
+        {
+          "text": "323075880",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9975223541259766
+        },
+        {
+          "text": "7734-4418-001",
+          "label": "TAXNUM",
+          "confidence": 0.5590773820877075
+        },
+        {
+          "text": "7734-4418-002",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.4987255930900574
+        }
+      ],
+      "entity_count": 35
+    },
+    {
+      "name": "immigration_sponsorship",
+      "contract_text": "AFFIDAVIT OF SUPPORT (Form I-864)\n\nSPONSOR (Petitioner):\nName: David Olusegun Adeyemi\nDate of Birth: 04/12/1980\nSSN: 541-88-4421\nA-Number: A-209-441-882\nAddress: 7821 N Denver Avenue, Portland, OR 97217\nPhone: (503) 289-4418\nEmail: david.adeyemi@intel.com\nEmployer: Intel Corporation\nAnnual Income: $125,000\n\nINTENDING IMMIGRANT:\nName: Folake Adeyemi (spouse)\nDate of Birth: 11/28/1983\nPassport: A09882441 (Nigeria)\nCurrent Address: 15 Adeola Odeku Street, Victoria Island, Lagos, Nigeria\n\nJOINT SPONSOR:\nName: Michael Patrick O'Brien\nSSN: 541-22-7718\nAddress: 4521 SE Woodstock Blvd, Portland, OR 97206\nPhone: (503) 777-2241\nEmployer: Portland State University\nAnnual Income: $95,000\n\nSPONSOR'S ASSETS:\nBank: Chase\nRouting: 325070760\nAccount: 4421-8834-CHK\nSavings: $67,000\nProperty value: $485,000",
+      "entities_found": [
+        {
+          "text": "David Olusegun",
+          "label": "GIVENNAME",
+          "confidence": 0.9999781250953674
+        },
+        {
+          "text": "Adeyemi",
+          "label": "SURNAME",
+          "confidence": 0.9999642372131348
+        },
+        {
+          "text": "04/12/1980",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9984743595123291
+        },
+        {
+          "text": "541-88-4421",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999903440475464
+        },
+        {
+          "text": "A-209-441-882",
+          "label": "DRIVERLICENSENUM",
+          "confidence": 0.8784043192863464
+        },
+        {
+          "text": "7821",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9993796348571777
+        },
+        {
+          "text": "N Denver Avenue",
+          "label": "STREET",
+          "confidence": 0.9997813701629639
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.9256648421287537
+        },
+        {
+          "text": "97217",
+          "label": "ZIPCODE",
+          "confidence": 0.9986531138420105
+        },
+        {
+          "text": "(503) 289-4418",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999887347221375
+        },
+        {
+          "text": "david.adeyemi@intel.com",
+          "label": "EMAIL",
+          "confidence": 0.9999987483024597
+        },
+        {
+          "text": "Folake",
+          "label": "GIVENNAME",
+          "confidence": 0.9999613165855408
+        },
+        {
+          "text": "Adeyemi",
+          "label": "SURNAME",
+          "confidence": 0.9999626278877258
+        },
+        {
+          "text": "11/28/1983",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.998360812664032
+        },
+        {
+          "text": "15",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9998316764831543
+        },
+        {
+          "text": "Adeola Odeku Street",
+          "label": "STREET",
+          "confidence": 0.9998593330383301
+        },
+        {
+          "text": "Victoria Island",
+          "label": "CITY",
+          "confidence": 0.9990407824516296
+        },
+        {
+          "text": "Lagos",
+          "label": "CITY",
+          "confidence": 0.9973834753036499
+        },
+        {
+          "text": "Michael Patrick",
+          "label": "GIVENNAME",
+          "confidence": 0.9999717473983765
+        },
+        {
+          "text": "O'Brien",
+          "label": "SURNAME",
+          "confidence": 0.999960720539093
+        },
+        {
+          "text": "541-22-7718",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999898672103882
+        },
+        {
+          "text": "4521",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9991295337677002
+        },
+        {
+          "text": "SE Woodstock Blvd",
+          "label": "STREET",
+          "confidence": 0.9997892379760742
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.7854441404342651
+        },
+        {
+          "text": "97206",
+          "label": "ZIPCODE",
+          "confidence": 0.998845636844635
+        },
+        {
+          "text": "(503) 777-2241",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999892115592957
+        },
+        {
+          "text": "Portland State University",
+          "label": "CITY",
+          "confidence": 0.8152379989624023
+        },
+        {
+          "text": "325070760",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.996635377407074
+        },
+        {
+          "text": "4421-8834-CHK",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9924594759941101
+        }
+      ],
+      "entity_count": 29
+    },
+    {
+      "name": "real_estate_purchase_offer",
+      "contract_text": "REAL ESTATE PURCHASE AGREEMENT\n\nDate: November 1, 2024\n\nBUYER: Stephanie Nicole Park\nDOB: 06/30/1991\nSSN: 541-44-2218\nAddress: 2890 NW Quimby Street, Apt 5A, Portland, OR 97210\nPhone: (503) 224-8821\nEmail: steph.park91@gmail.com\n\nSELLER: Richard and Maria Gonzalez\nRichard DOB: 03/18/1965\nMaria DOB: 07/25/1967\nAddress: 4482 NE Alameda Street, Portland, OR 97213\nPhone: (503) 288-2241\nEmail: gonzalez.family@comcast.net\n\nPROPERTY: 4482 NE Alameda Street, Portland, OR 97213\nLegal Description: Lot 7, Block 3, Alameda Park Addition\n\nPURCHASE PRICE: $625,000.00\nEarnest Money: $15,000.00\n\nBUYER'S LENDER:\nGuaranteed Rate\nLoan Officer: Brian Kim\nPhone: (503) 445-2218\nNMLS #: 447821\n\nTITLE COMPANY:\nWFG National Title\nEscrow Officer: Jennifer Wu\nPhone: (503) 228-2241\nAddress: 1211 SW 5th Avenue, Suite 800, Portland, OR 97204\n\nCLOSING WIRE INSTRUCTIONS:\nBank: First Republic\nRouting: 321081669\nAccount: ESCROW-4482-2024",
+      "entities_found": [
+        {
+          "text": "Stephanie Nicole",
+          "label": "GIVENNAME",
+          "confidence": 0.9999587535858154
+        },
+        {
+          "text": "Park",
+          "label": "SURNAME",
+          "confidence": 0.9999368190765381
+        },
+        {
+          "text": "06/30/1991",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9972834587097168
+        },
+        {
+          "text": "541-44-2218",
+          "label": "SOCIALNUM",
+          "confidence": 0.999991238117218
+        },
+        {
+          "text": "2890",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9995191097259521
+        },
+        {
+          "text": "NW Quimby Street",
+          "label": "STREET",
+          "confidence": 0.9996027946472168
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8120826482772827
+        },
+        {
+          "text": "97210",
+          "label": "ZIPCODE",
+          "confidence": 0.9979302883148193
+        },
+        {
+          "text": "(503) 224-8821",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999889135360718
+        },
+        {
+          "text": "steph.park91@gmail.com",
+          "label": "EMAIL",
+          "confidence": 0.9999986290931702
+        },
+        {
+          "text": "Richard",
+          "label": "GIVENNAME",
+          "confidence": 0.999955415725708
+        },
+        {
+          "text": "Maria",
+          "label": "GIVENNAME",
+          "confidence": 0.999943733215332
+        },
+        {
+          "text": "Gonzalez",
+          "label": "SURNAME",
+          "confidence": 0.9999146461486816
+        },
+        {
+          "text": "Richard",
+          "label": "GIVENNAME",
+          "confidence": 0.999825656414032
+        },
+        {
+          "text": "03/18/1965",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9980716109275818
+        },
+        {
+          "text": "Maria",
+          "label": "GIVENNAME",
+          "confidence": 0.9999086856842041
+        },
+        {
+          "text": "07/25/1967",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9981018900871277
+        },
+        {
+          "text": "4482",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9857113361358643
+        },
+        {
+          "text": "NE Alameda Street",
+          "label": "STREET",
+          "confidence": 0.9776514768600464
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.7510533928871155
+        },
+        {
+          "text": "97213",
+          "label": "ZIPCODE",
+          "confidence": 0.9968267679214478
+        },
+        {
+          "text": "(503) 288-2241",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999880790710449
+        },
+        {
+          "text": "gonzalez.family@comcast.net",
+          "label": "EMAIL",
+          "confidence": 0.999998927116394
+        },
+        {
+          "text": "4482",
+          "label": "BUILDINGNUM",
+          "confidence": 0.8947449326515198
+        },
+        {
+          "text": "NE Alameda Street",
+          "label": "STREET",
+          "confidence": 0.9898324012756348
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8058180212974548
+        },
+        {
+          "text": "97213",
+          "label": "ZIPCODE",
+          "confidence": 0.9916983842849731
+        },
+        {
+          "text": "Alameda Park Addition",
+          "label": "STREET",
+          "confidence": 0.7519736289978027
+        },
+        {
+          "text": "Brian",
+          "label": "GIVENNAME",
+          "confidence": 0.9999433755874634
+        },
+        {
+          "text": "Kim",
+          "label": "SURNAME",
+          "confidence": 0.9998689889907837
+        },
+        {
+          "text": "(503) 445-2218",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999886751174927
+        },
+        {
+          "text": "447821",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.7034358382225037
+        },
+        {
+          "text": "Jennifer",
+          "label": "GIVENNAME",
+          "confidence": 0.9999749660491943
+        },
+        {
+          "text": "Wu",
+          "label": "SURNAME",
+          "confidence": 0.9999160766601562
+        },
+        {
+          "text": "(503) 228-2241",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999880790710449
+        },
+        {
+          "text": "1211",
+          "label": "BUILDINGNUM",
+          "confidence": 0.999539852142334
+        },
+        {
+          "text": "SW 5th Avenue",
+          "label": "STREET",
+          "confidence": 0.9997520446777344
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.578794002532959
+        },
+        {
+          "text": "97204",
+          "label": "ZIPCODE",
+          "confidence": 0.9984814524650574
+        },
+        {
+          "text": "321081669",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9958701133728027
+        },
+        {
+          "text": "-4482-2024",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9934067726135254
+        }
+      ],
+      "entity_count": 41
+    },
+    {
+      "name": "nda_technology",
+      "contract_text": "NON-DISCLOSURE AGREEMENT\n\nEffective Date: December 1, 2024\n\nDISCLOSING PARTY:\nNovaTech Solutions, Inc.\nAddress: 3500 NW Yeon Avenue, Portland, OR 97210\nContact: Dr. Sarah Johansson, CTO\nPhone: (503) 227-4482\nEmail: s.johansson@novatech.io\n\nRECEIVING PARTY:\nRaj Patel\nDOB: 02/19/1993\nAddress: 1567 SE Belmont Street, Apt 3B, Portland, OR 97214\nPhone: (971) 221-8834\nEmail: raj.patel.dev@gmail.com\nSSN: 541-66-2218\n\nSCOPE: AI/ML model architecture and training methodologies\n\nTERM: 3 years from effective date\n\nGOVERNING LAW: State of Oregon\n\nWITNESS:\nAnh Nguyen\nAddress: 2241 NW Hoyt Street, Portland, OR 97210\nPhone: (503) 224-4482",
+      "entities_found": [
+        {
+          "text": "3500",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9994012117385864
+        },
+        {
+          "text": "NW Yeon Avenue",
+          "label": "STREET",
+          "confidence": 0.9996548295021057
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.9225994348526001
+        },
+        {
+          "text": "97210",
+          "label": "ZIPCODE",
+          "confidence": 0.9979232549667358
+        },
+        {
+          "text": "Sarah",
+          "label": "GIVENNAME",
+          "confidence": 0.9999681711196899
+        },
+        {
+          "text": "Johansson",
+          "label": "SURNAME",
+          "confidence": 0.9999628663063049
+        },
+        {
+          "text": "(503) 227-4482",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999886751174927
+        },
+        {
+          "text": "s.johansson@novatech.io",
+          "label": "EMAIL",
+          "confidence": 0.9999960064888
+        },
+        {
+          "text": "Raj",
+          "label": "GIVENNAME",
+          "confidence": 0.9999622106552124
+        },
+        {
+          "text": "Patel",
+          "label": "SURNAME",
+          "confidence": 0.9997349977493286
+        },
+        {
+          "text": "02/19/1993",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9988190531730652
+        },
+        {
+          "text": "1567",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9994174242019653
+        },
+        {
+          "text": "SE Belmont Street",
+          "label": "STREET",
+          "confidence": 0.9997607469558716
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.7773195505142212
+        },
+        {
+          "text": "97214",
+          "label": "ZIPCODE",
+          "confidence": 0.998918890953064
+        },
+        {
+          "text": "(971) 221-8834",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999871253967285
+        },
+        {
+          "text": "raj.patel.dev@gmail.com",
+          "label": "EMAIL",
+          "confidence": 0.9999988675117493
+        },
+        {
+          "text": "541-66-2218",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999920129776001
+        },
+        {
+          "text": "Anh",
+          "label": "GIVENNAME",
+          "confidence": 0.9999493360519409
+        },
+        {
+          "text": "Nguyen",
+          "label": "SURNAME",
+          "confidence": 0.9993674755096436
+        },
+        {
+          "text": "2241",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9990307092666626
+        },
+        {
+          "text": "NW Hoyt Street",
+          "label": "STREET",
+          "confidence": 0.9995613098144531
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.7743146419525146
+        },
+        {
+          "text": "97210",
+          "label": "ZIPCODE",
+          "confidence": 0.9966992139816284
+        },
+        {
+          "text": "(503) 224-4482",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999880790710449
+        }
+      ],
+      "entity_count": 25
+    },
+    {
+      "name": "child_support_order",
+      "contract_text": "ORDER OF CHILD SUPPORT\n\nCase No. 24-FD-02241\nClackamas County Circuit Court\n\nOBLIGOR (paying parent):\nBrandon Lee Thompson\nDOB: 12/08/1987\nSSN: 541-33-8821\nAddress: 892 Molalla Avenue, Oregon City, OR 97045\nPhone: (503) 656-4418\nEmployer: Precision Castparts Corp\nAddress: 4650 SW Macadam Avenue, Portland, OR 97239\nMonthly Gross: $6,200.00\n\nOBLIGEE (receiving parent):\nNicole Marie Thompson (n\u00e9e Davis)\nDOB: 04/15/1989\nSSN: 541-44-2219\nAddress: 3421 SE Thiessen Road, Milwaukie, OR 97267\nPhone: (503) 654-8821\nEmail: nicole.davis89@icloud.com\n\nCHILDREN:\n1. Jayden Michael Thompson, DOB: 06/22/2017\n2. Olivia Grace Thompson, DOB: 03/11/2020\n\nSUPPORT ORDER:\nMonthly amount: $1,450.00\nEffective: January 1, 2025\n\nPAYMENT:\nOregon Child Support Program\nAccount: OCSP-8821-2219\nRouting: 323075880\n\nOBLIGOR'S BANK (for garnishment):\nWells Fargo\nRouting: 121000248\nAccount: 8821-4418-CHK",
+      "entities_found": [
+        {
+          "text": "Clackamas County",
+          "label": "CITY",
+          "confidence": 0.9945778846740723
+        },
+        {
+          "text": "Brandon Lee",
+          "label": "GIVENNAME",
+          "confidence": 0.9953026175498962
+        },
+        {
+          "text": "Thompson",
+          "label": "SURNAME",
+          "confidence": 0.9999350309371948
+        },
+        {
+          "text": "12/08/1987",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9991896748542786
+        },
+        {
+          "text": "541-33-8821",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999883770942688
+        },
+        {
+          "text": "892",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9996154308319092
+        },
+        {
+          "text": "Molalla Avenue",
+          "label": "STREET",
+          "confidence": 0.9988911747932434
+        },
+        {
+          "text": "Oregon City",
+          "label": "CITY",
+          "confidence": 0.9998071193695068
+        },
+        {
+          "text": "97045",
+          "label": "ZIPCODE",
+          "confidence": 0.9987219572067261
+        },
+        {
+          "text": "(503) 656-4418",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999893307685852
+        },
+        {
+          "text": "4650",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9986556172370911
+        },
+        {
+          "text": "SW Macadam Avenue",
+          "label": "STREET",
+          "confidence": 0.9996737241744995
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.9979234933853149
+        },
+        {
+          "text": "97239",
+          "label": "ZIPCODE",
+          "confidence": 0.9986605644226074
+        },
+        {
+          "text": "Nicole Marie",
+          "label": "GIVENNAME",
+          "confidence": 0.9999673962593079
+        },
+        {
+          "text": "Thompson",
+          "label": "SURNAME",
+          "confidence": 0.9999470710754395
+        },
+        {
+          "text": "Davis",
+          "label": "SURNAME",
+          "confidence": 0.9999337196350098
+        },
+        {
+          "text": "04/15/1989",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.998766303062439
+        },
+        {
+          "text": "541-44-2219",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999855756759644
+        },
+        {
+          "text": "3421",
+          "label": "BUILDINGNUM",
+          "confidence": 0.999293863773346
+        },
+        {
+          "text": "SE Thiessen Road",
+          "label": "STREET",
+          "confidence": 0.9995503425598145
+        },
+        {
+          "text": "Milwaukie",
+          "label": "CITY",
+          "confidence": 0.9998139142990112
+        },
+        {
+          "text": "97267",
+          "label": "ZIPCODE",
+          "confidence": 0.998945951461792
+        },
+        {
+          "text": "(503) 654-8821",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999892115592957
+        },
+        {
+          "text": "nicole.davis89@icloud.com",
+          "label": "EMAIL",
+          "confidence": 0.9999989867210388
+        },
+        {
+          "text": "Jayden Michael",
+          "label": "GIVENNAME",
+          "confidence": 0.9928790926933289
+        },
+        {
+          "text": "Thompson",
+          "label": "SURNAME",
+          "confidence": 0.9999055862426758
+        },
+        {
+          "text": "06/22/2017",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9978275299072266
+        },
+        {
+          "text": "Olivia Grace",
+          "label": "GIVENNAME",
+          "confidence": 0.9999423027038574
+        },
+        {
+          "text": "Thompson",
+          "label": "SURNAME",
+          "confidence": 0.999859094619751
+        },
+        {
+          "text": "03/11/2020",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9929925203323364
+        },
+        {
+          "text": "Oregon",
+          "label": "CITY",
+          "confidence": 0.7712540626525879
+        },
+        {
+          "text": "OCSP-8821-2219",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9233402609825134
+        },
+        {
+          "text": "323075880",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9971315264701843
+        },
+        {
+          "text": "121000248",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9954540133476257
+        },
+        {
+          "text": "8821-4418-CHK",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.9778144359588623
+        }
+      ],
+      "entity_count": 36
+    },
+    {
+      "name": "medical_malpractice_complaint",
+      "contract_text": "COMPLAINT FOR MEDICAL MALPRACTICE\n\nFiled: September 15, 2024\nMultnomah County Circuit Court\nCase No. 24-CV-09218\n\nPLAINTIFF: Barbara Jean Kowalski\nDOB: 11/03/1958\nSSN: 541-22-4487\nAddress: 6789 SE Holgate Boulevard, Portland, OR 97206\nPhone: (503) 775-2241\nMedicare ID: 1TK8-FG2-VN41\n\nDEFENDANT: Oregon Orthopedic Associates, P.C.\nAddress: 2801 N Gantenbein Avenue, Portland, OR 97227\n\nDEFENDANT PHYSICIAN: Dr. Jonathan Paul Richards\nNPI: 1882441209\nMedical License: MD-44821-OR\nAddress: 2801 N Gantenbein Avenue, Portland, OR 97227\nPhone: (503) 335-8812\n\nPLAINTIFF'S COUNSEL:\nMaria Elena Santos, Esq.\nBar #: 072241\nFirm: Santos & Blackwood LLP\nAddress: 1000 SW Broadway, Suite 2400, Portland, OR 97205\nPhone: (503) 228-2241\nEmail: msantos@santosblackwood.com\n\nEXPERT WITNESS:\nDr. Lisa Chen-Ramirez\nBoard Certified Orthopedic Surgeon\nNPI: 1334821447\nAddress: 500 University Avenue, Sacramento, CA 95825\nPhone: (916) 734-2218",
+      "entities_found": [
+        {
+          "text": "Multnomah County Circuit",
+          "label": "CITY",
+          "confidence": 0.9688248634338379
+        },
+        {
+          "text": "Barbara Jean",
+          "label": "GIVENNAME",
+          "confidence": 0.9999720454216003
+        },
+        {
+          "text": "Kowalski",
+          "label": "SURNAME",
+          "confidence": 0.9999651908874512
+        },
+        {
+          "text": "11/03/1958",
+          "label": "DATEOFBIRTH",
+          "confidence": 0.9993268847465515
+        },
+        {
+          "text": "541-22-4487",
+          "label": "SOCIALNUM",
+          "confidence": 0.9999861717224121
+        },
+        {
+          "text": "6789",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9964275360107422
+        },
+        {
+          "text": "SE Holgate Boulevard",
+          "label": "STREET",
+          "confidence": 0.9987530708312988
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8728314638137817
+        },
+        {
+          "text": "97206",
+          "label": "ZIPCODE",
+          "confidence": 0.9978365898132324
+        },
+        {
+          "text": "(503) 775-2241",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999882578849792
+        },
+        {
+          "text": "1TK8-FG2-VN41",
+          "label": "DRIVERLICENSENUM",
+          "confidence": 0.9999690055847168
+        },
+        {
+          "text": "2801",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9924137592315674
+        },
+        {
+          "text": "N Gantenbein Avenue",
+          "label": "STREET",
+          "confidence": 0.9875645637512207
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8601438403129578
+        },
+        {
+          "text": "97227",
+          "label": "ZIPCODE",
+          "confidence": 0.993111252784729
+        },
+        {
+          "text": "Jonathan Paul",
+          "label": "GIVENNAME",
+          "confidence": 0.9999545216560364
+        },
+        {
+          "text": "Richards",
+          "label": "SURNAME",
+          "confidence": 0.9999394416809082
+        },
+        {
+          "text": "1882441209",
+          "label": "SOCIALNUM",
+          "confidence": 0.9360308647155762
+        },
+        {
+          "text": "MD-44821-OR",
+          "label": "DRIVERLICENSENUM",
+          "confidence": 0.9998234510421753
+        },
+        {
+          "text": "2801",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9761126041412354
+        },
+        {
+          "text": "N Gantenbein Avenue",
+          "label": "STREET",
+          "confidence": 0.9965556263923645
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.725659966468811
+        },
+        {
+          "text": "97227",
+          "label": "ZIPCODE",
+          "confidence": 0.9955813884735107
+        },
+        {
+          "text": "(503) 335-8812",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999881982803345
+        },
+        {
+          "text": "Maria Elena",
+          "label": "GIVENNAME",
+          "confidence": 0.9999406933784485
+        },
+        {
+          "text": "Santos",
+          "label": "SURNAME",
+          "confidence": 0.9999330043792725
+        },
+        {
+          "text": "072241",
+          "label": "ACCOUNTNUM",
+          "confidence": 0.773055911064148
+        },
+        {
+          "text": "1000",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9994305968284607
+        },
+        {
+          "text": "SW Broadway",
+          "label": "STREET",
+          "confidence": 0.9969973564147949
+        },
+        {
+          "text": "Portland",
+          "label": "CITY",
+          "confidence": 0.8485957980155945
+        },
+        {
+          "text": "97205",
+          "label": "ZIPCODE",
+          "confidence": 0.9975036382675171
+        },
+        {
+          "text": "(503) 228-2241",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999880790710449
+        },
+        {
+          "text": "msantos@santosblackwood.com",
+          "label": "EMAIL",
+          "confidence": 0.9999974966049194
+        },
+        {
+          "text": "Lisa",
+          "label": "GIVENNAME",
+          "confidence": 0.9999504089355469
+        },
+        {
+          "text": "Chen-Ramirez",
+          "label": "SURNAME",
+          "confidence": 0.9999607801437378
+        },
+        {
+          "text": "1334821447",
+          "label": "DRIVERLICENSENUM",
+          "confidence": 0.8825278878211975
+        },
+        {
+          "text": "500",
+          "label": "BUILDINGNUM",
+          "confidence": 0.9997076392173767
+        },
+        {
+          "text": "University Avenue",
+          "label": "STREET",
+          "confidence": 0.9995899200439453
+        },
+        {
+          "text": "Sacramento",
+          "label": "CITY",
+          "confidence": 0.9942488074302673
+        },
+        {
+          "text": "95825",
+          "label": "ZIPCODE",
+          "confidence": 0.9935979843139648
+        },
+        {
+          "text": "(916) 734-2218",
+          "label": "TELEPHONENUM",
+          "confidence": 0.9999876022338867
+        }
+      ],
+      "entity_count": 41
+    }
+  ]
+}

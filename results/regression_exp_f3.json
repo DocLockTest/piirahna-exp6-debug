@@ -1,0 +1,75 @@
+{
+  "model": "models/piiranha-exp-f3",
+  "total": 65,
+  "passed": 65,
+  "failed": 0,
+  "pass_rate": 100.0,
+  "by_type": {
+    "GIVENNAME": {
+      "total": 11,
+      "passed": 11,
+      "rate": 100.0
+    },
+    "SURNAME": {
+      "total": 10,
+      "passed": 10,
+      "rate": 100.0
+    },
+    "DATEOFBIRTH": {
+      "total": 7,
+      "passed": 7,
+      "rate": 100.0
+    },
+    "ZIPCODE": {
+      "total": 7,
+      "passed": 7,
+      "rate": 100.0
+    },
+    "CITY": {
+      "total": 6,
+      "passed": 6,
+      "rate": 100.0
+    },
+    "ROUTINGNUM": {
+      "total": 2,
+      "passed": 2,
+      "rate": 100.0
+    },
+    "ACCOUNTNUM": {
+      "total": 3,
+      "passed": 3,
+      "rate": 100.0
+    },
+    "TELEPHONENUM": {
+      "total": 4,
+      "passed": 4,
+      "rate": 100.0
+    },
+    "SOCIALNUM": {
+      "total": 4,
+      "passed": 4,
+      "rate": 100.0
+    },
+    "EMAIL": {
+      "total": 3,
+      "passed": 3,
+      "rate": 100.0
+    },
+    "BUILDINGNUM": {
+      "total": 3,
+      "passed": 3,
+      "rate": 100.0
+    },
+    "STREET": {
+      "total": 3,
+      "passed": 3,
+      "rate": 100.0
+    },
+    "DRIVERLICENSENUM": {
+      "total": 2,
+      "passed": 2,
+      "rate": 100.0
+    }
+  },
+  "failures": []
+}

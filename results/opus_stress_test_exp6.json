@@ -1,0 +1,2272 @@
+{
+  "experiment": "EXP6_Combined_Pipeline",
+  "description": "AI detect \u2192 regex validate/correct/catch",
+  "judge": "claude-opus-4-6",
+  "timestamp": "2026-02-24 03:27:16",
+  "totals": {
+    "baseline_issues": 178,
+    "postproc_issues": 169,
+    "baseline_correct": 476,
+    "postproc_correct": 517
+  },
+  "documents_tested": 15,
+  "judgments": [
+    {
+      "document": "synthetic_sublease_agreement",
+      "baseline": {
+        "correct": 44,
+        "misses": [
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97201 (Sublessor address)"
+          },
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97210 (Sublessee address)"
+          },
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97266 (Guarantor address)"
+          },
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97210 (premises address)"
+          },
+          {
+            "text": "Suite 400",
+            "should_be": "I-SECONDARYADDRESS",
+            "context": "2847 NW Vaughn Street, Suite 400"
+          },
+          {
+            "text": "SF-PDX-44219881",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "State Farm Policy Number: SF-PDX-44219881"
+          },
+          {
+            "text": "SAIF-8832-44A",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "SAIF Certificate No.: SAIF-8832-44A"
+          },
+          {
+            "text": "USB-44821-OR-2026",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "US Bank Loan Number: USB-44821-OR-2026"
+          },
+          {
+            "text": "AAA-OR-2026-8821",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Arbitration Case Reference: AAA-OR-2026-8821"
+          },
+          {
+            "text": "OR-NOT-2026-44821",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Notary Commission Number: OR-NOT-2026-44821"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": "Sublessee",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Role descriptor, not a person's name"
+          },
+          {
+            "text": "Sublessee",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Role descriptor, not a person's name"
+          },
+          {
+            "text": "Sublessee",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Role descriptor, not a person's name"
+          },
+          {
+            "text": "Sublessor",
+            "detected_as": "I-SURNAME",
+            "reason": "Role descriptor, not a person's name"
+          },
+          {
+            "text": "Guarantor",
+            "detected_as": "I-SURNAME",
+            "reason": "Role descriptor, not a person's name"
+          },
+          {
+            "text": "Charles",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Part of company name 'Charles Schwab', not a person"
+          },
+          {
+            "text": "Schwab",
+            "detected_as": "I-SURNAME",
+            "reason": "Part of company name 'Charles Schwab', not a person"
+          },
+          {
+            "text": "-",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "reason": "Just a hyphen, not PII"
+          },
+          {
+            "text": "821",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "reason": "Fragment, not meaningful PII"
+          },
+          {
+            "text": " ",
+            "detected_as": "I-ACCOUNTNUM",
+            "reason": "Empty/whitespace, not PII"
+          },
+          {
+            "text": "***-**-7834",
+            "detected_as": "I-SOCIALNUM",
+            "reason": "Masked SSN last-4 \u2014 debatable but it's partially masked"
+          },
+          {
+            "text": "-3394",
+            "detected_as": "I-SOCIALNUM",
+            "reason": "Partial masked SSN fragment"
+          },
+          {
+            "text": "-**-2190",
+            "detected_as": "I-SOCIALNUM",
+            "reason": "Partial masked SSN fragment"
+          }
+        ],
+        "mislabels": [
+          {
+            "text": "OR-20088432",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-LICENSENUM (Real Estate Broker License)"
+          },
+          {
+            "text": "121000358",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ROUTINGNUM"
+          },
+          {
+            "text": "323274443",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ROUTINGNUM"
+          },
+          {
+            "text": "SF-PDX-44219881 (partial as X-44219881)",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ACCOUNTNUM (but truncated/mangled)"
+          },
+          {
+            "text": "GL-88427-OR-2026",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "SCHW-88214-CWC",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "WF-2291-4482-88",
+            "detected_as": "I-TAXNUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "BRN-2026-44821",
+            "detected_as": "I-TAXNUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "MC-2026-0088421 (partial)",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ACCOUNTNUM (but incomplete capture)"
+          },
+          {
+            "text": "OR-20088432 (Diane's license)",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-LICENSENUM"
+          },
+          {
+            "text": "OR-20074418",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-LICENSENUM"
+          }
+        ],
+        "total_issues": 34
+      },
+      "postprocessed": {
+        "correct": 55,
+        "misses": [
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97201 (Sublessor address)"
+          },
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97210 (Sublessee address)"
+          },
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97266 (Guarantor address)"
+          },
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97210 (premises address)"
+          },
+          {
+            "text": "Suite 400",
+            "should_be": "I-SECONDARYADDRESS",
+            "context": "2847 NW Vaughn Street, Suite 400"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": "Sublessee",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Role descriptor, not a person's name"
+          },
+          {
+            "text": "Sublessee",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Role descriptor, not a person's name"
+          },
+          {
+            "text": "Sublessee",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Role descriptor, not a person's name"
+          },
+          {
+            "text": "Sublessor",
+            "detected_as": "I-SURNAME",
+            "reason": "Role descriptor, not a person's name"
+          },
+          {
+            "text": "Guarantor",
+            "detected_as": "I-SURNAME",
+            "reason": "Role descriptor, not a person's name"
+          },
+          {
+            "text": "Charles",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Part of company name 'Charles Schwab'"
+          },
+          {
+            "text": "Schwab",
+            "detected_as": "I-SURNAME",
+            "reason": "Part of company name 'Charles Schwab'"
+          },
+          {
+            "text": "-",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "reason": "Just a hyphen"
+          },
+          {
+            "text": "821",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "reason": "Fragment, not PII"
+          },
+          {
+            "text": " ",
+            "detected_as": "I-ACCOUNTNUM",
+            "reason": "Empty/whitespace"
+          },
+          {
+            "text": "***-**-7834 (duplicate post-proc)",
+            "detected_as": "I-SOCIALNUM",
+            "reason": "Masked SSN detected twice \u2014 original + post-proc duplicate"
+          },
+          {
+            "text": "-3394",
+            "detected_as": "I-SOCIALNUM",
+            "reason": "Fragment of masked SSN"
+          },
+          {
+            "text": "-**-2190",
+            "detected_as": "I-SOCIALNUM",
+            "reason": "Fragment of masked SSN"
+          },
+          {
+            "text": "2291-PKG-88421",
+            "detected_as": "I-ROUTINGNUM",
+            "reason": "Escrow account number misidentified as routing number"
+          }
+        ],
+        "mislabels": [
+          {
+            "text": "OR-20088432 (Sublessor)",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-LICENSENUM (broker license)"
+          },
+          {
+            "text": "SF-PDX-44219881 (original as X-44219881)",
+            "detected_as": "I-IDCARDNUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "GL-88427-OR-2026",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "WC-OR-3382-2026",
+            "detected_as": "I-IDCARDNUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "SCHW-88214-CWC",
+            "detected_as": "I-IDCARDNUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "WF-2291-4482-88",
+            "detected_as": "I-TAXNUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "BRN-2026-44821",
+            "detected_as": "I-TAXNUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "OR-20088432 (Diane's license)",
+            "detected_as": "I-IDCARDNUM",
+            "should_be": "I-LICENSENUM"
+          },
+          {
+            "text": "OR-20074418",
+            "detected_as": "I-IDCARDNUM",
+            "should_be": "I-LICENSENUM"
+          }
+        ],
+        "total_issues": 28
+      },
+      "verdict": "postprocessed",
+      "improvement_pct": 18,
+      "summary": "Post-processing improved recall significantly by catching 5+ additional account numbers (SAIF, USB, AAA, notary, SF policy) and correctly reclassified routing numbers, but both systems share persistent ghosts (role descriptors as names, company names as persons) and mislabel broker licenses; post-processed reduces total issues from 34 to 28.",
+      "doc_name": "synthetic_sublease_agreement",
+      "base_entity_count": 70,
+      "post_entity_count": 87,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 8,
+        "misses_caught": 17,
+        "consistency_adds": 0
+      }
+    },
+    {
+      "document": "synthetic_employment_agreement",
+      "baseline": {
+        "correct": 22,
+        "misses": [
+          {
+            "text": "FIDO-88214-SML",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "401(k): Fidelity Account FIDO-88214-SML"
+          },
+          {
+            "text": "California",
+            "should_be": "I-STATE",
+            "context": "1523 Cedar Lane, Sunnyvale, California 94086"
+          },
+          {
+            "text": "February 1, 2026",
+            "should_be": "I-DATE",
+            "context": "Date: February 1, 2026"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": "- ** -8 891",
+            "detected_as": "I-SOCIALNUM",
+            "reason": "This is a masked/redacted SSN (***-**-8891), not a real SSN \u2014 debatable but it's already partially redacted; however it does reveal last 4 digits which is PII, so borderline. Counting as ghost since the value is masked."
+          }
+        ],
+        "mislabels": [
+          {
+            "text": "12 104 2882",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ROUTINGNUM"
+          }
+        ],
+        "total_issues": 5
+      },
+      "postprocessed": {
+        "correct": 23,
+        "misses": [
+          {
+            "text": "FIDO-88214-SML",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "401(k): Fidelity Account FIDO-88214-SML"
+          },
+          {
+            "text": "California",
+            "should_be": "I-STATE",
+            "context": "1523 Cedar Lane, Sunnyvale, California 94086"
+          },
+          {
+            "text": "February 1, 2026",
+            "should_be": "I-DATE",
+            "context": "Date: February 1, 2026"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": "***-**-8891",
+            "detected_as": "I-SOCIALNUM",
+            "reason": "This is a masked SSN used in the signature block \u2014 already redacted, but does reveal last 4 digits. Borderline; counting as ghost since it's intentionally masked."
+          },
+          {
+            "text": "- ** -8 891",
+            "detected_as": "I-SOCIALNUM",
+            "reason": "Duplicate detection of the same masked SSN from the baseline model \u2014 same entity detected twice"
+          },
+          {
+            "text": "121042882",
+            "detected_as": "I-ROUTINGNUM",
+            "reason": "Duplicate detection \u2014 the same routing number is already detected as ' 12 104 2882' with I-ROUTINGNUM label"
+          }
+        ],
+        "mislabels": [],
+        "total_issues": 6
+      },
+      "verdict": "postprocessed",
+      "improvement_pct": 10,
+      "summary": "Post-processing correctly relabeled routing number (fixing a mislabel) and added regex-validated detections, but introduced duplicate detections for the routing number and masked SSN; both systems miss the 401(k) account number, state, and signing date.",
+      "doc_name": "synthetic_employment_agreement",
+      "base_entity_count": 25,
+      "post_entity_count": 27,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 1,
+        "misses_caught": 2,
+        "consistency_adds": 0
+      }
+    },
+    {
+      "document": "synthetic_family_trust",
+      "baseline": {
+        "correct": 41,
+        "misses": [
+          {
+            "text": "NWM-44821-OR-2026",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Northwestern Mutual Policy Number: NWM-44821-OR-2026"
+          },
+          {
+            "text": "FIDO-2291-4482",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Fidelity IRA - Account: FIDO-2291-4482"
+          },
+          {
+            "text": "Park",
+            "should_be": "I-SURNAME",
+            "context": "Witness: Thomas H. Park"
+          },
+          {
+            "text": "H.",
+            "should_be": "I-GIVENNAME",
+            "context": "Witness: Thomas H. Park (middle initial)"
+          },
+          {
+            "text": "CA",
+            "should_be": "I-STATE",
+            "context": "Mountain View, CA 94041 (multiple occurrences \u2014 state not captured)"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": "Charles",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Part of company name 'Charles Schwab', not a person's PII"
+          },
+          {
+            "text": "Schwab",
+            "detected_as": "I-SURNAME",
+            "reason": "Part of company name 'Charles Schwab Investment', not a person"
+          },
+          {
+            "text": "January 15, 2020",
+            "detected_as": "I-DATEOFBIRTH",
+            "reason": "This is the trust establishment date, not a date of birth"
+          },
+          {
+            "text": "A",
+            "detected_as": "I-SURNAME",
+            "reason": "This is Michael A. Davidson's middle initial, not a surname"
+          },
+          {
+            "text": "January",
+            "detected_as": "I-DATEOFBIRTH",
+            "reason": "Part of the notarization date (Jan 15, 2020), not a DOB"
+          },
+          {
+            "text": "15,",
+            "detected_as": "I-BUILDINGNUM",
+            "reason": "Part of the date January 15, 2020 \u2014 not a building number"
+          },
+          {
+            "text": "2020",
+            "detected_as": "I-DATEOFBIRTH",
+            "reason": "Part of the notarization date, not a DOB"
+          }
+        ],
+        "mislabels": [
+          {
+            "text": "121000358",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ROUTINGNUM"
+          },
+          {
+            "text": "ML-8834-2219-CA",
+            "detected_as": "I-IDCARDNUM",
+            "should_be": "I-ACCOUNTNUM or I-POLICYNUM"
+          },
+          {
+            "text": "CA-NOT-2026-88421",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-IDCARDNUM or I-COMMISSIONNUM"
+          }
+        ],
+        "total_issues": 15
+      },
+      "postprocessed": {
+        "correct": 45,
+        "misses": [
+          {
+            "text": "FIDO-2291-4482",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Fidelity IRA - Account: FIDO-2291-4482"
+          },
+          {
+            "text": "Park",
+            "should_be": "I-SURNAME",
+            "context": "Witness: Thomas H. Park"
+          },
+          {
+            "text": "H.",
+            "should_be": "I-GIVENNAME",
+            "context": "Witness: Thomas H. Park (middle initial)"
+          },
+          {
+            "text": "CA",
+            "should_be": "I-STATE",
+            "context": "Mountain View, CA 94041 (state not captured across addresses)"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": "Charles",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Part of company name 'Charles Schwab', not personal PII"
+          },
+          {
+            "text": "Schwab",
+            "detected_as": "I-SURNAME",
+            "reason": "Part of company name 'Charles Schwab Investment', not a person"
+          },
+          {
+            "text": "January 15, 2020",
+            "detected_as": "I-DATEOFBIRTH",
+            "reason": "Trust establishment date, not a DOB"
+          },
+          {
+            "text": "A",
+            "detected_as": "I-SURNAME",
+            "reason": "Middle initial, not a surname"
+          },
+          {
+            "text": "CA-NOT-2026-88421",
+            "detected_as": "I-ACCOUNTNUM",
+            "reason": "Post-proc duplicate; also still tagged as DRIVERLICENSENUM \u2014 notary commission number, not an account"
+          },
+          {
+            "text": "January",
+            "detected_as": "I-DATEOFBIRTH",
+            "reason": "Notarization date fragment, not a DOB"
+          },
+          {
+            "text": "15,",
+            "detected_as": "I-BUILDINGNUM",
+            "reason": "Date fragment, not a building number"
+          },
+          {
+            "text": "2020",
+            "detected_as": "I-DATEOFBIRTH",
+            "reason": "Notarization date fragment, not a DOB"
+          },
+          {
+            "text": "ML-8834-2219-CA (duplicate)",
+            "detected_as": "I-ACCOUNTNUM",
+            "reason": "Post-proc added a second detection for same entity already detected as IDCARDNUM \u2014 creates redundancy"
+          }
+        ],
+        "mislabels": [
+          {
+            "text": "ML-8834-2219-CA",
+            "detected_as": "I-IDCARDNUM",
+            "should_be": "I-ACCOUNTNUM or I-POLICYNUM"
+          },
+          {
+            "text": "CA-NOT-2026-88421",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-IDCARDNUM or I-COMMISSIONNUM"
+          }
+        ],
+        "total_issues": 15
+      },
+      "verdict": "postprocessed",
+      "improvement_pct": 12,
+      "summary": "Post-processing correctly reclassified routing number and captured NWM policy number, but added redundant/ghost detections for ML policy and notary commission, netting only a modest improvement over baseline.",
+      "doc_name": "synthetic_family_trust",
+      "base_entity_count": 57,
+      "post_entity_count": 61,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 1,
+        "misses_caught": 4,
+        "consistency_adds": 0
+      }
+    },
+    {
+      "document": "synthetic_medical_poa",
+      "baseline": {
+        "correct": 35,
+        "misses": [
+          {
+            "text": "BCBS-OR-8834-2219",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Policy Number: BCBS-OR-8834-2219"
+          },
+          {
+            "text": "GRP-44821-PMF",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Group Number: GRP-44821-PMF"
+          },
+          {
+            "text": "ADV",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "RxPCN: ADV"
+          },
+          {
+            "text": "RX4421",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "RxGroup: RX4421"
+          },
+          {
+            "text": "OR-NOT-2026-77421",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Notary Commission Number: OR-NOT-2026-77421"
+          },
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97214 (Principal address)"
+          },
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97214 (Agent address)"
+          },
+          {
+            "text": "M.",
+            "should_be": "I-MIDDLENAME",
+            "context": "Lisa M. Chen-Williams"
+          },
+          {
+            "text": "R.",
+            "should_be": "I-MIDDLENAME",
+            "context": "Kevin R. Patel"
+          },
+          {
+            "text": "J.",
+            "should_be": "I-MIDDLENAME",
+            "context": "Amanda J. Reeves"
+          },
+          {
+            "text": "February 10, 2026",
+            "should_be": "I-DATE",
+            "context": "executed on February 10, 2026 in Portland"
+          },
+          {
+            "text": "Kay",
+            "should_be": "I-MIDDLENAME",
+            "context": "Sandra Kay Hutchinson \u2014 Kay may be middle name"
+          }
+        ],
+        "ghosts": [],
+        "mislabels": [
+          {
+            "text": "1EG4-TE5-MK72",
+            "detected_as": "I-SOCIALNUM",
+            "should_be": "I-ACCOUNTNUM (Medicare Number)"
+          },
+          {
+            "text": "OR-MD-2019-44821",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-LICENSENUM (Medical License)"
+          },
+          {
+            "text": "OR-MD-2015-88214",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-LICENSENUM (Medical License)"
+          }
+        ],
+        "total_issues": 15
+      },
+      "postprocessed": {
+        "correct": 37,
+        "misses": [
+          {
+            "text": "GRP-44821-PMF",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Group Number: GRP-44821-PMF"
+          },
+          {
+            "text": "ADV",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "RxPCN: ADV"
+          },
+          {
+            "text": "RX4421",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "RxGroup: RX4421"
+          },
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97214 (Principal address)"
+          },
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97214 (Agent address)"
+          },
+          {
+            "text": "M.",
+            "should_be": "I-MIDDLENAME",
+            "context": "Lisa M. Chen-Williams"
+          },
+          {
+            "text": "R.",
+            "should_be": "I-MIDDLENAME",
+            "context": "Kevin R. Patel"
+          },
+          {
+            "text": "J.",
+            "should_be": "I-MIDDLENAME",
+            "context": "Amanda J. Reeves"
+          },
+          {
+            "text": "February 10, 2026",
+            "should_be": "I-DATE",
+            "context": "executed on February 10, 2026 in Portland"
+          },
+          {
+            "text": "Kay",
+            "should_be": "I-MIDDLENAME",
+            "context": "Sandra Kay Hutchinson"
+          }
+        ],
+        "ghosts": [],
+        "mislabels": [
+          {
+            "text": "1EG4-TE5-MK72",
+            "detected_as": "I-SOCIALNUM",
+            "should_be": "I-ACCOUNTNUM (Medicare Number)"
+          },
+          {
+            "text": "OR-MD-2019-44821",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-LICENSENUM (Medical License)"
+          },
+          {
+            "text": "OR-MD-2015-88214",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-LICENSENUM (Medical License)"
+          }
+        ],
+        "total_issues": 13
+      },
+      "verdict": "postprocessed",
+      "improvement_pct": 13.3,
+      "summary": "Post-processing added the policy number (BCBS-OR-8834-2219) and notary commission number detections, reducing misses from 12 to 10; both systems share the same 3 mislabels (Medicare as SSN, medical licenses as driver's licenses) and miss middle names, states, RxGroup/RxPCN, group number, and the execution date.",
+      "doc_name": "synthetic_medical_poa",
+      "base_entity_count": 45,
+      "post_entity_count": 47,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 0,
+        "misses_caught": 2,
+        "consistency_adds": 0
+      }
+    },
+    {
+      "document": "synthetic_divorce_settlement",
+      "baseline": {
+        "correct": 37,
+        "misses": [
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97213 (petitioner)"
+          },
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97216 (respondent)"
+          },
+          {
+            "text": "26-DR-44821",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Case Number: 26-DR-44821"
+          },
+          {
+            "text": "OR-88421",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Bar Number: OR-88421"
+          },
+          {
+            "text": "OR-44821",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Bar Number: OR-44821"
+          },
+          {
+            "text": "MULT-2020-88421",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Deed Number: MULT-2020-88421"
+          },
+          {
+            "text": "***-**-5528",
+            "should_be": "I-SOCIALNUM",
+            "context": "SSN last 4: ***-**-5528"
+          },
+          {
+            "text": "***-**-8843",
+            "should_be": "I-SOCIALNUM",
+            "context": "SSN last 4: ***-**-8843"
+          },
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97213 (jointly owned property)"
+          },
+          {
+            "text": "USB-8843-4421",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "US Bank Checking - Account: USB-8843-4421 (only partial detected)"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": " ",
+            "detected_as": "I-ACCOUNTNUM",
+            "reason": "Empty/whitespace string, not PII"
+          },
+          {
+            "text": "3-4",
+            "detected_as": "I-ACCOUNTNUM",
+            "reason": "Fragment, not a valid account number \u2014 likely part of USB-8843-4421 split badly"
+          }
+        ],
+        "mislabels": [
+          {
+            "text": "325070760",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ROUTINGNUM"
+          },
+          {
+            "text": "123000220",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ROUTINGNUM"
+          },
+          {
+            "text": "WF-44821-8834",
+            "detected_as": "I-TAXNUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "MC-2026-DR-44821",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "Multnomah County",
+            "detected_as": "I-CITY",
+            "should_be": "I-COUNTY"
+          }
+        ],
+        "total_issues": 17
+      },
+      "postprocessed": {
+        "correct": 43,
+        "misses": [
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97213 (petitioner)"
+          },
+          {
+            "text": "Oregon",
+            "should_be": "I-STATE",
+            "context": "Portland, Oregon 97216 (respondent)"
+          },
+          {
+            "text": "26-DR-44821",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Case Number: 26-DR-44821"
+          },
+          {
+            "text": "OR-88421",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Bar Number: OR-88421"
+          },
+          {
+            "text": "OR-44821",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Bar Number: OR-44821"
+          },
+          {
+            "text": "MULT-2020-88421",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Deed Number: MULT-2020-88421"
+          },
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97213 (jointly owned property)"
+          },
+          {
+            "text": "USB-8843-4421",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Full account still not properly detected"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": " ",
+            "detected_as": "I-ACCOUNTNUM",
+            "reason": "Empty/whitespace string, not PII"
+          },
+          {
+            "text": "3-4",
+            "detected_as": "I-ACCOUNTNUM",
+            "reason": "Fragment, not a valid account number"
+          },
+          {
+            "text": "Portland (post-proc duplicate)",
+            "detected_as": "I-CITY",
+            "reason": "Duplicate detection of already-detected city"
+          },
+          {
+            "text": "325070760 (post-proc duplicate)",
+            "detected_as": "I-ROUTINGNUM",
+            "reason": "Duplicate of already corrected routing number"
+          },
+          {
+            "text": "123000220 (post-proc duplicate)",
+            "detected_as": "I-ROUTINGNUM",
+            "reason": "Duplicate of already corrected routing number"
+          },
+          {
+            "text": "MC-2026-DR-44821 (post-proc)",
+            "detected_as": "I-ACCOUNTNUM",
+            "reason": "Duplicate \u2014 same entity also detected as DRIVERLICENSENUM"
+          }
+        ],
+        "mislabels": [
+          {
+            "text": "WF-44821-8834",
+            "detected_as": "I-TAXNUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "MC-2026-DR-44821",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "Multnomah County",
+            "detected_as": "I-CITY",
+            "should_be": "I-COUNTY"
+          }
+        ],
+        "total_issues": 17
+      },
+      "verdict": "postprocessed",
+      "improvement_pct": 18,
+      "summary": "Post-processing correctly reclassified routing numbers, caught partial SSNs, and added the WF loan as ACCOUNTNUM, but introduced duplicate detections and still misses bar numbers, deed number, case number, and state labels \u2014 net improvement ~18% in correct unique PII coverage despite equal raw issue counts.",
+      "doc_name": "synthetic_divorce_settlement",
+      "base_entity_count": 49,
+      "post_entity_count": 56,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 2,
+        "misses_caught": 6,
+        "consistency_adds": 1
+      }
+    },
+    {
+      "document": "local_sample_trust_01",
+      "baseline": {
+        "correct": 66,
+        "misses": [
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97214 (Grantor address)"
+          },
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97214 (Schedule A primary residence)"
+          },
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97213 (Witness #1 address)"
+          },
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97214 (Witness #2 address)"
+          },
+          {
+            "text": "5YJYGDEE8MF284719",
+            "should_be": "I-VEHICLEID",
+            "context": "VIN: 5YJYGDEE8MF284719"
+          },
+          {
+            "text": "847-KJM",
+            "should_be": "I-LICENSEPLATE",
+            "context": "Oregon License Plate: 847-KJM"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": "5.2",
+            "detected_as": "I-BUILDINGNUM",
+            "reason": "This is a section number (5.2 Upon Grantor's Death), not a building number"
+          },
+          {
+            "text": "Multnomah",
+            "detected_as": "I-CITY",
+            "reason": "This is a county name (County of Multnomah), not a city, and not PII in context of notary jurisdiction"
+          }
+        ],
+        "mislabels": [
+          {
+            "text": "#322271627",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ROUTINGNUM"
+          },
+          {
+            "text": "#28847-4992",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "948372",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-IDCARDNUM"
+          }
+        ],
+        "total_issues": 11
+      },
+      "postprocessed": {
+        "correct": 67,
+        "misses": [
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97214 (Grantor address)"
+          },
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97214 (Schedule A primary residence)"
+          },
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97213 (Witness #1 address)"
+          },
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97214 (Witness #2 address)"
+          },
+          {
+            "text": "5YJYGDEE8MF284719",
+            "should_be": "I-VEHICLEID",
+            "context": "VIN: 5YJYGDEE8MF284719"
+          },
+          {
+            "text": "847-KJM",
+            "should_be": "I-LICENSEPLATE",
+            "context": "Oregon License Plate: 847-KJM"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": "5.2",
+            "detected_as": "I-BUILDINGNUM",
+            "reason": "This is a section number (5.2 Upon Grantor's Death), not a building number"
+          },
+          {
+            "text": "Multnomah",
+            "detected_as": "I-CITY",
+            "reason": "County name in notary jurisdiction, not a city and not PII"
+          },
+          {
+            "text": "948372",
+            "detected_as": "I-ACCOUNTNUM",
+            "reason": "Duplicate detection of notary commission number \u2014 already detected as I-IDCARDNUM; double-tagging is a ghost"
+          }
+        ],
+        "mislabels": [
+          {
+            "text": "#28847-4992",
+            "detected_as": "I-ROUTINGNUM",
+            "should_be": "I-ACCOUNTNUM"
+          }
+        ],
+        "total_issues": 10
+      },
+      "verdict": "postprocessed",
+      "improvement_pct": 9,
+      "summary": "Post-processing correctly relabeled the routing number (322271627) and commission number (948372\u2192IDCARDNUM), but introduced a new mislabel on the Vanguard account (#28847-4992\u2192ROUTINGNUM) and a duplicate ghost detection for 948372; both systems miss VIN, license plate, and state fields.",
+      "doc_name": "local_sample_trust_01",
+      "base_entity_count": 72,
+      "post_entity_count": 73,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 3,
+        "misses_caught": 1,
+        "consistency_adds": 0
+      }
+    },
+    {
+      "document": "local_court_revocable_trust_In_re_Eileen_Ryan_Revocable_",
+      "baseline": {
+        "correct": 0,
+        "misses": [
+          {
+            "text": "Eileen Ryan",
+            "should_be": "PERSON_NAME",
+            "context": "In_re_Eileen_Ryan_Revocable_ (document title/filename)"
+          }
+        ],
+        "ghosts": [],
+        "mislabels": [],
+        "total_issues": 1
+      },
+      "postprocessed": {
+        "correct": 0,
+        "misses": [
+          {
+            "text": "Eileen Ryan",
+            "should_be": "PERSON_NAME",
+            "context": "In_re_Eileen_Ryan_Revocable_ (document title/filename)"
+          }
+        ],
+        "ghosts": [],
+        "mislabels": [],
+        "total_issues": 1
+      },
+      "verdict": "tie",
+      "improvement_pct": 0,
+      "summary": "Both systems missed the person name 'Eileen Ryan' from the document title; the document body is raw PDF binary/metadata with no extractable plain-text PII beyond the filename, so impact is minimal.",
+      "doc_name": "local_court_revocable_trust_In_re_Eileen_Ryan_Revocable_",
+      "base_entity_count": 0,
+      "post_entity_count": 0,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 0,
+        "misses_caught": 0,
+        "consistency_adds": 0
+      }
+    },
+    {
+      "document": "local_court_will_testament_In_the_Matter_of_Last_Will_an",
+      "baseline": {
+        "correct": 0,
+        "misses": [],
+        "ghosts": [
+          {
+            "text": "\ufffdX",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdK",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffd[ \ufffdz f O 7 { \ufffdP",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdX + \ufffdY \ufffd ; X EY",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdM ! \ufffd\" O",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdUV \ufffd ' ! _ \" ub",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": " % ZL",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffd@ . G \ufffd[   n \ufffdz \ufffdU \ufffd / + x",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdU * c B \ufffd t k #",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "qz ` w",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffd0 (3",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "F , 1\" \ufffdZ ! \ufffd* F \ufffd ;",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\\",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "o ; ~ \ud00e P \ufffd\" \ufffdZ : \ufffdT >",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdX \ufffd !\" \ufffdk 4 \ufffd^ \ufffdE \ufffdN ~ \ufffd8 n",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          }
+        ],
+        "mislabels": [],
+        "total_issues": 15
+      },
+      "postprocessed": {
+        "correct": 0,
+        "misses": [],
+        "ghosts": [
+          {
+            "text": "\ufffdX",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdK",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffd[ \ufffdz f O 7 { \ufffdP",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdX + \ufffdY \ufffd ; X EY",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdM ! \ufffd\" O",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdUV \ufffd ' ! _ \" ub",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": " % ZL",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffd@ . G \ufffd[   n \ufffdz \ufffdU \ufffd / + x",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdU * c B \ufffd t k #",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "qz ` w",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffd0 (3",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "F , 1\" \ufffdZ ! \ufffd* F \ufffd ;",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\\",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "o ; ~ \ud00e P \ufffd\" \ufffdZ : \ufffdT >",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdX \ufffd !\" \ufffdk 4 \ufffd^ \ufffdE \ufffdN ~ \ufffd8 n",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          }
+        ],
+        "mislabels": [],
+        "total_issues": 15
+      },
+      "verdict": "tie",
+      "improvement_pct": 0,
+      "summary": "Document is raw binary PDF data with no readable text; all 15 detections in both sets are ghosts (false positives) from binary stream noise misidentified as passwords. Post-processing failed to filter these out.",
+      "doc_name": "local_court_will_testament_In_the_Matter_of_Last_Will_an",
+      "base_entity_count": 15,
+      "post_entity_count": 15,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 0,
+        "misses_caught": 0,
+        "consistency_adds": 0
+      }
+    },
+    {
+      "document": "local_court_ssn_bankruptcy_RCS_Creditor_Trust_v__Nichola",
+      "baseline": {
+        "correct": 0,
+        "misses": [],
+        "ghosts": [
+          {
+            "text": "\ufffdUm k \ufffd0 \ufffd+ \ufffd} \ufffd2 \ufffd@ ^ ZH K \u06d8",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdO ' Y",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffd\u03a7 S   9& y Y \u0563",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "G \ufffd5 \ufffdk \ufffd6 S { ]*",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffd = H \ufffd*",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdc ( \ufffd / :  @",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "2 2> \ufffdC w \ufffd+ / C yl \ufffd~ V \ufffdA ?",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdk \ufffd s x \u079f x",
+            "detected_as": "I-USERNAME",
+            "reason": "Binary PDF stream garbage, not a username"
+          },
+          {
+            "text": " Z \ufffd\u0546 = \ufffd \u02c3",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": " H   \ufffd . s\ufffd C\ufffd  \ufffd \ufffd  +\ufffd",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffd\ufffd } \ufffd a\ufffd \ufffd\ufffd q \ufffd j ^ ~ \ufffd \u06d2 \ufffd\ufffd | )  \ufffd F\ufffd >\ufffd f\ufffd",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdh ( \ufffdL \ufffd+ \ufffdc \ufffd#  #",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          }
+        ],
+        "mislabels": [],
+        "total_issues": 12
+      },
+      "postprocessed": {
+        "correct": 0,
+        "misses": [],
+        "ghosts": [
+          {
+            "text": "\ufffdUm k \ufffd0 \ufffd+ \ufffd} \ufffd2 \ufffd@ ^ ZH K \u06d8",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdO ' Y",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffd\u03a7 S   9& y Y \u0563",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "G \ufffd5 \ufffdk \ufffd6 S { ]*",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffd = H \ufffd*",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdc ( \ufffd / :  @",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "2 2> \ufffdC w \ufffd+ / C yl \ufffd~ V \ufffdA ?",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdk \ufffd s x \u079f x",
+            "detected_as": "I-USERNAME",
+            "reason": "Binary PDF stream garbage, not a username"
+          },
+          {
+            "text": " Z \ufffd\u0546 = \ufffd \u02c3",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": " H   \ufffd . s\ufffd C\ufffd  \ufffd \ufffd  +\ufffd",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffd\ufffd } \ufffd a\ufffd \ufffd\ufffd q \ufffd j ^ ~ \ufffd \u06d2 \ufffd\ufffd | )  \ufffd F\ufffd >\ufffd f\ufffd",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          },
+          {
+            "text": "\ufffdh ( \ufffdL \ufffd+ \ufffdc \ufffd#  #",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password"
+          }
+        ],
+        "mislabels": [],
+        "total_issues": 12
+      },
+      "verdict": "tie",
+      "improvement_pct": 0,
+      "summary": "Document is raw binary PDF stream data with no readable text or actual PII; all 12 detections in both sets are false positives on encoded binary garbage, and the post-processing layer failed to filter any of them out.",
+      "doc_name": "local_court_ssn_bankruptcy_RCS_Creditor_Trust_v__Nichola",
+      "base_entity_count": 12,
+      "post_entity_count": 12,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 0,
+        "misses_caught": 0,
+        "consistency_adds": 0
+      }
+    },
+    {
+      "document": "local_court_employment_ssn_Wp_Company_LLC_v__U_S__Small_",
+      "baseline": {
+        "correct": 0,
+        "misses": [],
+        "ghosts": [
+          {
+            "text": "\ufffdP RF & W 5 IJ \ufffdH",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "reason": "Binary/garbled PDF stream data, not a driver's license number"
+          },
+          {
+            "text": "\\ Yo \ufffd8 ~",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary/garbled PDF stream data, not a password"
+          },
+          {
+            "text": "g",
+            "detected_as": "I-PASSWORD",
+            "reason": "Single character from binary stream, not a password"
+          },
+          {
+            "text": "\ufffd l \ufffd} M 7",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary/garbled PDF stream data, not a password"
+          },
+          {
+            "text": "/ \u01e1  S \ufffd =$ `",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary/garbled PDF stream data, not a password"
+          },
+          {
+            "text": "\ufffd| P \ufffdH \ufffd} \ufffdUn  2-",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary/garbled PDF stream data, not a password"
+          }
+        ],
+        "mislabels": [],
+        "total_issues": 6
+      },
+      "postprocessed": {
+        "correct": 0,
+        "misses": [],
+        "ghosts": [
+          {
+            "text": "\ufffdP RF & W 5 IJ \ufffdH",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "reason": "Binary/garbled PDF stream data, not a driver's license number"
+          },
+          {
+            "text": "\\ Yo \ufffd8 ~",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary/garbled PDF stream data, not a password"
+          },
+          {
+            "text": "g",
+            "detected_as": "I-PASSWORD",
+            "reason": "Single character from binary stream, not a password"
+          },
+          {
+            "text": "\ufffd l \ufffd} M 7",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary/garbled PDF stream data, not a password"
+          },
+          {
+            "text": "/ \u01e1  S \ufffd =$ `",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary/garbled PDF stream data, not a password"
+          },
+          {
+            "text": "\ufffd| P \ufffdH \ufffd} \ufffdUn  2-",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary/garbled PDF stream data, not a password"
+          }
+        ],
+        "mislabels": [],
+        "total_issues": 6
+      },
+      "verdict": "tie",
+      "improvement_pct": 0,
+      "summary": "Document is raw PDF binary stream data with no readable PII; all 6 detections in both baseline and post-processed are false positives (ghosts) from garbled binary content, and the post-processing layer failed to filter any of them out.",
+      "doc_name": "local_court_employment_ssn_Wp_Company_LLC_v__U_S__Small_",
+      "base_entity_count": 6,
+      "post_entity_count": 6,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 0,
+        "misses_caught": 0,
+        "consistency_adds": 0
+      }
+    },
+    {
+      "document": "local_court_hipaa_ssn_In_Re_Nonparty_Patient_No__1__Nonp",
+      "baseline": {
+        "correct": 0,
+        "misses": [],
+        "ghosts": [
+          {
+            "text": "~",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream artifact, not a password or PII"
+          },
+          {
+            "text": "! | F ( \ufffd = o \ufffd 7] \ufffdd \ufffd~ \ufffd -",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password or PII"
+          },
+          {
+            "text": "\ufffdP 9 \ufffd \u0454 k",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password or PII"
+          },
+          {
+            "text": "\ufffd{ \ufffd a \ufffdW \ufffdz \ufffd@ # A & \ufffdX",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password or PII"
+          }
+        ],
+        "mislabels": [],
+        "total_issues": 4
+      },
+      "postprocessed": {
+        "correct": 0,
+        "misses": [],
+        "ghosts": [
+          {
+            "text": "~",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream artifact, not a password or PII"
+          },
+          {
+            "text": "! | F ( \ufffd = o \ufffd 7] \ufffdd \ufffd~ \ufffd -",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password or PII"
+          },
+          {
+            "text": "\ufffdP 9 \ufffd \u0454 k",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password or PII"
+          },
+          {
+            "text": "\ufffd{ \ufffd a \ufffdW \ufffdz \ufffd@ # A & \ufffdX",
+            "detected_as": "I-PASSWORD",
+            "reason": "Binary PDF stream garbage, not a password or PII"
+          }
+        ],
+        "mislabels": [],
+        "total_issues": 4
+      },
+      "verdict": "tie",
+      "improvement_pct": 0,
+      "summary": "Document is raw binary PDF stream data with no readable text; all 4 detections in both sets are ghost false positives on binary artifacts, and no actual PII is extractable from the garbled content.",
+      "doc_name": "local_court_hipaa_ssn_In_Re_Nonparty_Patient_No__1__Nonp",
+      "base_entity_count": 4,
+      "post_entity_count": 4,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 0,
+        "misses_caught": 0,
+        "consistency_adds": 0
+      }
+    },
+    {
+      "document": "local_sec_proxy_ssn_OFS_Capital_Corp___OFS__OFSSH__2025-",
+      "baseline": {
+        "correct": 42,
+        "misses": [
+          {
+            "text": "Illinois",
+            "should_be": "I-STATE",
+            "context": "Chicago, Illinois 60606 (multiple occurrences)"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": "of s cc 2025",
+            "detected_as": "I-USERNAME",
+            "reason": "This is part of a filename (ofscc2025annualmeetingprox.htm), not a username"
+          },
+          {
+            "text": "20 549",
+            "detected_as": "I-ZIPCODE",
+            "reason": "This is the SEC's Washington DC ZIP code in the header, public institutional address"
+          },
+          {
+            "text": "&#167;240.14a-12",
+            "detected_as": "I-TELEPHONENUM",
+            "reason": "This is a regulatory section citation (\u00a7240.14a-12), not a phone number"
+          }
+        ],
+        "mislabels": [
+          {
+            "text": "K",
+            "detected_as": "I-SURNAME",
+            "should_be": "I-MIDDLENAME"
+          },
+          {
+            "text": "K",
+            "detected_as": "I-SURNAME",
+            "should_be": "I-MIDDLENAME"
+          },
+          {
+            "text": "K",
+            "detected_as": "I-SURNAME",
+            "should_be": "I-MIDDLENAME"
+          },
+          {
+            "text": "1850",
+            "detected_as": "I-BUILDINGNUM",
+            "should_be": "I-SECONDARY_ADDRESS"
+          },
+          {
+            "text": "1850",
+            "detected_as": "I-BUILDINGNUM",
+            "should_be": "I-SECONDARY_ADDRESS"
+          },
+          {
+            "text": "1850",
+            "detected_as": "I-BUILDINGNUM",
+            "should_be": "I-SECONDARY_ADDRESS"
+          }
+        ],
+        "total_issues": 10
+      },
+      "postprocessed": {
+        "correct": 44,
+        "misses": [
+          {
+            "text": "Illinois",
+            "should_be": "I-STATE",
+            "context": "Chicago, Illinois 60606 (multiple occurrences)"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": "of s cc 2025",
+            "detected_as": "I-USERNAME",
+            "reason": "Filename fragment, not a username"
+          },
+          {
+            "text": "20 549",
+            "detected_as": "I-ZIPCODE",
+            "reason": "SEC institutional ZIP code in document header"
+          },
+          {
+            "text": "&#167;240.14a-12",
+            "detected_as": "I-TELEPHONENUM",
+            "reason": "Regulatory citation, not a phone number"
+          }
+        ],
+        "mislabels": [
+          {
+            "text": "K",
+            "detected_as": "I-SURNAME",
+            "should_be": "I-MIDDLENAME"
+          },
+          {
+            "text": "K",
+            "detected_as": "I-SURNAME",
+            "should_be": "I-MIDDLENAME"
+          },
+          {
+            "text": "K",
+            "detected_as": "I-SURNAME",
+            "should_be": "I-MIDDLENAME"
+          },
+          {
+            "text": "1850",
+            "detected_as": "I-BUILDINGNUM",
+            "should_be": "I-SECONDARY_ADDRESS"
+          },
+          {
+            "text": "1850",
+            "detected_as": "I-BUILDINGNUM",
+            "should_be": "I-SECONDARY_ADDRESS"
+          },
+          {
+            "text": "1850",
+            "detected_as": "I-BUILDINGNUM",
+            "should_be": "I-SECONDARY_ADDRESS"
+          }
+        ],
+        "total_issues": 10
+      },
+      "verdict": "postprocessed",
+      "improvement_pct": 5,
+      "summary": "Post-processing correctly added missing CITY detections for several address occurrences, but both systems share the same ghosts (fake phone number from \u00a7240.14a-12, filename-as-username) and mislabels (middle initial 'K' as surname, suite numbers as building numbers); overall marginal improvement.",
+      "doc_name": "local_sec_proxy_ssn_OFS_Capital_Corp___OFS__OFSSH__2025-",
+      "base_entity_count": 52,
+      "post_entity_count": 56,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 0,
+        "misses_caught": 0,
+        "consistency_adds": 4
+      }
+    },
+    {
+      "document": "local_stress_contract_v2",
+      "baseline": {
+        "correct": 131,
+        "misses": [
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97210 (Sublessor address)"
+          },
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97266 (Sublessee address)"
+          },
+          {
+            "text": "CA",
+            "should_be": "I-STATE",
+            "context": "San Francisco, CA 94102 (Guarantor address)"
+          },
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Springfield, OR 97477 (property b)"
+          },
+          {
+            "text": "SAIF-8832-44A",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Certificate Number: SAIF-8832-44A"
+          },
+          {
+            "text": "WC-OR-3382-2026",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Workers' Compensation Policy: WC-OR-3382-2026"
+          },
+          {
+            "text": "Rajesh V.",
+            "should_be": "I-GIVENNAME",
+            "context": "notices section uses abbreviated middle initial form"
+          },
+          {
+            "text": "AAA-OR-2026-8821",
+            "should_be": "I-IDCARDNUM",
+            "context": "Case Filing Reference: AAA-OR-2026-8821"
+          },
+          {
+            "text": "OR-NOT-2026-44821",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Commission Number: OR-NOT-2026-44821"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": "Sublessee",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Legal role term, not a person's name (appears ~7 times)"
+          },
+          {
+            "text": "Sublessor",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Legal role term, not a person's name"
+          },
+          {
+            "text": "Thurman",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Part of building name 'Thurman Commerce Building', not a person"
+          },
+          {
+            "text": "Charles",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Part of company name 'Charles Schwab', not personal PII of a party"
+          },
+          {
+            "text": "Schwab",
+            "detected_as": "I-SURNAME",
+            "reason": "Part of company name 'Charles Schwab'"
+          },
+          {
+            "text": "Washington",
+            "detected_as": "I-SURNAME",
+            "reason": "This is a state name prefix for driver's license, not a surname"
+          },
+          {
+            "text": "Bridgetown",
+            "detected_as": "I-CITY",
+            "reason": "Part of firm name 'Bridgetown Brokerage Group', not a city"
+          },
+          {
+            "text": "6.3",
+            "detected_as": "I-BUILDINGNUM",
+            "reason": "Article number, not a building number"
+          },
+          {
+            "text": "2026",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "reason": "Year portion of policy number, not a DL number"
+          },
+          {
+            "text": "BRN-",
+            "detected_as": "I-IDCARDNUM",
+            "reason": "Partial business registry number fragment"
+          },
+          {
+            "text": "OR",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "reason": "State abbreviation in notary commission, not a DL number (last detection)"
+          }
+        ],
+        "mislabels": [
+          {
+            "text": "323274443",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ROUTINGNUM"
+          },
+          {
+            "text": "121000358",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ROUTINGNUM"
+          },
+          {
+            "text": "WF-2291-4482-88",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "USB-44821-OR-2026",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "GL-88427-OR-2026",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "2026-44821 (BRN)",
+            "detected_as": "I-TAXNUM",
+            "should_be": "I-IDCARDNUM"
+          },
+          {
+            "text": "2026-44821 (commission)",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-IDCARDNUM"
+          },
+          {
+            "text": "SF-PDX-44219881",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ACCOUNTNUM (acceptable but labeled low confidence)"
+          },
+          {
+            "text": "MC-2026-0088421",
+            "detected_as": "I-IDCARDNUM",
+            "should_be": "I-IDCARDNUM (acceptable)"
+          },
+          {
+            "text": "2291-PKG-88421",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ACCOUNTNUM (acceptable)"
+          }
+        ],
+        "total_issues": 25
+      },
+      "postprocessed": {
+        "correct": 144,
+        "misses": [
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97210 (Sublessor address)"
+          },
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Portland, OR 97266 (Sublessee address)"
+          },
+          {
+            "text": "CA",
+            "should_be": "I-STATE",
+            "context": "San Francisco, CA 94102 (Guarantor address)"
+          },
+          {
+            "text": "OR",
+            "should_be": "I-STATE",
+            "context": "Springfield, OR 97477"
+          },
+          {
+            "text": "SAIF-8832-44A",
+            "should_be": "I-ACCOUNTNUM",
+            "context": "Certificate Number: SAIF-8832-44A"
+          },
+          {
+            "text": "AAA-OR-2026-8821",
+            "should_be": "I-IDCARDNUM",
+            "context": "Case Filing Reference: AAA-OR-2026-8821"
+          }
+        ],
+        "ghosts": [
+          {
+            "text": "Sublessee",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Legal role term, not a person's name (appears ~7 times)"
+          },
+          {
+            "text": "Sublessor",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Legal role term, not a person's name"
+          },
+          {
+            "text": "Thurman",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Part of building name, not a person"
+          },
+          {
+            "text": "Charles",
+            "detected_as": "I-GIVENNAME",
+            "reason": "Part of company name 'Charles Schwab'"
+          },
+          {
+            "text": "Schwab",
+            "detected_as": "I-SURNAME",
+            "reason": "Part of company name 'Charles Schwab'"
+          },
+          {
+            "text": "Washington",
+            "detected_as": "I-SURNAME",
+            "reason": "State name, not a surname"
+          },
+          {
+            "text": "Bridgetown",
+            "detected_as": "I-CITY",
+            "reason": "Part of firm name, not a city"
+          },
+          {
+            "text": "6.3",
+            "detected_as": "I-BUILDINGNUM",
+            "reason": "Article number, not a building number"
+          },
+          {
+            "text": "2026",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "reason": "Year, not a DL number"
+          },
+          {
+            "text": "BRN-",
+            "detected_as": "I-IDCARDNUM",
+            "reason": "Partial fragment, redundant with post-proc BRN detection"
+          },
+          {
+            "text": "OR",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "reason": "State abbreviation, not a DL number"
+          },
+          {
+            "text": "Springfield (duplicate)",
+            "detected_as": "I-CITY",
+            "reason": "Post-proc added duplicate of already-detected city"
+          }
+        ],
+        "mislabels": [
+          {
+            "text": "2291-PKG-88421",
+            "detected_as": "I-ROUTINGNUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "WF-2291-4482-88",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "USB-44821-OR-2026",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "GL-88427-OR-2026",
+            "detected_as": "I-DRIVERLICENSENUM",
+            "should_be": "I-ACCOUNTNUM"
+          },
+          {
+            "text": "2026-44821 (BRN)",
+            "detected_as": "I-TAXNUM",
+            "should_be": "I-IDCARDNUM"
+          },
+          {
+            "text": "2026-44821 (commission)",
+            "detected_as": "I-ROUTINGNUM",
+            "should_be": "I-IDCARDNUM"
+          },
+          {
+            "text": "OR-NOT-2026-44821",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-IDCARDNUM"
+          }
+        ],
+        "total_issues": 25
+      },
+      "verdict": "postprocessed",
+      "improvement_pct": 12,
+      "summary": "Post-processing correctly re-labeled routing numbers (323274443, 121000358), added several missing account/policy numbers (WC-OR, SF-PDX, SCHW, USB, WF, BRN, MC, OR-NOT), and caught partial SSNs via regex, but both systems share the same core ghost detections (Sublessee/Sublessor/Thurman/Charles Schwab/Washington) and miss state abbreviations and SAIF certificate; post-processed is moderately better due to improved coverage of financial identifiers.",
+      "doc_name": "local_stress_contract_v2",
+      "base_entity_count": 168,
+      "post_entity_count": 189,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 4,
+        "misses_caught": 15,
+        "consistency_adds": 6
+      }
+    },
+    {
+      "document": "local_test_doc_1",
+      "baseline": {
+        "correct": 30,
+        "misses": [
+          {
+            "text": "CA",
+            "should_be": "I-STATE",
+            "context": "Tacoma, CA, being of sound mind"
+          },
+          {
+            "text": "CA",
+            "should_be": "I-STATE",
+            "context": "5486 Cedar Boulevard, Tacoma, CA 50574"
+          },
+          {
+            "text": "GA",
+            "should_be": "I-STATE",
+            "context": "Austin, GA 64264"
+          }
+        ],
+        "ghosts": [],
+        "mislabels": [
+          {
+            "text": "#374288143",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ROUTINGNUM"
+          }
+        ],
+        "total_issues": 4
+      },
+      "postprocessed": {
+        "correct": 31,
+        "misses": [
+          {
+            "text": "CA",
+            "should_be": "I-STATE",
+            "context": "Tacoma, CA, being of sound mind"
+          },
+          {
+            "text": "CA",
+            "should_be": "I-STATE",
+            "context": "5486 Cedar Boulevard, Tacoma, CA 50574"
+          },
+          {
+            "text": "GA",
+            "should_be": "I-STATE",
+            "context": "Austin, GA 64264"
+          }
+        ],
+        "ghosts": [],
+        "mislabels": [],
+        "total_issues": 3
+      },
+      "verdict": "postprocessed",
+      "improvement_pct": 25,
+      "summary": "Post-processing correctly relabeled the routing number (#374288143) from I-ACCOUNTNUM to I-ROUTINGNUM, fixing 1 mislabel; both systems miss state abbreviations (CA, GA).",
+      "doc_name": "local_test_doc_1",
+      "base_entity_count": 32,
+      "post_entity_count": 32,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 1,
+        "misses_caught": 0,
+        "consistency_adds": 0
+      }
+    },
+    {
+      "document": "local_test_doc_2",
+      "baseline": {
+        "correct": 28,
+        "misses": [
+          {
+            "text": "MN",
+            "should_be": "I-STATE",
+            "context": "Detroit, MN 17065"
+          },
+          {
+            "text": "IL",
+            "should_be": "I-STATE",
+            "context": "Bend, IL 86947"
+          },
+          {
+            "text": "TX",
+            "should_be": "I-STATE",
+            "context": "New York, TX 64204"
+          }
+        ],
+        "ghosts": [],
+        "mislabels": [
+          {
+            "text": "708653490",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ROUTINGNUM"
+          }
+        ],
+        "total_issues": 4
+      },
+      "postprocessed": {
+        "correct": 28,
+        "misses": [
+          {
+            "text": "MN",
+            "should_be": "I-STATE",
+            "context": "Detroit, MN 17065"
+          },
+          {
+            "text": "IL",
+            "should_be": "I-STATE",
+            "context": "Bend, IL 86947"
+          },
+          {
+            "text": "TX",
+            "should_be": "I-STATE",
+            "context": "New York, TX 64204"
+          }
+        ],
+        "ghosts": [],
+        "mislabels": [
+          {
+            "text": "708653490",
+            "detected_as": "I-ACCOUNTNUM",
+            "should_be": "I-ROUTINGNUM"
+          }
+        ],
+        "total_issues": 4
+      },
+      "verdict": "tie",
+      "improvement_pct": 0,
+      "summary": "Both sets are identical with 30 detections each; both miss 3 state fields and mislabel the routing number as an account number.",
+      "doc_name": "local_test_doc_2",
+      "base_entity_count": 30,
+      "post_entity_count": 30,
+      "postproc_actions": {
+        "ghosts_removed": 0,
+        "relabeled": 0,
+        "misses_caught": 0,
+        "consistency_adds": 0
+      }
+    }
+  ]
+}

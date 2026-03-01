@@ -1,0 +1,62 @@
+The tokenizer you are loading from 'models/piiranha-exp-f' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+Training examples: 35
+Map:   0%|          | 0/35 [00:00<?, ? examples/s]Map: 100%|██████████| 35/35 [00:00<00:00, 4345.79 examples/s]
+Map:   0%|          | 0/10 [00:00<?, ? examples/s]Map: 100%|██████████| 10/10 [00:00<00:00, 4336.54 examples/s]
+/Users/donniedarko/.openclaw/workspace/piirahna-training/exp_f3_mislabel_fix.py:133: FutureWarning: `tokenizer` is deprecated and will be removed in version 5.0.0 for `Trainer.__init__`. Use `processing_class` instead.
+  trainer = Trainer(model=model, args=training_args, train_dataset=tok_train, eval_dataset=tok_eval,
+
+============================================================
+Exp F3: Mislabel fixes (NPI, EIN, Medicare, account formats)
+============================================================
+  0%|          | 0/27 [00:00<?, ?it/s]/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/utils/data/dataloader.py:775: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+  4%|▎         | 1/27 [00:00<00:17,  1.51it/s]  7%|▋         | 2/27 [00:01<00:15,  1.66it/s] 11%|█         | 3/27 [00:01<00:13,  1.77it/s] 15%|█▍        | 4/27 [00:02<00:12,  1.86it/s] 19%|█▊        | 5/27 [00:02<00:11,  1.89it/s]                                               19%|█▊        | 5/27 [00:02<00:11,  1.89it/s] 22%|██▏       | 6/27 [00:03<00:10,  1.94it/s] 26%|██▌       | 7/27 [00:03<00:10,  1.95it/s] 30%|██▉       | 8/27 [00:04<00:09,  1.96it/s] 33%|███▎      | 9/27 [00:04<00:09,  1.92it/s]{'loss': 1.1348, 'grad_norm': 22.970436096191406, 'learning_rate': 2.4000000000000003e-06, 'epoch': 0.56}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A                                              
+                                     [A 33%|███▎      | 9/27 [00:05<00:09,  1.92it/s]
+100%|██████████| 2/2 [00:00<00:00, 33.67it/s][A
+                                             [A 37%|███▋      | 10/27 [00:05<00:09,  1.88it/s]                                                37%|███▋      | 10/27 [00:05<00:09,  1.88it/s] 41%|████      | 11/27 [00:05<00:07,  2.15it/s] 44%|████▍     | 12/27 [00:06<00:06,  2.16it/s] 48%|████▊     | 13/27 [00:06<00:06,  2.12it/s] 52%|█████▏    | 14/27 [00:07<00:06,  2.08it/s] 56%|█████▌    | 15/27 [00:07<00:05,  2.08it/s]                                                56%|█████▌    | 15/27 [00:07<00:05,  2.08it/s] 59%|█████▉    | 16/27 [00:08<00:05,  2.07it/s] 63%|██████▎   | 17/27 [00:08<00:04,  2.04it/s] 67%|██████▋   | 18/27 [00:09<00:04,  2.12it/s]{'eval_loss': 1.467384934425354, 'eval_f1': 0.5714285714285714, 'eval_runtime': 0.3012, 'eval_samples_per_second': 33.199, 'eval_steps_per_second': 6.64, 'epoch': 1.0}
+{'loss': 1.0863, 'grad_norm': 14.535452842712402, 'learning_rate': 2.454545454545455e-06, 'epoch': 1.11}
+{'loss': 1.254, 'grad_norm': 13.985180854797363, 'learning_rate': 1.7727272727272729e-06, 'epoch': 1.67}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A                                               
+                                     [A 67%|██████▋   | 18/27 [00:09<00:04,  2.12it/s]
+100%|██████████| 2/2 [00:00<00:00, 21.36it/s][A
+                                             [A 70%|███████   | 19/27 [00:09<00:04,  1.72it/s] 74%|███████▍  | 20/27 [00:10<00:03,  1.81it/s]                                                74%|███████▍  | 20/27 [00:10<00:03,  1.81it/s] 78%|███████▊  | 21/27 [00:10<00:03,  1.89it/s] 81%|████████▏ | 22/27 [00:11<00:02,  1.98it/s] 85%|████████▌ | 23/27 [00:11<00:02,  1.97it/s] 89%|████████▉ | 24/27 [00:12<00:01,  2.00it/s] 93%|█████████▎| 25/27 [00:12<00:01,  1.99it/s]                                                93%|█████████▎| 25/27 [00:12<00:01,  1.99it/s] 96%|█████████▋| 26/27 [00:13<00:00,  1.99it/s]100%|██████████| 27/27 [00:13<00:00,  2.06it/s]{'eval_loss': 1.1430188417434692, 'eval_f1': 0.5714285714285714, 'eval_runtime': 0.4747, 'eval_samples_per_second': 21.067, 'eval_steps_per_second': 4.213, 'epoch': 2.0}
+{'loss': 1.3561, 'grad_norm': 23.31039810180664, 'learning_rate': 1.090909090909091e-06, 'epoch': 2.22}
+{'loss': 0.4015, 'grad_norm': 1.8412196636199951, 'learning_rate': 4.0909090909090906e-07, 'epoch': 2.78}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A                                               
+                                     [A100%|██████████| 27/27 [00:14<00:00,  2.06it/s]
+100%|██████████| 2/2 [00:00<00:00, 21.76it/s][A
+                                             [A                                               100%|██████████| 27/27 [00:14<00:00,  2.06it/s]100%|██████████| 27/27 [00:14<00:00,  1.90it/s]
+The tokenizer you are loading from 'models/piiranha-exp-f3' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+Device set to use mps:0
+Asking to truncate to max_length but no maximum length is provided and the model has no predefined maximum length. Default to no truncation.
+
+============================================================
+REGRESSION TEST — models/piiranha-exp-f3
+============================================================
+  ✅ ACCOUNTNUM           3/3 (100%)
+  ✅ BUILDINGNUM          3/3 (100%)
+  ✅ CITY                 6/6 (100%)
+  ✅ DATEOFBIRTH          7/7 (100%)
+  ✅ DRIVERLICENSENUM     2/2 (100%)
+  ✅ EMAIL                3/3 (100%)
+  ✅ GIVENNAME            11/11 (100%)
+  ✅ ROUTINGNUM           2/2 (100%)
+  ✅ SOCIALNUM            4/4 (100%)
+  ✅ STREET               3/3 (100%)
+  ✅ SURNAME              10/10 (100%)
+  ✅ TELEPHONENUM         4/4 (100%)
+  ✅ ZIPCODE              7/7 (100%)
+
+  TOTAL: 65/65 (100.0%)
+
+  Results saved to regression_exp_f3.json
+
+  ✅ PASS (100.0% >= 90%)
+{'eval_loss': 1.0004643201828003, 'eval_f1': 0.5333333333333333, 'eval_runtime': 0.485, 'eval_samples_per_second': 20.616, 'eval_steps_per_second': 4.123, 'epoch': 3.0}
+{'train_runtime': 14.2041, 'train_samples_per_second': 7.392, 'train_steps_per_second': 1.901, 'train_loss': 1.017920242415534, 'epoch': 3.0}
+
+✓ Saved to models/piiranha-exp-f3

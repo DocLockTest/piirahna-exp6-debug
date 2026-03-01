@@ -1,0 +1,3552 @@
+{
+  "model": "models/piiranha-exp-f",
+  "contracts_tested": 20,
+  "total_expected_entities": 685,
+  "total_correct": 634,
+  "total_mislabeled": 33,
+  "total_false_positives": 67,
+  "total_missed": 19,
+  "detection_rate_pct": 97.4,
+  "accuracy_pct": 92.6,
+  "misses_by_type": {
+    "ACCOUNTNUM": 8,
+    "BUILDINGNUM": 6,
+    "DRIVERLICENSENUM": 2,
+    "SOCIALNUM": 1,
+    "ZIPCODE": 1,
+    "ROUTINGNUM": 1
+  },
+  "mislabel_patterns": {
+    "ACCOUNTNUM \u2192 ROUTINGNUM": 18,
+    "TAXNUM \u2192 ACCOUNTNUM": 3,
+    "IDCARDNUM \u2192 ACCOUNTNUM": 2,
+    "DRIVERLICENSENUM \u2192 IDCARDNUM": 2,
+    "DRIVERLICENSENUM \u2192 ACCOUNTNUM": 1,
+    "ZIPCODE \u2192 CITY": 1,
+    "ACCOUNTNUM \u2192 ACCOUNTNUM": 1,
+    "TELEPHONENUM \u2192 TAXNUM": 1,
+    "BUILDINGNUM \u2192 BUILDINGNUM (but incomplete)": 1,
+    "SOCIALNUM \u2192 TAXNUM": 1,
+    "DRIVERLICENSENUM \u2192 TAXNUM": 1,
+    "SOCIALNUM \u2192 IDCARDNUM": 1
+  },
+  "judgments": [
+    {
+      "correct": [
+        {
+          "text": "Innovation Boulevard",
+          "label": "STREET"
+        },
+        {
+          "text": "San Jose",
+          "label": "CITY"
+        },
+        {
+          "text": "95134",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "Robert James",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Nakamura",
+          "label": "SURNAME"
+        },
+        {
+          "text": "Cedar Lane",
+          "label": "STREET"
+        },
+        {
+          "text": "Sunnyvale",
+          "label": "CITY"
+        },
+        {
+          "text": "August 14, 1988",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-82-3317",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "robert.nakamura@gmail.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "(408) 555-2241",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "8834-2219-4401",
+          "label": "ACCOUNTNUM"
+        },
+        {
+          "text": "Margaret",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Chen-Williams",
+          "label": "SURNAME"
+        },
+        {
+          "text": "892",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "Willow Creek Drive",
+          "label": "STREET"
+        },
+        {
+          "text": "Mountain View",
+          "label": "CITY"
+        },
+        {
+          "text": "94041",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(650) 555-8834",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "m.chenwilliams@techventures.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Patricia",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Sullivan",
+          "label": "SURNAME"
+        },
+        {
+          "text": "(408) 555-2242",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "p.sullivan@techventures.com",
+          "label": "EMAIL"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "121000248",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "94086.",
+          "detected_as": "ZIPCODE",
+          "reason": "Includes trailing period, should be just 94086"
+        },
+        {
+          "text": "Y8834421 (California",
+          "detected_as": "DRIVERLICENSENUM",
+          "reason": "Includes extra text '(California', should be just Y8834421"
+        }
+      ],
+      "missed": [
+        {
+          "text": "2847",
+          "should_be": "BUILDINGNUM",
+          "context": "Building number in company address"
+        },
+        {
+          "text": "Suite 400",
+          "should_be": "BUILDINGNUM",
+          "context": "Suite number in company address"
+        },
+        {
+          "text": "1523",
+          "should_be": "BUILDINGNUM",
+          "context": "Building number in employee address"
+        },
+        {
+          "text": "Apartment 7B",
+          "should_be": "BUILDINGNUM",
+          "context": "Apartment number in employee address"
+        }
+      ],
+      "summary": {
+        "total_expected": 31,
+        "correct_count": 24,
+        "mislabeled_count": 1,
+        "false_positive_count": 2,
+        "missed_count": 4,
+        "detection_rate_pct": 87.1,
+        "accuracy_pct": 77.4
+      },
+      "contract_name": "employment_agreement_tech"
+    },
+    {
+      "correct": [
+        {
+          "text": "Michael Anthony",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Henderson",
+          "label": "SURNAME"
+        },
+        {
+          "text": "4521",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "Hawthorne Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97214",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 442-7821",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "mhenderson.rentals@gmail.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "R7724489",
+          "label": "DRIVERLICENSENUM"
+        },
+        {
+          "text": "James Patrick",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "O'Malley",
+          "label": "SURNAME"
+        },
+        {
+          "text": "789",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NE Broadway",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97232",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "November 23, 1995",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "(503) 887-6612",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "james.omalley89@outlook.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "541-29-4471",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "2156",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SE Division Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97202",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "4471-8823-0012",
+          "label": "ACCOUNTNUM"
+        },
+        {
+          "text": "Katherine",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "O'Malley",
+          "label": "SURNAME"
+        },
+        {
+          "text": "(503) 291-4417",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "3345",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NW Lovejoy Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97210",
+          "label": "ZIPCODE"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "123103729",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "541-66-8832 Oregon",
+          "detected_as": "SOCIALNUM",
+          "reason": "Incorrect text boundaries - includes 'Oregon' which is not part of SSN"
+        }
+      ],
+      "missed": [
+        {
+          "text": "541-66-8832",
+          "should_be": "SOCIALNUM",
+          "context": "Landlord's SSN, incorrectly captured with 'Oregon' appended"
+        }
+      ],
+      "summary": {
+        "total_expected": 33,
+        "correct_count": 31,
+        "mislabeled_count": 1,
+        "false_positive_count": 1,
+        "missed_count": 1,
+        "detection_rate_pct": 96.97,
+        "accuracy_pct": 93.94
+      },
+      "contract_name": "lease_agreement_residential"
+    },
+    {
+      "correct": [
+        {
+          "text": "Christine Marie",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Hartmann",
+          "label": "SURNAME"
+        },
+        {
+          "text": "February 28, 1952",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "444-82-3391",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "8921",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Capitol Highway",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97219",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 636-4421",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "christine.hartmann@icloud.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "1000",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Broadway",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97205",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "Erik Thomas",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Hartmann",
+          "label": "SURNAME"
+        },
+        {
+          "text": "June 15, 1978",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "444-17-8832",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "2234",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NE Flanders Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97232",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 224-8812",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "Anna Marie",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Hartmann-Reeves",
+          "label": "SURNAME"
+        },
+        {
+          "text": "September 3, 1981",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-44-2918",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "445",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "Lakeview Drive",
+          "label": "STREET"
+        },
+        {
+          "text": "Lake Oswego",
+          "label": "CITY"
+        },
+        {
+          "text": "97034",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 636-9921",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "8921",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Capitol Highway",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97219",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "4472-8819-3301",
+          "label": "ACCOUNTNUM"
+        },
+        {
+          "text": "21-8827-0011",
+          "label": "ACCOUNTNUM"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "123103729)",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        },
+        {
+          "text": "8827-JK",
+          "detected_as": "DRIVERLICENSENUM",
+          "should_be": "ACCOUNTNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "R4421887 (Oregon",
+          "detected_as": "DRIVERLICENSENUM",
+          "reason": "Incorrect boundary - includes '(Oregon' which is not part of the license number"
+        }
+      ],
+      "missed": [
+        {
+          "text": "R4421887",
+          "should_be": "DRIVERLICENSENUM",
+          "context": "Driver's License number without the state text"
+        },
+        {
+          "text": "8827-JK-44291",
+          "should_be": "ACCOUNTNUM",
+          "context": "Full savings account number"
+        }
+      ],
+      "summary": {
+        "total_expected": 42,
+        "correct_count": 38,
+        "mislabeled_count": 2,
+        "false_positive_count": 1,
+        "missed_count": 2,
+        "detection_rate_pct": 95.2,
+        "accuracy_pct": 90.5
+      },
+      "contract_name": "trust_deed_family"
+    },
+    {
+      "correct": [
+        {
+          "text": "Marcus Dwayne",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Williams",
+          "label": "SURNAME"
+        },
+        {
+          "text": "03/17/1989",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-38-2291",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "1167",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NE Martin Luther King Jr Blvd",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97232",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 448-2217",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "m.d.williams@protonmail.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "5050",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NE Hoyt Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97213",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 228-4411",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "Katherine A.",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Brooks",
+          "label": "SURNAME"
+        },
+        {
+          "text": "900",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Fifth Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "97204",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 228-4411",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "k.brooks@nwrmc.org",
+          "label": "EMAIL"
+        },
+        {
+          "text": "4482-9921-0017",
+          "label": "ACCOUNTNUM"
+        },
+        {
+          "text": "Samuel",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Okafor",
+          "label": "SURNAME"
+        },
+        {
+          "text": "(503) 494-8311",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "3181",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Sam Jackson Park Road",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97239",
+          "label": "ZIPCODE"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "322271627",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        },
+        {
+          "text": "Portland",
+          "detected_as": "ZIPCODE",
+          "should_be": "CITY"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "Multnomah County",
+          "detected_as": "CITY",
+          "reason": "This is part of the court name, not a personal address"
+        },
+        {
+          "text": "Northwest",
+          "detected_as": "SURNAME",
+          "reason": "This is part of a company name (Northwest Regional Medical Center), not a personal surname"
+        }
+      ],
+      "missed": [],
+      "summary": {
+        "total_expected": 32,
+        "correct_count": 30,
+        "mislabeled_count": 2,
+        "false_positive_count": 2,
+        "missed_count": 0,
+        "detection_rate_pct": 100,
+        "accuracy_pct": 93.75
+      },
+      "contract_name": "settlement_agreement_medical"
+    },
+    {
+      "correct": [
+        {
+          "text": "Antonio Miguel",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Rivera",
+          "label": "SURNAME"
+        },
+        {
+          "text": "12/05/1986",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-71-4427",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "(503) 238-8814",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "antonio.rivera79@gmail.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Elena Sofia",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Rivera",
+          "label": "SURNAME"
+        },
+        {
+          "text": "04/22/1988",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-28-4419",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "(503) 238-8814",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "3421",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SE Hawthorne Blvd",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97214",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "7845",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NE Prescott Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97218",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "200",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Market Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "(503) 228-9811",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "Diana",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Chen",
+          "label": "SURNAME"
+        },
+        {
+          "text": "d.chen@homestar.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "4482-OR-8827-0011",
+          "label": "ACCOUNTNUM"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "123300549",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "R7724489 (Oregon",
+          "detected_as": "DRIVERLICENSENUM",
+          "reason": "Includes extra text '(Oregon' - should only be 'R7724489'"
+        },
+        {
+          "text": ",",
+          "detected_as": "ZIPCODE",
+          "reason": "Just a comma, not a zip code"
+        },
+        {
+          "text": ", OR 97201",
+          "detected_as": "ZIPCODE",
+          "reason": "Includes state abbreviation and comma - should only be '97201'"
+        }
+      ],
+      "missed": [
+        {
+          "text": "R7724489",
+          "should_be": "DRIVERLICENSENUM",
+          "context": "Driver's License: R7724489 (Oregon)"
+        },
+        {
+          "text": "97201",
+          "should_be": "ZIPCODE",
+          "context": "Portland, OR 97201"
+        }
+      ],
+      "summary": {
+        "total_expected": 29,
+        "correct_count": 27,
+        "mislabeled_count": 1,
+        "false_positive_count": 3,
+        "missed_count": 2,
+        "detection_rate_pct": 93.1,
+        "accuracy_pct": 87.1
+      },
+      "contract_name": "mortgage_deed_purchase"
+    },
+    {
+      "correct": [
+        {
+          "text": "Dorothy Mae",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Fitzgerald",
+          "label": "SURNAME"
+        },
+        {
+          "text": "March 3, 1941",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "4550",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Scholls Ferry Road",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97225",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "Thomas Richard",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Fitzgerald",
+          "label": "SURNAME"
+        },
+        {
+          "text": "July 19, 1968",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "2890",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NW Westover Road",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97210",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 222-4418",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "tom.fitzgerald@comcast.net",
+          "label": "EMAIL"
+        },
+        {
+          "text": "541-22-8834",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "Mary Elizabeth",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Fitzgerald-Park",
+          "label": "SURNAME"
+        },
+        {
+          "text": "December 1, 1971",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "1456",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "Lakewood Drive",
+          "label": "STREET"
+        },
+        {
+          "text": "West Linn",
+          "label": "CITY"
+        },
+        {
+          "text": "97068",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 656-2219",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "mary.fitz.park@gmail.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Dorothy Mae",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Fitzgerald",
+          "label": "SURNAME"
+        },
+        {
+          "text": "541-08-2241",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "(503) 297-4411",
+          "label": "TELEPHONENUM"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "445-882-2190",
+          "detected_as": "TAXNUM",
+          "should_be": "ACCOUNTNUM"
+        },
+        {
+          "text": "445-882-2191",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ACCOUNTNUM"
+        },
+        {
+          "text": "EJ-447821-DF",
+          "detected_as": "IDCARDNUM",
+          "should_be": "ACCOUNTNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "Sunrise",
+          "detected_as": "STREET",
+          "reason": "Part of facility name 'Sunrise Senior Living', not a street"
+        },
+        {
+          "text": "1EG4-TE5-MK72 Oregon",
+          "detected_as": "DRIVERLICENSENUM",
+          "reason": "This is a Medicare ID, not a driver's license, and includes extra text 'Oregon'"
+        },
+        {
+          "text": "ZBH882241",
+          "detected_as": "IDCARDNUM",
+          "reason": "Correct ID but generic IDCARDNUM label when this is specifically Oregon Health Plan ID"
+        },
+        {
+          "text": "123000220)",
+          "detected_as": "ACCOUNTNUM",
+          "reason": "This is a routing number with extra ')' character included"
+        }
+      ],
+      "missed": [
+        {
+          "text": "123000220",
+          "should_be": "ROUTINGNUM",
+          "context": "US Bank routing number after 'Routing:'"
+        }
+      ],
+      "summary": {
+        "total_expected": 34,
+        "correct_count": 30,
+        "mislabeled_count": 3,
+        "false_positive_count": 4,
+        "missed_count": 1,
+        "detection_rate_pct": 97.1,
+        "accuracy_pct": 88.2
+      },
+      "contract_name": "power_of_attorney_elderly"
+    },
+    {
+      "correct": [
+        {
+          "text": "Amanda Jean",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Crawford",
+          "label": "SURNAME"
+        },
+        {
+          "text": "05/28/1985",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "540-44-7721",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "1234",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "State Street NE",
+          "label": "STREET"
+        },
+        {
+          "text": "Salem",
+          "label": "CITY"
+        },
+        {
+          "text": "97301",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 881-2234",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "amanda.crawford85@yahoo.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "890",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "Oak Street SE",
+          "label": "STREET"
+        },
+        {
+          "text": "Salem",
+          "label": "CITY"
+        },
+        {
+          "text": "97301",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "Derek Alan",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Crawford",
+          "label": "SURNAME"
+        },
+        {
+          "text": "09/12/1983",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "540-66-3318",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "4567",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "Liberty Road S",
+          "label": "STREET"
+        },
+        {
+          "text": "Salem",
+          "label": "CITY"
+        },
+        {
+          "text": "97302",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 881-4456",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "derek.crawford@gmail.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Sophie Marie",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Crawford",
+          "label": "SURNAME"
+        },
+        {
+          "text": "03/15/2014",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "Ethan James",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Crawford",
+          "label": "SURNAME"
+        },
+        {
+          "text": "11/22/2016",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "7745-2218-001",
+          "label": "ACCOUNTNUM"
+        },
+        {
+          "text": "Newport Beach",
+          "label": "CITY"
+        },
+        {
+          "text": "92660",
+          "label": "ZIPCODE"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "323075880",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "Marion County",
+          "detected_as": "CITY",
+          "reason": "County name, not a city"
+        },
+        {
+          "text": "Oregon",
+          "detected_as": "CITY",
+          "reason": "State name, not a city"
+        },
+        {
+          "text": "LI-2234-8821-OR",
+          "detected_as": "DRIVERLICENSENUM",
+          "reason": "Life insurance policy number, not driver's license"
+        },
+        {
+          "text": "Salem",
+          "detected_as": "CITY",
+          "reason": "Duplicate detection of already detected city"
+        }
+      ],
+      "missed": [],
+      "summary": {
+        "total_expected": 34,
+        "correct_count": 33,
+        "mislabeled_count": 1,
+        "false_positive_count": 4,
+        "missed_count": 0,
+        "detection_rate_pct": 100,
+        "accuracy_pct": 97.1
+      },
+      "contract_name": "divorce_decree_custody"
+    },
+    {
+      "correct": [
+        {
+          "text": "William \"Bill\" Harrison",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "McAllister III",
+          "label": "SURNAME"
+        },
+        {
+          "text": "541-99-2217",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "January 7, 1975",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "922",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NW 14th Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97209",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 227-4421",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "bill@pacificcoastbrewing.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Yuki",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Tanaka-Morrison",
+          "label": "SURNAME"
+        },
+        {
+          "text": "541-33-8824",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "08/30/1982",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "3500",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SE Belmont Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97214",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(971) 255-8812",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "yuki@cascadebev.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "900",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW 5th Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97204",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 228-0021",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "9921-4482-LLC",
+          "label": "ACCOUNTNUM"
+        },
+        {
+          "text": "8834-7721-CHK",
+          "label": "ACCOUNTNUM"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "112-447-821",
+          "detected_as": "TELEPHONENUM",
+          "should_be": "TAXNUM"
+        },
+        {
+          "text": "123213861",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        },
+        {
+          "text": "123205054",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "Cascade",
+          "detected_as": "CITY",
+          "reason": "Part of company name 'Cascade Beverage Holdings', not a city"
+        },
+        {
+          "text": "93-4482217",
+          "detected_as": "TAXNUM",
+          "reason": "This is an EIN (Employer Identification Number), not personal PII"
+        },
+        {
+          "text": "Fidelity",
+          "detected_as": "GIVENNAME",
+          "reason": "Part of company name 'Fidelity National Title', not a person's name"
+        },
+        {
+          "text": "Umpqua",
+          "detected_as": "CITY",
+          "reason": "Part of bank name 'Umpqua Bank', not a city"
+        }
+      ],
+      "missed": [],
+      "summary": {
+        "total_expected": 30,
+        "correct_count": 27,
+        "mislabeled_count": 3,
+        "false_positive_count": 4,
+        "missed_count": 0,
+        "detection_rate_pct": 100,
+        "accuracy_pct": 90
+      },
+      "contract_name": "business_purchase_agreement"
+    },
+    {
+      "correct": [
+        {
+          "text": "Harold Kenneth",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Westbrook",
+          "label": "SURNAME"
+        },
+        {
+          "text": "15782",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Beef Bend Road",
+          "label": "STREET"
+        },
+        {
+          "text": "Sherwood",
+          "label": "CITY"
+        },
+        {
+          "text": "97140",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "April 11, 1948",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-04-8827",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "(503) 625-4412",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "hwestbrook48@frontier.net",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Virginia \"Ginny\" Elaine",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Westbrook",
+          "label": "SURNAME"
+        },
+        {
+          "text": "Patterson",
+          "label": "SURNAME"
+        },
+        {
+          "text": "October 30, 1950",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-04-9918",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "Kenneth Harold",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Westbrook Jr.",
+          "label": "SURNAME"
+        },
+        {
+          "text": "02/14/1974",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "8834",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Garden Home Road",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97223",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 246-8821",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "Patricia Ann",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Westbrook-Nguyen",
+          "label": "SURNAME"
+        },
+        {
+          "text": "11/08/1977",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "2241",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "Cascade View Drive",
+          "label": "STREET"
+        },
+        {
+          "text": "Bend",
+          "label": "CITY"
+        },
+        {
+          "text": "97701",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(541) 388-4421",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "Robert David",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Westbrook",
+          "label": "SURNAME"
+        },
+        {
+          "text": "06/22/1980",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "445",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "Beach Drive",
+          "label": "STREET"
+        },
+        {
+          "text": "Cannon Beach",
+          "label": "CITY"
+        },
+        {
+          "text": "97110",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 436-2218",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "Kenneth",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "15782",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Beef Bend Road",
+          "label": "STREET"
+        },
+        {
+          "text": "Sherwood",
+          "label": "CITY"
+        },
+        {
+          "text": "97140",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "Patricia",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "VG-882144-HW",
+          "label": "ACCOUNTNUM"
+        },
+        {
+          "text": "Robert",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "5521-8834-SAV",
+          "label": "ACCOUNTNUM"
+        },
+        {
+          "text": "Kenneth Harold",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Westbrook Jr",
+          "label": "SURNAME"
+        },
+        {
+          "text": "Margaret",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Liu",
+          "label": "SURNAME"
+        },
+        {
+          "text": "1211",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW 5th Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97204",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 222-1122",
+          "label": "TELEPHONENUM"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "323075880",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        }
+      ],
+      "false_positive": [],
+      "missed": [],
+      "summary": {
+        "total_expected": 58,
+        "correct_count": 57,
+        "mislabeled_count": 1,
+        "false_positive_count": 0,
+        "missed_count": 0,
+        "detection_rate_pct": 100.0,
+        "accuracy_pct": 98.3
+      },
+      "contract_name": "will_testament_complex"
+    },
+    {
+      "correct": [
+        {
+          "text": "Alexander Dmitri",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Volkov",
+          "label": "SURNAME"
+        },
+        {
+          "text": "March 22, 1990",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-77-3312",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "4401",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Corbett Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97239",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 224-7718",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "alex.volkov@protonmail.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Hillsboro",
+          "label": "CITY"
+        },
+        {
+          "text": "97124",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "Sophia Grace",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Bennett",
+          "label": "SURNAME"
+        },
+        {
+          "text": "August 15, 1992",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-55-8821",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "2288",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NW Glisan Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97210",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(971) 340-2214",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "sophia.bennett92@gmail.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97239",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "David",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Park",
+          "label": "SURNAME"
+        },
+        {
+          "text": "(503) 555-8812",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97214",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "Rachel",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Goldstein",
+          "label": "SURNAME"
+        },
+        {
+          "text": "(503) 555-4418",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "3345",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NE Broadway",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97232",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "James",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Whitfield",
+          "label": "SURNAME"
+        },
+        {
+          "text": "Nina",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Patel",
+          "label": "SURNAME"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "321081669",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        },
+        {
+          "text": "123000220",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "3181 SW Sam Jackson Park Rd",
+          "detected_as": "STREET",
+          "reason": "This is OHSU's address, not personal PII"
+        },
+        {
+          "text": "3312-7718-",
+          "detected_as": "ACCOUNTNUM",
+          "reason": "Incomplete account number fragment"
+        },
+        {
+          "text": "CHK",
+          "detected_as": "EMAIL",
+          "reason": "Account type suffix, not email"
+        },
+        {
+          "text": "5521-2214-",
+          "detected_as": "ACCOUNTNUM",
+          "reason": "Incomplete account number fragment"
+        },
+        {
+          "text": "CHK",
+          "detected_as": "EMAIL",
+          "reason": "Account type suffix, not email"
+        },
+        {
+          "text": "1122 SE Ankeny St",
+          "detected_as": "STREET",
+          "reason": "Incomplete address missing building number"
+        }
+      ],
+      "missed": [
+        {
+          "text": "3312-7718-CHK",
+          "should_be": "ACCOUNTNUM",
+          "context": "First Republic Bank account number"
+        },
+        {
+          "text": "5521-2214-CHK",
+          "should_be": "ACCOUNTNUM",
+          "context": "US Bank account number"
+        },
+        {
+          "text": "1122",
+          "should_be": "BUILDINGNUM",
+          "context": "Building number for David Park's address"
+        }
+      ],
+      "summary": {
+        "total_expected": 45,
+        "correct_count": 40,
+        "mislabeled_count": 2,
+        "false_positive_count": 6,
+        "missed_count": 3,
+        "detection_rate_pct": 93.3,
+        "accuracy_pct": 88.9
+      },
+      "contract_name": "prenuptial_agreement"
+    },
+    {
+      "correct": [
+        {
+          "text": "Linda",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "George",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Yamamoto",
+          "label": "SURNAME"
+        },
+        {
+          "text": "Reed College Place",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97202",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 771-2234",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "g.yamamoto@comcast.net",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Carlos Eduardo",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Rodriguez",
+          "label": "SURNAME"
+        },
+        {
+          "text": "541-88-2214",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "04/18/1976",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "11234",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SE Foster Road",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97266",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 774-8821",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "carlos@rodriguezcons.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Reed College Place",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97202",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "2214-8821-BIZ",
+          "label": "ACCOUNTNUM"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "5678 SE",
+          "detected_as": "BUILDINGNUM",
+          "should_be": "BUILDINGNUM (but incomplete)"
+        },
+        {
+          "text": "125108997",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "Oregon",
+          "detected_as": "CITY",
+          "reason": "State name, not city"
+        },
+        {
+          "text": "224418",
+          "detected_as": "ACCOUNTNUM",
+          "reason": "CCB license number, not account number"
+        },
+        {
+          "text": "5678 SE",
+          "detected_as": "BUILDINGNUM",
+          "reason": "Duplicate detection"
+        },
+        {
+          "text": "Hartford",
+          "detected_as": "CITY",
+          "reason": "Insurance company name, not city"
+        },
+        {
+          "text": "WS-2024-448",
+          "detected_as": "TAXNUM",
+          "reason": "Bond number, not tax number"
+        }
+      ],
+      "missed": [
+        {
+          "text": "5678",
+          "should_be": "BUILDINGNUM",
+          "context": "Complete building number for Yamamoto address"
+        }
+      ],
+      "summary": {
+        "total_expected": 23,
+        "correct_count": 22,
+        "mislabeled_count": 2,
+        "false_positive_count": 5,
+        "missed_count": 1,
+        "detection_rate_pct": 96,
+        "accuracy_pct": 76
+      },
+      "contract_name": "contractor_agreement_construction"
+    },
+    {
+      "correct": [
+        {
+          "text": "Jason Michael",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Torres",
+          "label": "SURNAME"
+        },
+        {
+          "text": "01/25/1986",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-44-7789",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "3421",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NW 185th Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Beaverton",
+          "label": "CITY"
+        },
+        {
+          "text": "97006",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 645-2218",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "jason.torres86@gmail.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Michelle Lee",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Torres",
+          "label": "SURNAME"
+        },
+        {
+          "text": "Kim",
+          "label": "SURNAME"
+        },
+        {
+          "text": "09/03/1988",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-22-5534",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "3421",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NW 185th Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Beaverton",
+          "label": "CITY"
+        },
+        {
+          "text": "97006",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 645-2219",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "michelle.torres@nike.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Lily Mae",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Johnson",
+          "label": "SURNAME"
+        },
+        {
+          "text": "February 14, 2022",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "Jennifer Ann",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Johnson",
+          "label": "SURNAME"
+        },
+        {
+          "text": "11/17/1999",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "892",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SE 82nd Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97216",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "Sandra",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Okonkwo",
+          "label": "SURNAME"
+        },
+        {
+          "text": "5200",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Macadam Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97239",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 452-8821",
+          "label": "TELEPHONENUM"
+        }
+      ],
+      "mislabeled": [],
+      "false_positive": [
+        {
+          "text": "Providence Portland Medical Center",
+          "detected_as": "CITY",
+          "reason": "This is a hospital name, not PII"
+        },
+        {
+          "text": "One Bowerman Drive",
+          "detected_as": "STREET",
+          "reason": "This is part of Nike's corporate address, not personal PII"
+        },
+        {
+          "text": "Beaverton",
+          "detected_as": "CITY",
+          "reason": "This is part of Nike's corporate address, not personal PII"
+        },
+        {
+          "text": "97005",
+          "detected_as": "ZIPCODE",
+          "reason": "This is part of Nike's corporate address, not personal PII"
+        }
+      ],
+      "missed": [],
+      "summary": {
+        "total_expected": 38,
+        "correct_count": 38,
+        "mislabeled_count": 0,
+        "false_positive_count": 4,
+        "missed_count": 0,
+        "detection_rate_pct": 100,
+        "accuracy_pct": 90.5
+      },
+      "contract_name": "adoption_petition"
+    },
+    {
+      "correct": [
+        {
+          "text": "Francisco Javier",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Gutierrez-Lopez",
+          "label": "SURNAME"
+        },
+        {
+          "text": "07/14/1978",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-33-4418",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "2567",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NE Sandy Boulevard",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97232",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 288-7721",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "fjgutierrez@outlook.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Brittany Nicole",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Simmons",
+          "label": "SURNAME"
+        },
+        {
+          "text": "12/02/1996",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "1890",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SE Woodstock Blvd",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97202",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 771-4412",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "Ahmed",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Hassan",
+          "label": "SURNAME"
+        },
+        {
+          "text": "(503) 215-2241",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "1234",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NE 42nd Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97213",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 281-4421",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "Roberto",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Mendez",
+          "label": "SURNAME"
+        },
+        {
+          "text": "1500",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW 1st Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97201",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 228-4421",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "rmendez@mendezlaw.com",
+          "label": "EMAIL"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "1447882190",
+          "detected_as": "SOCIALNUM",
+          "should_be": "TAXNUM"
+        },
+        {
+          "text": "SF-2241-8834-OR",
+          "detected_as": "TAXNUM",
+          "should_be": "ACCOUNTNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "Portland",
+          "detected_as": "CITY",
+          "reason": "Duplicate detection - already captured in claimant address"
+        },
+        {
+          "text": "PPS-44821",
+          "detected_as": "IDCARDNUM",
+          "reason": "Employee ID, not a government-issued ID card number"
+        },
+        {
+          "text": "Intersection of NE 33rd Avenue and NE Broadway",
+          "detected_as": "STREET",
+          "reason": "This is an intersection description, not a residential street address"
+        },
+        {
+          "text": "Portland",
+          "detected_as": "CITY",
+          "reason": "Part of intersection location, not a residential address"
+        },
+        {
+          "text": "97232",
+          "detected_as": "ZIPCODE",
+          "reason": "Part of intersection location, not a residential address"
+        },
+        {
+          "text": "Providence Portland",
+          "detected_as": "CITY",
+          "reason": "This is a hospital name, not a city"
+        }
+      ],
+      "missed": [],
+      "summary": {
+        "total_expected": 36,
+        "correct_count": 34,
+        "mislabeled_count": 2,
+        "false_positive_count": 6,
+        "missed_count": 0,
+        "detection_rate_pct": 100,
+        "accuracy_pct": 81
+      },
+      "contract_name": "personal_injury_claim"
+    },
+    {
+      "correct": [
+        {
+          "text": "Steven Douglas",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Wright",
+          "label": "SURNAME"
+        },
+        {
+          "text": "820",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Morrison Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97205",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 227-8834",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "swright@burnsideprop.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Kenji",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Watanabe",
+          "label": "SURNAME"
+        },
+        {
+          "text": "541-77-2218",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "10/14/1984",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "4401",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "N Williams Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97217",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(971) 271-4421",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "kenji@sakuraramen.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "1234",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NE Alberta Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97211",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "Hiroshi",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Watanabe",
+          "label": "SURNAME"
+        },
+        {
+          "text": "8821",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Barbur Blvd",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97219",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 245-2218",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "541-08-4421",
+          "label": "SOCIALNUM"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "93-2241887",
+          "detected_as": "DRIVERLICENSENUM",
+          "should_be": "TAXNUM"
+        },
+        {
+          "text": "125000024",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "Sakura",
+          "detected_as": "GIVENNAME",
+          "reason": "Part of business name 'Sakura Ramen House LLC', not a person's name"
+        },
+        {
+          "text": "KW-2218-4421-",
+          "detected_as": "ACCOUNTNUM",
+          "reason": "Incomplete capture - missing 'BIZ' at the end"
+        }
+      ],
+      "missed": [
+        {
+          "text": "KW-2218-4421-BIZ",
+          "should_be": "ACCOUNTNUM",
+          "context": "Complete account number under TENANT'S BANKING"
+        }
+      ],
+      "summary": {
+        "total_expected": 33,
+        "correct_count": 30,
+        "mislabeled_count": 2,
+        "false_positive_count": 2,
+        "missed_count": 1,
+        "detection_rate_pct": 97,
+        "accuracy_pct": 91
+      },
+      "contract_name": "commercial_lease_restaurant"
+    },
+    {
+      "correct": [
+        {
+          "text": "Craig Allen",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Morrison",
+          "label": "SURNAME"
+        },
+        {
+          "text": "541-55-7734",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "08/21/1979",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "3456",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SE Division Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97202",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 231-4418",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "c.morrison79@gmail.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Rachel Anne",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Morrison",
+          "label": "SURNAME"
+        },
+        {
+          "text": "541-55-8821",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "Priya",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Sharma",
+          "label": "SURNAME"
+        },
+        {
+          "text": "520",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW 6th Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97204",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 224-4086",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "3805",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SE Hawthorne Blvd",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97214",
+          "label": "ZIPCODE"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "323075880",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        },
+        {
+          "text": "7734-4418-001",
+          "detected_as": "TAXNUM",
+          "should_be": "ACCOUNTNUM"
+        },
+        {
+          "text": "PH-44821-CM",
+          "detected_as": "IDCARDNUM",
+          "should_be": "ACCOUNTNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "Fred",
+          "detected_as": "GIVENNAME",
+          "reason": "Fred Meyer is a company name, not a person's name"
+        },
+        {
+          "text": "Meyer",
+          "detected_as": "SURNAME",
+          "reason": "Part of company name Fred Meyer"
+        },
+        {
+          "text": "4482-XXXX-XXXX-8821",
+          "detected_as": "ACCOUNTNUM",
+          "reason": "Masked credit card number, not full PII"
+        },
+        {
+          "text": "Providence",
+          "detected_as": "CITY",
+          "reason": "Part of company name Providence Health"
+        },
+        {
+          "text": "Oregon",
+          "detected_as": "CITY",
+          "reason": "Part of company name Oregon Student Aid"
+        },
+        {
+          "text": "OS",
+          "detected_as": "DRIVERLICENSENUM",
+          "reason": "Part of account number OSAC-541557734"
+        },
+        {
+          "text": "-541557734",
+          "detected_as": "ACCOUNTNUM",
+          "reason": "Incorrect boundary, part of OSAC-541557734"
+        }
+      ],
+      "missed": [
+        {
+          "text": "CO-7734-2219",
+          "should_be": "ACCOUNTNUM",
+          "context": "Capital One Auto Finance account number"
+        },
+        {
+          "text": "OSAC-541557734",
+          "should_be": "ACCOUNTNUM",
+          "context": "Oregon Student Aid account number"
+        },
+        {
+          "text": "7734-4418-002",
+          "should_be": "ACCOUNTNUM",
+          "context": "OnPoint Credit Union savings account"
+        }
+      ],
+      "summary": {
+        "total_expected": 30,
+        "correct_count": 24,
+        "mislabeled_count": 3,
+        "false_positive_count": 7,
+        "missed_count": 3,
+        "detection_rate_pct": 90,
+        "accuracy_pct": 80
+      },
+      "contract_name": "bankruptcy_petition"
+    },
+    {
+      "correct": [
+        {
+          "text": "David Olusegun",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Adeyemi",
+          "label": "SURNAME"
+        },
+        {
+          "text": "04/12/1980",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-88-4421",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "7821",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "N Denver Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97217",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 289-4418",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "david.adeyemi@intel.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Folake",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Adeyemi",
+          "label": "SURNAME"
+        },
+        {
+          "text": "11/28/1983",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "15",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "Adeola Odeku Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Victoria Island",
+          "label": "CITY"
+        },
+        {
+          "text": "Lagos",
+          "label": "CITY"
+        },
+        {
+          "text": "Michael Patrick",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "O'Brien",
+          "label": "SURNAME"
+        },
+        {
+          "text": "541-22-7718",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "4521",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SE Woodstock Blvd",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97206",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 777-2241",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "4421-8834-CHK",
+          "label": "ACCOUNTNUM"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "325070760",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "A-209-441-882",
+          "detected_as": "DRIVERLICENSENUM",
+          "reason": "This is an A-Number (Alien Registration Number), not a driver's license"
+        },
+        {
+          "text": "Portland State University",
+          "detected_as": "CITY",
+          "reason": "This is an employer name, not a city"
+        }
+      ],
+      "missed": [],
+      "summary": {
+        "total_expected": 27,
+        "correct_count": 26,
+        "mislabeled_count": 1,
+        "false_positive_count": 2,
+        "missed_count": 0,
+        "detection_rate_pct": 100,
+        "accuracy_pct": 96.3
+      },
+      "contract_name": "immigration_sponsorship"
+    },
+    {
+      "correct": [
+        {
+          "text": "Stephanie Nicole",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Park",
+          "label": "SURNAME"
+        },
+        {
+          "text": "06/30/1991",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-44-2218",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "2890",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NW Quimby Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97210",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 224-8821",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "steph.park91@gmail.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Richard",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Maria",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Gonzalez",
+          "label": "SURNAME"
+        },
+        {
+          "text": "03/18/1965",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "07/25/1967",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "4482",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NE Alameda Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97213",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 288-2241",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "gonzalez.family@comcast.net",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Brian",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Kim",
+          "label": "SURNAME"
+        },
+        {
+          "text": "(503) 445-2218",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "Jennifer",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Wu",
+          "label": "SURNAME"
+        },
+        {
+          "text": "(503) 228-2241",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "1211",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW 5th Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97204",
+          "label": "ZIPCODE"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "321081669",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "Richard",
+          "detected_as": "GIVENNAME",
+          "reason": "Duplicate detection of same name"
+        },
+        {
+          "text": "Maria",
+          "detected_as": "GIVENNAME",
+          "reason": "Duplicate detection of same name"
+        },
+        {
+          "text": "4482",
+          "detected_as": "BUILDINGNUM",
+          "reason": "Duplicate detection of property address"
+        },
+        {
+          "text": "NE Alameda Street",
+          "detected_as": "STREET",
+          "reason": "Duplicate detection of property address"
+        },
+        {
+          "text": "Portland",
+          "detected_as": "CITY",
+          "reason": "Duplicate detection of property city"
+        },
+        {
+          "text": "97213",
+          "detected_as": "ZIPCODE",
+          "reason": "Duplicate detection of property zip"
+        },
+        {
+          "text": "Alameda Park Addition",
+          "detected_as": "STREET",
+          "reason": "Legal description, not a street address"
+        },
+        {
+          "text": "447821",
+          "detected_as": "ACCOUNTNUM",
+          "reason": "NMLS license number, not an account number"
+        },
+        {
+          "text": "-4482-2024",
+          "detected_as": "ACCOUNTNUM",
+          "reason": "Incorrect text boundary, partial account number"
+        }
+      ],
+      "missed": [
+        {
+          "text": "ESCROW-4482-2024",
+          "should_be": "ACCOUNTNUM",
+          "context": "Full account number in wire instructions"
+        }
+      ],
+      "summary": {
+        "total_expected": 33,
+        "correct_count": 31,
+        "mislabeled_count": 1,
+        "false_positive_count": 9,
+        "missed_count": 1,
+        "detection_rate_pct": 97,
+        "accuracy_pct": 94
+      },
+      "contract_name": "real_estate_purchase_offer"
+    },
+    {
+      "correct": [
+        {
+          "text": "3500",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NW Yeon Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97210",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "Sarah",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Johansson",
+          "label": "SURNAME"
+        },
+        {
+          "text": "(503) 227-4482",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "s.johansson@novatech.io",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Raj",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Patel",
+          "label": "SURNAME"
+        },
+        {
+          "text": "02/19/1993",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "1567",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SE Belmont Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97214",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(971) 221-8834",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "raj.patel.dev@gmail.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "541-66-2218",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "Anh",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Nguyen",
+          "label": "SURNAME"
+        },
+        {
+          "text": "2241",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "NW Hoyt Street",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97210",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 224-4482",
+          "label": "TELEPHONENUM"
+        }
+      ],
+      "mislabeled": [],
+      "false_positive": [],
+      "missed": [],
+      "summary": {
+        "total_expected": 25,
+        "correct_count": 25,
+        "mislabeled_count": 0,
+        "false_positive_count": 0,
+        "missed_count": 0,
+        "detection_rate_pct": 100,
+        "accuracy_pct": 100
+      },
+      "contract_name": "nda_technology"
+    },
+    {
+      "correct": [
+        {
+          "text": "Brandon Lee",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Thompson",
+          "label": "SURNAME"
+        },
+        {
+          "text": "12/08/1987",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-33-8821",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "892",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "Molalla Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Oregon City",
+          "label": "CITY"
+        },
+        {
+          "text": "97045",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 656-4418",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "4650",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Macadam Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97239",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "Nicole Marie",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Thompson",
+          "label": "SURNAME"
+        },
+        {
+          "text": "Davis",
+          "label": "SURNAME"
+        },
+        {
+          "text": "04/15/1989",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-44-2219",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "3421",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SE Thiessen Road",
+          "label": "STREET"
+        },
+        {
+          "text": "Milwaukie",
+          "label": "CITY"
+        },
+        {
+          "text": "97267",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 654-8821",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "nicole.davis89@icloud.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Jayden Michael",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Thompson",
+          "label": "SURNAME"
+        },
+        {
+          "text": "06/22/2017",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "Olivia Grace",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Thompson",
+          "label": "SURNAME"
+        },
+        {
+          "text": "03/11/2020",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "OCSP-8821-2219",
+          "label": "ACCOUNTNUM"
+        },
+        {
+          "text": "8821-4418-CHK",
+          "label": "ACCOUNTNUM"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "323075880",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        },
+        {
+          "text": "121000248",
+          "detected_as": "ACCOUNTNUM",
+          "should_be": "ROUTINGNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "Clackamas County",
+          "detected_as": "CITY",
+          "reason": "County name, not a city"
+        },
+        {
+          "text": "Oregon",
+          "detected_as": "CITY",
+          "reason": "State name, not PII"
+        }
+      ],
+      "missed": [],
+      "summary": {
+        "total_expected": 34,
+        "correct_count": 32,
+        "mislabeled_count": 2,
+        "false_positive_count": 2,
+        "missed_count": 0,
+        "detection_rate_pct": 100,
+        "accuracy_pct": 94.1
+      },
+      "contract_name": "child_support_order"
+    },
+    {
+      "correct": [
+        {
+          "text": "Barbara Jean",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Kowalski",
+          "label": "SURNAME"
+        },
+        {
+          "text": "11/03/1958",
+          "label": "DATEOFBIRTH"
+        },
+        {
+          "text": "541-22-4487",
+          "label": "SOCIALNUM"
+        },
+        {
+          "text": "6789",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SE Holgate Boulevard",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97206",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 775-2241",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "2801",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "N Gantenbein Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97227",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "Jonathan Paul",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Richards",
+          "label": "SURNAME"
+        },
+        {
+          "text": "2801",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "N Gantenbein Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97227",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 335-8812",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "Maria Elena",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Santos",
+          "label": "SURNAME"
+        },
+        {
+          "text": "1000",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "SW Broadway",
+          "label": "STREET"
+        },
+        {
+          "text": "Portland",
+          "label": "CITY"
+        },
+        {
+          "text": "97205",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(503) 228-2241",
+          "label": "TELEPHONENUM"
+        },
+        {
+          "text": "msantos@santosblackwood.com",
+          "label": "EMAIL"
+        },
+        {
+          "text": "Lisa",
+          "label": "GIVENNAME"
+        },
+        {
+          "text": "Chen-Ramirez",
+          "label": "SURNAME"
+        },
+        {
+          "text": "500",
+          "label": "BUILDINGNUM"
+        },
+        {
+          "text": "University Avenue",
+          "label": "STREET"
+        },
+        {
+          "text": "Sacramento",
+          "label": "CITY"
+        },
+        {
+          "text": "95825",
+          "label": "ZIPCODE"
+        },
+        {
+          "text": "(916) 734-2218",
+          "label": "TELEPHONENUM"
+        }
+      ],
+      "mislabeled": [
+        {
+          "text": "1TK8-FG2-VN41",
+          "detected_as": "DRIVERLICENSENUM",
+          "should_be": "IDCARDNUM"
+        },
+        {
+          "text": "1882441209",
+          "detected_as": "SOCIALNUM",
+          "should_be": "IDCARDNUM"
+        },
+        {
+          "text": "1334821447",
+          "detected_as": "DRIVERLICENSENUM",
+          "should_be": "IDCARDNUM"
+        }
+      ],
+      "false_positive": [
+        {
+          "text": "Multnomah County Circuit",
+          "detected_as": "CITY",
+          "reason": "This is a court name, not a city"
+        },
+        {
+          "text": "MD-44821-OR",
+          "detected_as": "DRIVERLICENSENUM",
+          "reason": "This is a medical license number, not PII"
+        },
+        {
+          "text": "072241",
+          "detected_as": "ACCOUNTNUM",
+          "reason": "This is a bar number, not PII"
+        }
+      ],
+      "missed": [],
+      "summary": {
+        "total_expected": 38,
+        "correct_count": 35,
+        "mislabeled_count": 3,
+        "false_positive_count": 3,
+        "missed_count": 0,
+        "detection_rate_pct": 100.0,
+        "accuracy_pct": 92.1
+      },
+      "contract_name": "medical_malpractice_complaint"
+    }
+  ]
+}
